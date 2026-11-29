@@ -7388,5 +7388,15 @@
     "url": "https://x.com/liquidai/status/2126374995399975380",
     "excerpt": "Liquid AI 官方账号 @liquidai 于 2026-11-27T17:57:59Z（北京时间 11 月 28 日 01:57:59）发帖：“Today we release d1.3-ultra, our most powerful decision model, recursively improved from d1-ultra.” 官方称其在 Artificial Analysis Decision Index v2.1 上得到 76.4 分、位列第一，并已在 Liquid console 上线；OpenRouter 与 Vercel 仍写 soon。官方帖：https://x.com/liquidai/status/2126374995399975380  控制台：https://console.liquid.ai",
     "review_14d": null
+  },
+  {
+    "id": 740,
+    "term": "Walker S3",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-11-29T16:32+08:00",
+    "url": "https://www.gelonghui.com/live/2784576",
+    "excerpt": "优必选于 2026 年 11 月 29 日正式发布新一代工业人形机器人 Walker S3。格隆汇当日快讯称，产品融合 VLA 大模型、Thinker-RSI 自进化机制与 Co-Agent 群脑网络 3.0，并搭配面向工业人形机器人的纯视觉空间智能方案。IT之家、快科技等报道转述的官方规格包括：身高 174 cm、重 59.3 kg、全身 51 自由度、行走速度 2 m/s、端侧算力 2070 TOPS，单次作业约 8 小时、双电池 30 秒热插拔。格隆汇：https://www.gelonghui.com/live/2784576  第一财经：https://www.yicai.com/news/103458842.html",
+    "review_14d": null
   }
 ]
