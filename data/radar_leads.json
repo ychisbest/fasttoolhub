@@ -7448,5 +7448,35 @@
     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
     "excerpt": "Mistral 官方账号 @MistralAI 于 2026 年 11 月 30 日 22:11（北京时间）发帖宣布 Mistral Multimodal Embed（又名 Clipstral）：约 1.2B 参数的开源权重多模态嵌入模型，把图像、视频和多语种文本映射到同一向量空间。官方博客同日发布，权重与推理代码以 Apache 2.0 许可放在 Hugging Face。",
     "review_14d": null
+  },
+  {
+    "id": 746,
+    "term": "Step 5",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-01T04:32+08:00",
+    "url": "https://platform.stepfun.com/docs/zh/guides/models/step-5",
+    "excerpt": "阶跃星辰官方账号 @StepFun_ai 于 2026 年 11 月 30 日先后发帖，称最新旗舰模型 Step 5 已在 Command Code 和 Qoder 上线；并写明若你在 Qoder 里试用过 HungerG，看到的就是 Step 5 的早期版本。官方平台文档同步列出模型 ID step-5，上下文 1M tokens，支持文本、图片和视频输入。",
+    "review_14d": null
+  },
+  {
+    "id": 747,
+    "term": "CapCut ChatGPT Plugin",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-01T04:32+08:00",
+    "url": "https://www.capcut.com/mcp/chatgpt",
+    "excerpt": "CapCut 官方账号 @capcutapp 于 2026 年 11 月 30 日 18:12 UTC（北京时间 12 月 1 日 02:12）发帖宣布 “The CapCut plugin is now available in ChatGPT”：可在对话里生成和编辑视频，并调用 CapCut 的模板与素材库。官网提供 ChatGPT 中的 CapCut 插件页面和安装说明，当前说明面向美国地区。",
+    "review_14d": null
+  },
+  {
+    "id": 748,
+    "term": "Truffle¹",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-01T04:32+08:00",
+    "url": "https://truffle.net/",
+    "excerpt": "Truffle 官方账号 @itsalltruffles 于 2026 年 11 月 30 日 18:00 UTC（北京时间 12 月 1 日 02:00）发帖宣布 Truffle¹：一台“由你塑造”的个人电脑，连接你日常使用的应用，并在每晚根据当天使用情况训练自己的模型。官网开放订购，标价 1,999 美元或 12 期每月 180.43 美元。",
+    "review_14d": null
   }
 ]
