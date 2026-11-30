@@ -6147,7 +6147,7 @@
     "first_seen": "2026-11-12T12:32+08:00",
     "url": "https://cloud.baidu.cn/product-s/token_exchange.html",
     "excerpt": "2026 年 11 月 12 日，百度创始人李彦宏在百度世界 2026 开幕式上正式发布大模型交易平台「词元所」（官方产品页英文名 Token Exchange）。官方称它是连接模型供应方与消费方的撮合交易平台，提供统一 API、准入测试、指纹比对、质量监测与供应商信用评级。IT之家现场报道写到，词元所上线一个月，供应资源数已超过 100 个，日均调用 Token 数已突破 7000 亿。产品页：https://cloud.baidu.cn/product-s/token_exchange.html 现场报道：https://www.ithome.com/1/025/903.htm",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|q='词元所' pre7=0.0 last7=7.3 peak=100"
   },
   {
     "id": 616,
@@ -6157,7 +6157,7 @@
     "first_seen": "2026-11-12T12:32+08:00",
     "url": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
     "excerpt": "2026 年 11 月 12 日，百度在百度世界 2026 开幕式上正式发布两款文心应用模型之一：文心闪电深度思考模型。千帆模型列表中的英文名为 ERNIE-Light-DT-1.0，接入点 ID 为 ernie-light-dt-1.0，上下文长度 1M token，最大输出 128k，并支持 thinking 开关和 reasoning_effort（默认 max，可取 low / high / max）。官方计费页（2026-11-11 更新）列出在线推理价格为输入 0.008 元/千 tokens、命中缓存 0.0008 元/千 tokens、输出 0.028 元/千 tokens。模型列表：https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43 计费：https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for '文心闪电深度思考模型'"
   },
   {
     "id": 617,
@@ -6167,7 +6167,7 @@
     "first_seen": "2026-11-12T12:32+08:00",
     "url": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
     "excerpt": "2026 年 11 月 12 日，百度在百度世界 2026 开幕式上正式发布两款文心应用模型之二：文心一镜微表情大模型。千帆模型列表将其英文名写作 ERNIE-Wizshot-ME，接入点 ID 为 ernie-wizshot-me，归入视频生成，并发数和排队数均为 1。官方计费页按 1 秒 0.7 元列出调用价格。公开报道称产品页将其描述为可驱动图中人物自然开口演绎、无需实拍、产出 4 至 15 秒 1080p 真人影片的 AI 视频生成模型。模型列表：https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43 计费：https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for '文心一镜微表情大模型'"
   },
   {
     "id": 618,
@@ -6177,7 +6177,7 @@
     "first_seen": "2026-11-12T12:32+08:00",
     "url": "https://www.ithome.com/1/026/026.htm",
     "excerpt": "2026 年 11 月 12 日，百度集团执行副总裁沈抖在百度世界 2026 开幕式上发布「百度天池 1024 卡超节点」，并称这套算力集群将于明年推向市场。IT之家现场报道写到：搭载光引擎技术，卡间互联带宽提升 3 倍；对比上一代，训练性能提升 2.5 倍、推理性能提升 3 倍；配套 G3.5 KV Cache 显存加速柜；单套可支撑 5 万亿参数模型训练，并可横向扩展至万卡规模。既有产品页 https://cloud.baidu.com/product/tianchi.html 目前仍主要介绍既有天池超节点（如 32 卡一层全互联），尚未写入上述 1024 卡规格。现场报道：https://www.ithome.com/1/026/026.htm",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for '天池 1024 卡超节点'"
   },
   {
     "id": 619,
@@ -6187,7 +6187,7 @@
     "first_seen": "2026-11-12T12:32+08:00",
     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v1.0.0-preview",
     "excerpt": "阿里官方于 2026 年 11 月 11 日推出 Qwen Code 1.0 Preview：在既有开源仓库 QwenLM/qwen-code 上以预览分支发布，把 Qoder 与 Qwen Code 的 Agent Harness 能力融合开源。GitHub Release v1.0.0-preview（页面显示 11 Nov 03:55）写到：支持代码理解、实现、调试和测试；支持 Qwen / Qoder 账号、多模型供应商和自定义兼容端点；提供无需单独安装 Node.js 的 macOS / Linux / Windows 原生安装包；并支持会话恢复与非交互执行。发布说明强调 Preview 期间接口和行为可能变化。发布页：https://github.com/QwenLM/qwen-code/releases/tag/v1.0.0-preview 文档：https://qwenlm.github.io/qwen-code-docs/zh/users/overview/ IT之家：https://www.ithome.com/1/025/393.htm",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for 'Qwen Code 1.0 Preview'"
   },
   {
     "id": 620,
@@ -6197,7 +6197,7 @@
     "first_seen": "2026-11-12T16:32+08:00",
     "url": "https://www.plurai.ai/blog/introducing-plurai-simulation-self-improving-layer-for-ai-agents",
     "excerpt": "2026 年 11 月 11 日，Plurai 正式发布「Plurai Simulation」，官方称之为面向 AI agent 的自我改进层（self-improving layer），并向每位 AI 工程师提供免费起步档，同时宣布由 Team8 领投、U&I、Velocity、Mercer 等参与的 1300 万美元种子轮。官方博客写到：它会从企业自身的知识库、工具和策略出发，为 agent 及其所在环境建立数字孪生，再在沙箱里放入覆盖多种意图、人设和长尾边界的模拟用户，用来暴露策略违规、幻觉、错误动作、工具调用失败、任务失败和敏感数据泄漏；对每次失败给出原因并生成修复，再用同一批模拟数据做针对该 agent 的后训练，形成「模拟—修复—后训练」循环。产品页：https://www.plurai.ai/simulation 博客：https://www.plurai.ai/blog/introducing-plurai-simulation-self-improving-layer-for-ai-agents 文档：https://docs.plurai.ai/ 官方账号帖：https://x.com/pluraiAI/status/2120524451184001519 CEO 宣布帖：https://x.com/ilan_kadar/status/2120524450831413518",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for 'Plurai Simulation'"
   },
   {
     "id": 621,
@@ -6207,7 +6207,7 @@
     "first_seen": "2026-11-13T00:32+08:00",
     "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
     "excerpt": "2026 年 11 月 12 日，Google 正式开放 Intelligent Eyewear（智能眼镜）系列预购。XR 副总裁兼总经理 Shahram Izadi 在官方博客中写到，今天开始接受与 Gentle Monster、Warby Parker 和 Samsung 合作的新 Intelligent Eyewear 系列预购，镜架内置 Gemini，可在出行中提供实时导航、翻译和视觉协助，也可拍照、听音乐和管理日程。官方账号 @Android 于 14:24 UTC 发帖宣布：“Introducing intelligent eyewear… Now available for pre-order.” Warby Parker 配镜与太阳镜款起价 395 美元，Gentle Monster 系列起价 449 美元；12 月 10 日到店销售。产品站：https://glasses.google 官方博客：https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/ 官方帖：https://x.com/Android/status/2120885368417333468",
-    "review_14d": ""
+    "review_14d": "hit|2026-11-27|q='Google Intelligent Eyewear' pre7=0.0 last7=15.7 peak=100"
   },
   {
     "id": 622,
@@ -6217,7 +6217,7 @@
     "first_seen": "2026-11-13T00:32+08:00",
     "url": "https://www.continuousintelligence.co.uk/news/ci-proto/",
     "excerpt": "2026 年 11 月 12 日，伦敦实验室 Continuous Intelligence 正式发布其首个时间序列基础模型家族 ci-proto。官方博客写到：“ci-proto is out today.” 并称这是该实验室迈向新一代时间序列基础模型的第一步，现已可使用。官方称最大型号 ci-proto XL 仅 1.67 亿参数，却在 fev-bench 上以 51.5% skill score 位列公开基础模型第一；五个规格共同构成预测误差相对模型规模与运行时间的帕累托前沿。官方还写到，其无注意力的 time mixer 使计算随历史长度线性增长，可回看超过 200 万个观测，上下文窗口约为既有时间序列基础模型的 64 倍；权重开放并允许商用。可通过 pip install continuousintelligence 在本地运行。官方博客：https://www.continuousintelligence.co.uk/news/ci-proto/ 官方账号帖：https://x.com/Continu_Intel/status/2120852944056709139 创始人宣布帖：https://x.com/benjaminwalker/status/2120864197340955028 HF 权重：https://huggingface.co/ContinuousIntelligence/ci-proto",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for 'ci-proto'"
   },
   {
     "id": 623,
@@ -6227,7 +6227,7 @@
     "first_seen": "2026-11-13T00:32+08:00",
     "url": "https://millionways.ai/thorsten",
     "excerpt": "2026 年 11 月 12 日，纽约创业公司 millionways 正式发布大型心理学模型 Thorsten-4。Semafor 于当日 9:00 EST 率先报道：该公司当天推出这一模型，并透露已获得 600 万美元美国融资，投资人包括 Jason Kelce 和 DK Metcalf。官方产品页称 Thorsten-4 是 “The Large Psychology Model for Enterprise AI”，用于分析企业沟通中的动机、决策风格、情绪调节和沟通动态，并可通过 millionways Platform、API、MCP 或自托管部署。联合创始人 Max Weidemann 对 Semafor 表示，它应是决策支持工具，而不是最终决策者。产品页：https://millionways.ai/thorsten Semafor 报道：https://www.semafor.com/article/11/11/2026/new-ai-model-from-startup-millionways-wants-to-read-between-the-lines 官方账号帖：https://x.com/millionwaysai/status/2120908242843054394",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for 'Thorsten-4'"
   },
   {
     "id": 624,
@@ -6237,7 +6237,7 @@
     "first_seen": "2026-11-13T04:32+08:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
     "excerpt": "2026 年 11 月 12 日，Google 正式发布 Gemini 4 Hydrogen。Google DeepMind SVP 兼 Google 首席 AI 架构师 Koray Kavukcuoglu 在官方博客中写到，今天推出 Gemini 4 Hydrogen，面向日常编程与智能体工作流，把 Gemini 4 的能力带到所有人。官方称其默认 high 思维档在 Artificial Analysis Intelligence Index 上以 51 分超过 Argon 的 50 分，最高 xhigh 档达到 54 分；相对 Gemini 3.8 Flash，默认 high 档完成任务快 2.5 倍，Terminal-Bench 4.1 从 18.2% 提升到 57%。定价为整段 100 万 token 上下文统一每百万输入 1.50 美元、输出 7.50 美元。官方账号 @GoogleDeepMind 于 18:02 UTC 发帖宣布。官方博客：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/ 官方帖：https://x.com/GoogleDeepMind/status/2120940338869055788",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|q='Gemini 4 Hydrogen' pre7=6.9 last7=10.1 peak=100"
   },
   {
     "id": 625,
@@ -6247,7 +6247,7 @@
     "first_seen": "2026-11-13T04:32+08:00",
     "url": "https://www.datalab.to/blog/chandra-2-7",
     "excerpt": "2026 年 11 月 12 日，Datalab 在官方博客宣布 Chandra 2.7 已在 Datalab API 上线。Hunter Heidenreich 写道，balanced 与 accurate 模式已运行 Chandra 2.7（fast 模式仍使用 Surya 2.6），速度和价格不变，用户无需改调用方式。官方称在 OmniParseBench 表格测试上，balanced 从 91.6 升至 94.2，accurate 从 94.2 升至 95.3；accurate 模式非英语页面通过率从 86.7% 升至 87.9%。官方博客：https://www.datalab.to/blog/chandra-2-7",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-27|no Trends data for 'Chandra 2.7'"
   },
   {
     "id": 626,
@@ -6257,7 +6257,7 @@
     "first_seen": "2026-11-13T12:32+08:00",
     "url": "https://docs.volcengine.com/docs/ark/seedance-2-5",
     "excerpt": "2026 年 11 月 12 日下午，火山引擎发布视频生成模型 Seedance 2.5 Flash（亦写作 Seedance 2.5 flash）。新浪科技当日 14:54 报道：官方表示，新模型在生成效果接近 Seedance 2.5 的同时，生成速度提升一倍，价格进一步降低，主要面向对生成效率要求较高、对成本较为敏感的创作场景。以 720P 分辨率下文生视频、图生视频为例，生成价格约为 0.99 元/秒，较 Seedance 2.5 降低约 34%，与 Seedance 2.0 持平；单段最长支持 30 秒，单次最多可输入 10 张图片、5 段视频和 5 段音频，提供 480P、720P 两档分辨率。官方称将陆续在即梦、LibTV、Updream、Creao AI、TapNow 等平台使用，API 计划于 11 月 15 日上线火山方舟。火山方舟文档写到，北京时间 2026 年 11 月 15 日 14:00 起该模型将正式开放在线体验与 API 调用。Lovart、Higgsfield 等于 11 月 12 日已上线；@runwayml 于 2026-11-13T01:23:06Z 宣布 Seedance 2.5 Flash 已在 Runway 可用。新浪报道：https://finance.sina.com.cn/roll/2026-11-12/doc-iniynife8484368.shtml 方舟文档：https://docs.volcengine.com/docs/ark/seedance-2-5 Runway 帖：https://x.com/runwayml/status/2121051193921118712",
-    "review_14d": ""
+    "review_14d": "hit|2026-11-28|q='Seedance 2.5 Flash' pre7=0.0 last7=33.1 peak=100"
   },
   {
     "id": 627,
@@ -6267,7 +6267,7 @@
     "first_seen": "2026-11-13T12:32+08:00",
     "url": "https://claude.com/resources/articles/claude-for-manufacturing",
     "excerpt": "2026 年 11 月 12 日，Anthropic 正式发布 Claude for Manufacturing。官方文章写到：今天推出 Claude for Manufacturing，这是一个包含 17 项技能和四个连接器的插件，帮助制造团队从已有系统起草报价、质量报告和供应商请求。技能覆盖从给新订单定价到诊断停机设备等工作；连接器对接 Autodesk Fusion、Infor、Microsoft 365 和 Oracle NetSuite。官方强调技能以负责人审阅为结束，Claude for Manufacturing 不直接操作设备。Team 或 Enterprise 方案可安装该插件并对 Claude 说 “Set us up.”。官方还将于 11 月 17 日东部时间上午 11:00 举办技术网络研讨会。官方页面 datePublished 为 2026-11-12。官方文章：https://claude.com/resources/articles/claude-for-manufacturing 插件页：https://claude.com/marketplace/plugins/claude-for-manufacturing",
-    "review_14d": ""
+    "review_14d": "hit|2026-11-28|q='Claude for Manufacturing' pre7=6.7 last7=10.6 peak=100"
   },
   {
     "id": 628,
@@ -6277,7 +6277,7 @@
     "first_seen": "2026-11-13T12:32+08:00",
     "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
     "excerpt": "2026 年 11 月 12 日，Edge0 在官方博客宣布开源 Edge0-145B 与 Edge0-120B，并同时开放统一推理框架和部署工具。官方写到：今天开源这两个型号，Edge0-145B 是全球首个拥有 1450 亿参数、可在个人电脑上运行的开源端侧模型。官方称，在兼容笔记本电脑上，Edge0-145B 峰值内存约 29GB、解码超过 80 tokens/s、预填充超过 1,100 tokens/s，145B 总参数中每步约 10B 参与计算；并给出 DeepSWE 1.1 为 64.6、Terminal-Bench 2.1 为 86.52 等内部评测数字。官方账号 @Edge0_AI 于 2026-11-12T18:01:27Z 发帖称权重已开放。权重此前已出现在 Hugging Face（如 Edge0/Edge0-145B-q3k 的 createdAt 为 2026-11-11T05:23:10Z），公开“Introducing”博客与官方账号帖集中在 11 月 12 日 18:00 UTC 前后。官方博客：https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer 官方帖：https://x.com/Edge0_AI/status/2120940049391100394 HF：https://huggingface.co/Edge0/Edge0-145B-q3k",
-    "review_14d": ""
+    "review_14d": "miss|2026-11-28|q='Edge0-145B' pre7=0.0 last7=6.0 peak=100"
   },
   {
     "id": 629,
@@ -6287,7 +6287,7 @@
     "first_seen": "2026-11-13T16:32+08:00",
     "url": "http://www.news.cn/20261113/57241b04cf974861a9d9df993999b77b/c.html",
     "excerpt": "2026 年 11 月 13 日，2026 世界中文大会在北京开幕，会上发布语飞国际中文教育垂直大模型。新华社权威快报于当日 15:50:43 发出（人民网转载时间为 15:55，第一财经快讯亦标为 15:50），写到：会上发布语飞国际中文教育垂直大模型，为全球中文学习者、教师和教育机构提供智能化服务。面向学习者，模型可提供即时反馈的学习评测、随问随答的个性化辅导；面向教师，支持在多轮对话中快速生成覆盖课前备课、课堂互动、课后巩固的教学素材；面向教育机构，提供标准化接口。新华社还写到，该模型将人工智能技术与国际中文教育实际需求相结合，深度融入专业知识、教学规律与真实场景，专项适配教与学各个环节。公开中文报道使用的正式名称是“语飞”；英文转写 Yufei 来自汉语拼音，本页未检索到大会主办方单独发布的英文产品页。新华社：http://www.news.cn/20261113/57241b04cf974861a9d9df993999b77b/c.html 人民网：http://finance.people.com.cn/n1/2026/1113/c1004-40833526.html 中新网：https://www.chinanews.com.cn/gn/2026/11-13/10731519.shtml",
-    "review_14d": null
+    "review_14d": "hit|2026-11-28|q='语飞' pre7=0.0 last7=58.0 peak=100"
   },
   {
     "id": 630,
@@ -6297,7 +6297,7 @@
     "first_seen": "2026-11-13T16:32+08:00",
     "url": "https://ui-sdk.dev/",
     "excerpt": "2026 年 11 月 12 日，Vercel 正式介绍 UI SDK。官方账号 @vercel 于 2026-11-12T18:41:04Z 发帖 “Introducing the UI SDK.”（https://x.com/vercel/status/2120950020249895314）。@shadcn 于 18:45:26Z 写道：Today we’re introducing UI SDK. Agents are becoming both the builders and the users of interfaces. So we asked ourselves: where should the abstraction live? 他以 Select 为例，指出其中包含弹出层、选择逻辑、键盘导航和焦点管理，这些行为在许多其他组件里同样有用。文档站 https://ui-sdk.dev/ 写到：这是一套供 agent 用来构建下一代用户界面的行为库，官方称已构建 50 多个行为（如 createPopup、createSelection、createTypeahead），并提供 React、Vue、Svelte、Solid 和 Web Components 适配。源码在 https://github.com/vercel-labs/ui （Apache-2.0，仓库创建于 2026-10-26T17:39:27Z）；安装示例为 npm install @ui-sdk/react @ui-sdk/core，并可用 npx skills add vercel-labs/ui --skill ui-sdk。官方标明目前是 beta，API 在正式版前可能变化。Vercel CEO @rauchg 于 19:47:37Z 称 UI SDK 像是 agent 自发构建新 UI 组件的 x86 指令集。本词条补录 11 月 12 日官方发布，当日 04:32 及之后若干轮扫描没有把这个独立产品名入库。",
-    "review_14d": null
+    "review_14d": "n/a|2026-11-28|generic word, Trends not attributable"
   },
   {
     "id": 631,
@@ -6307,7 +6307,7 @@
     "first_seen": "2026-11-13T16:32+08:00",
     "url": "https://www.llamaindex.ai/blog/introducing-parsebench-v2",
     "excerpt": "2026 年 11 月 12 日，LlamaIndex 在官方博客宣布推出 ParseBench-2，并同时介绍新的文档解析模型家族 OCRia-1.5。博客 [Introducing ParseBench-2](https://www.llamaindex.ai/blog/introducing-parsebench-v2) 标注日期为 Nov 12, 2026，作者为 Gauthami Polasani 与 Pierre-Loic Doulcet。官方写到：Today, we’re proud to raise the standard… with ParseBench-2, our most comprehensive document parsing benchmark yet。主要变化包括按错误严重程度校准的确定性指标、语料从约 2.1k 扩到约 4.3k、更完整的图表评测，以及把表单列为第六个维度；官方称定义了 330 余种错误类型。同一篇文章写到：In conjunction with ParseBench-2, we’re introducing OCRia-1.5, our new family of document parsing models powering LlamaParse’s Cost Effective, Agentic and Agentic Plus modes，并称详细介绍将另文发布。创始人 @jerryjliu0 于 2026-11-12T16:46:42Z 发帖介绍 ParseBench-2（https://x.com/jerryjliu0/status/2120921239619612921）。本词条补录此次官方发布，00:32 之后的若干轮扫描没有把这两个新名字入库。",
-    "review_14d": null
+    "review_14d": "miss|2026-11-28|no Trends data for 'ParseBench-2'"
   },
   {
     "id": 632,
@@ -6317,7 +6317,7 @@
     "first_seen": "2026-11-13T20:32+08:00",
     "url": "https://www.yicai.com/news/103440081.html",
     "excerpt": "2026 年 11 月 13 日，腾讯混元发布全新实时语音模型 Hy Realtime。[第一财经](https://www.yicai.com/news/103440081.html) 于当日 16:38:55 发稿，[每日经济新闻](https://www.nbd.com.cn/articles/2026-11-13/4647109.html) 于 16:46:38 写到“腾讯混元官微发布”。两家都转述官方口径：模型在语音理解、指令遵循、拟人化表达等基础对话能力上有优异表现，同时新增 Agentic 工具调用与唱歌能力；已在元宝语音通话、腾讯客服等产品上线，近期也将上线腾讯云，对外提供 API 服务。[IT之家](https://www.ithome.com/1/026/825.htm)（16:41:34）进一步引述官方介绍：模型可结合上下文还原口齿含糊、话说半截或中途改口的意图，并据此判断是否联网搜索；唱歌能力与腾讯音乐 TME 灵音 AI 团队深度 Co-Design，用户可按歌手、专辑、曲风、语种、发行年份和热度组合点歌。当前可在最新版元宝 App 语音通话中选择“初语”音色试用，也可访问网页 Demo https://rtcube.cloud.tencent.com/component/hunyuan/index.html 。X 上 @woshipm 等账号转述了同一段官方表述（“今天，我们发布全新实时语音模型 Hy Realtime”）。本窗口上次扫描约为 16:32，上述稿件发布时间落在本轮 16:32–20:32 扫描窗口内。",
-    "review_14d": null
+    "review_14d": "miss|2026-11-28|q='Hy Realtime' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 633,
@@ -6327,7 +6327,7 @@
     "first_seen": "2026-11-14T00:32+08:00",
     "url": "https://openai.com/index/introducing-chatgpt-wallet",
     "excerpt": "OpenAI 于 2026 年 11 月 13 日在官网发布 [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet)，并写明 “ChatGPT Wallet begins rolling out today in dots”。产品与 American Express、Mastercard、Visa 合作，让智能体在看不到用户真实卡号的情况下完成支付，且每笔购买都需要 Face ID 或指纹等安全验证；支付网络会签发支付令牌（payment token）代替真实卡信息，符合条件的卡组织权益与争议保护仍然保留。首批面向年满 18 岁、身处美国、持有符合条件美国发行卡的 ChatGPT Pro 订阅用户，通过 dots 使用；[帮助中心](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet) 写明 Wallet 目前不在 Chat、Work 或独立 Codex 线程中提供。openai.com 站点地图在本窗口新增了该官方博文 URL；[CNBC](https://www.cnbc.com/2026/11/13/openai-chatgpt-wallet-dot-purchases.html) 标注刊发时间为 2026-11-13 10:00 AM EST（北京时间 23:00），落在本轮 20:32–00:32 扫描窗口内。上一轮 16:32 扫描只见到政策/条款页、尚未找到标注日期的正式产品发布页，因而当时未收录。",
-    "review_14d": null
+    "review_14d": "miss|2026-11-28|q='ChatGPT Wallet' pre7=24.9 last7=20.1 peak=100"
   },
   {
     "id": 634,
@@ -6337,7 +6337,7 @@
     "first_seen": "2026-11-14T00:32+08:00",
     "url": "https://solana.ai/blog/nito-solana-confidential-compute",
     "excerpt": "Solana Foundation 于 2026 年 11 月 13 日在 [solana.ai 官方博客](https://solana.ai/blog/nito-solana-confidential-compute) 以 “Launch / 13 November 2026” 发布 **Solana Confidential Compute**，并将其写成与 Nito 团队合作、经 Solana Foundation 协调推出的开源 SDK 与链上验证程序：用于校验机密计算硬件的 attestation，并在 Solana 上写下可供应用、智能体和用户查阅的公开记录；AI 计算仍在链下进行。产品页 [solana.ai/confidential-compute](https://solana.ai/confidential-compute) 写明目前在 Solana devnet 上处于 beta，安全审计进行中，仅供开发使用，主网将在审计之后。Solana Foundation 官方账号 [@SolanaFndn](https://x.com/SolanaFndn/status/2121273734237475051) 于 2026-11-13T16:07:24Z（北京时间 11 月 14 日 00:07:24）发帖 “Introducing Solana Confidential Compute … Now in beta on Solana devnet”，落在本轮 20:32–00:32 扫描窗口内。不要把它与更早的 Arcium 等第三方机密计算网络写成同一个产品。",
-    "review_14d": null
+    "review_14d": "miss|2026-11-28|q='Solana Confidential Compute' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 635,
@@ -6347,7 +6347,7 @@
     "first_seen": "2026-11-14T04:32+08:00",
     "url": "https://www.bland.ai/speech-to-speech",
     "excerpt": "Bland 官方账号 [@usebland](https://x.com/usebland/status/2121302984802152941) 于 2026-11-13T18:03:38Z（北京时间 11 月 14 日 02:03:38）发帖 “Introducing Tofu-1, Bland’s new speech-to-speech model”，并指向产品页 [bland.ai/speech-to-speech](https://www.bland.ai/speech-to-speech)。官方长帖写明：演示视频里听到的来电者、坐席和背景声全部由 Tofu-1 生成；模型为高风险通话场景训练，这些通话往往发生在风暴、公路边或有孩子哭闹的背景中；Bland 表示模型训练数据来自企业日常接到的来电，以便智能体也能应对同类情况，并邀请加入研究预览。 Bland 的 Isaiah Granet（[@zaygranet](https://x.com/zaygranet/status/2121304474178429220)，简介写明 phone operator @usebland）于 18:09:33Z（北京时间 02:09:33）发帖 “Today we’re introducing Tofu-1”，并写到它会一边说一边听、一边说一边推理，还能把真正的来电者与电视或婴儿哭声等线路上的其他声音分开。 产品页把 Tofu-1 写成 Bland 的全双工 speech-to-speech 模型、该系列的首个版本，面向银行、医疗、保险和政府等处理高风险通话的团队，研究预览目前只向有限数量的企业开放。以上发布时间落在本轮 00:32–04:32 扫描窗口内。",
-    "review_14d": null
+    "review_14d": "miss|2026-11-28|q='Tofu-1' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 636,
@@ -6357,7 +6357,7 @@
     "first_seen": "2026-11-14T12:32+08:00",
     "url": "https://www.ycombinator.com/launches/XT3-melty-gym-programmable-games-for-rl-and-evals",
     "excerpt": "Y Combinator 2026 秋季批次公司 Melty 的创始人 David Miller（[@davidmilr](https://x.com/davidmilr/status/2121320174452121635)）于 2026-11-13T19:11:56Z（北京时间 11 月 14 日 03:11:56）发帖 “Train robots in any game at massive scale. Introducing Melty Gym!”，并配有 33 秒演示视频。同一时间前后，他在 Launch YC 发布 [Melty Gym: Programmable games for RL and evals](https://www.ycombinator.com/launches/XT3-melty-gym-programmable-games-for-rl-and-evals)，官网为 [melty.gg](https://www.melty.gg)。页面写到：Melty Gym 让研究人员把自己的模型和机器人放进定制游戏，再按需要调整机制、目标和团队动态，以便快速生成空间推理与多智能体协作的训练任务；演示中有人形机器人在 GTA V 里集结、驾驶，再到定制数据中心的机柜作业。页面还列出 Melty Net、Melty MCP、Melty Chat 和已有的 Melty Mashups，并写明已在与团队共建定制训练任务，需要 RL 或评测环境可联系 david@melty.gg。该帖时间落在此前 04:32 扫描窗口（00:32–04:32，北京时间），但 04:32 与 08:32 两轮均未写入数据库，本轮 12:32 补录。",
-    "review_14d": null
+    "review_14d": "miss|2026-11-29|no Trends data for 'Melty Gym'"
   },
   {
     "id": 637,
@@ -7437,6 +7437,16 @@
     "first_seen": "2026-11-30T20:32+08:00",
     "url": "https://3d.hunyuan.tencent.com/",
     "excerpt": "腾讯混元官方账号 @TencentHunyuan 于 2026 年 11 月 30 日 20:00（北京时间）发帖宣布 “We've released Hy3D 3.6”，称这是面向专业创作的原生 3D 模型，高模更干净、细节更细、PBR 材质更适合生产，并已通过腾讯云 Token Hub API 以及 Miora、LAP、WorkRally 提供。腾讯官网同日刊发中文发布稿。11 月 27–29 日已有第三方报道，当时因缺少官方首发帖未收录；本窗口按混元官方账号与腾讯官网的公开发布立条。",
+    "review_14d": null
+  },
+  {
+    "id": 745,
+    "term": "Clipstral",
+    "source": "x+web+hf",
+    "score": 0.95,
+    "first_seen": "2026-12-01T00:32+08:00",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "excerpt": "Mistral 官方账号 @MistralAI 于 2026 年 11 月 30 日 22:11（北京时间）发帖宣布 Mistral Multimodal Embed（又名 Clipstral）：约 1.2B 参数的开源权重多模态嵌入模型，把图像、视频和多语种文本映射到同一向量空间。官方博客同日发布，权重与推理代码以 Apache 2.0 许可放在 Hugging Face。",
     "review_14d": null
   }
 ]
