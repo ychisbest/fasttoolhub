@@ -7408,5 +7408,15 @@
     "url": "https://chatterfly.tencent.com/",
     "excerpt": "腾讯于 2026 年 11 月 30 日 10:00（北京时间）正式发布 AI 原生语音助手 Chatterfly，口号为“能动口绝不动手”。官网 https://chatterfly.tencent.com/ 已上线。IT之家同日 11:08 报道称，产品不仅把语音转成文字，还能理解上下文、识别意图与场景并执行任务；Windows、macOS、Android、iOS 可下载，鸿蒙版即将发布。",
     "review_14d": null
+  },
+  {
+    "id": 742,
+    "term": "Seed Audio 1.5",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-11-30T16:32+08:00",
+    "url": "https://dreamina.capcut.com/ai-model/seedaudio-1-5",
+    "excerpt": "火山引擎于 2026 年 11 月 30 日正式推出音频创作模型 Seed Audio 1.5，官方称首次支持视频参考。Dreamina 官方账号 @dreamina_ai 于当日 15:23（北京时间）发帖宣布 “Dreamina Seed Audio 1.5 is LIVE!”。第一财经、凤凰网同日报道称，单次生成时长从约 2 分钟提升至 6 分钟，最多支持 6 个声音参考，并新增人声、音乐、音效分轨；模型已登陆即梦、剪映等平台，API 将于本周上线火山方舟。",
+    "review_14d": null
   }
 ]
