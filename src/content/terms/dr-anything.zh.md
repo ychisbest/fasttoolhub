@@ -1,0 +1,13 @@
+---
+slug: "dr-anything"
+term: "DR-Anything"
+locale: "zh"
+date: "2026-12-02T00:32+08:00"
+source: "x+web"
+score: 0.93
+url: "https://allenai.org/blog/dr-tulu2"
+excerpt: "Ai2 在 2026 年 12 月 1 日发布 DR Tulu 2 的同一篇官方博客和官方帖中，首次公布框架名 DR-Anything：它能根据文档集合和少量种子，自动生成训练问题、评分标准以及可本地运行的搜索环境，用来训练深度研究智能体。官方称，原先一次 DR Tulu 训练仅搜索 API 就要约 5000 美元，把搜索放到本地后，搜索费用约为 17.52 美元，平均等待时间从约 186 秒降到 0.8 秒。"
+intro: "**DR-Anything** 是 Allen Institute for AI（Ai2）在 2026 年 12 月 1 日与 **DR Tulu 2** 一同首次公布的开源框架，用来自动构建和扩展深度研究智能体的模拟训练环境。官方账号 [@allen_ai](https://x.com/allen_ai/status/2127798089943556132) 在介绍帖中把它称作“新的 DR-Anything 框架”，并说明：只要提供文档集合和少量锚点，它就会生成训练问题、评分标准，以及可本地运行的搜索环境，供长程强化学习使用。同日官方博客 [Introducing DR Tulu 2](https://allenai.org/blog/dr-tulu2) 把这一框架正式定名为 **DR-Anything**，并把它与首发模型 DR-Tulu2-4B 一并开源。\n\n官方对它的工作方式的说明是：从一份文档集合和一组种子（例如名称、事实，或用户点过的文档）出发，构建三部分——训练问题与评分标准、更接近真实网页的文档集合，以及一个搜索引擎。训练问题由一个已有的深度研究智能体在集合中检索相关事实后生成；为了避免环境过于“干净”，框架还会为每个问题模拟可能的检索查询，并把检索到的网页加入集合。搜索引擎使用 **BM25**，官方称有意使用更弱、更高效的检索器，既便于扩大环境规模，也更能促使智能体学习主动找信息。官方还给出一组对比数字：原版 DR Tulu 单次训练仅搜索 API 就约 **5000** 美元；用 DR-Anything 把网页预先收集并在本地提供后，搜索费用约为 **17.52** 美元（相对直播网页的 4548 美元），单次 rollout 平均搜索等待从约 **186** 秒降到 **0.8** 秒。官方称在实验中没有观察到 sim-to-real 差距，并且少至 100 道训练题就足以改善智能体在新的深度研究任务上的表现。博客末尾写明：可以用它在自己领域的文档集合上搭建环境，并继续训练 DR-Tulu2-4B。\n\n要点：\n\n- 官方发布帖：https://x.com/allen_ai/status/2127798089943556132 （2026-12-01 16:12 UTC，北京时间 12 月 2 日 00:12）；\n- 官方博客：https://allenai.org/blog/dr-tulu2 ；代码：https://github.com/allenai/dr-tulu2 ；技术报告：https://allenai.org/papers/dr-tulu2 ；\n- 这是一个**具体的框架名**，用来生成深度研究训练环境；不要把它写成通用的“模拟搜索”，也不要和同场发布的模型 **DR Tulu 2** / **DR-Tulu2-4B** 混成同一个产品。"
+explain: "## 为什么值得关注\n\n本雷达此前没有收录 “DR-Anything”。它出现在 Ai2 官方介绍 DR Tulu 2 的同一条帖子和同一篇 12 月 1 日博客里，被单独命名为一个可复用的训练环境生成框架，并随代码、环境和权重一起开源，属于本窗口的官方首发具体名字。\n\n## 边界\n\n搜索费用从约 5000 美元降到 17.52 美元、等待时间从 186 秒降到 0.8 秒、以及“没有 sim-to-real 差距”“100 道题就够用”等说法，都来自 Ai2 官方博客中的实验自述，本页不把它们写成独立第三方评测或对任意文档集合的保证。框架与模型在同一篇博客里发布，但名字、用途不同：DR-Anything 生成环境和训练任务，DR-Tulu2-4B 是在这些环境中训练出来的智能体。实际用法、依赖和许可证以当时的 GitHub 仓库和官方博客为准。"
+usage: "## 怎么跟进\n\n1. 先读官方发布帖 https://x.com/allen_ai/status/2127798089943556132 和官方博客 https://allenai.org/blog/dr-tulu2 中关于 DR-Anything 的章节，确认它是用来从文档集合和种子生成训练环境的框架；\n2. 按官方说明，代码与训练环境在 https://github.com/allenai/dr-tulu2 ，方法细节见 https://allenai.org/papers/dr-tulu2 ；官方还提到可在自己的文档集合上生成环境，并继续训练 DR-Tulu2-4B；\n3. 不要把 **DR-Anything** 写成已经内置在所有深度研究智能体里的通用功能，也不要把它与模型 **DR Tulu 2** 混成同一个产品。安装步骤以仓库 README 为准。\n\n### 链接\n\n- 官方发布帖：https://x.com/allen_ai/status/2127798089943556132 （2026-12-01 16:12 UTC，北京时间 12 月 2 日 00:12）\n- 官方博客：https://allenai.org/blog/dr-tulu2\n- 代码：https://github.com/allenai/dr-tulu2\n- 技术报告：https://allenai.org/papers/dr-tulu2\n- 配套模型权重：https://huggingface.co/allenai/DR-Tulu2-4B"
+---

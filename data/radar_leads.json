@@ -7538,5 +7538,25 @@
     "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
     "excerpt": "NVIDIA 于 2026 年 12 月 1 日在官方博客与华盛顿 GTC 新闻稿中宣布 Model Risk Bench：一套与 Microsoft 以及 Open Secure AI Alliance 等伙伴共同建设的开源模型风险管理套件，把共享风险分类、评测和针对性后训练放在一起，覆盖网络安全、数据保护、内容、人机交互和偏见等。配套仓库为 https://github.com/NVIDIA/model-risk-bench。",
     "review_14d": null
+  },
+  {
+    "id": 755,
+    "term": "DR Tulu 2",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-02T00:32+08:00",
+    "url": "https://allenai.org/blog/dr-tulu2",
+    "excerpt": "Allen Institute for AI（Ai2）官方账号 @allen_ai 于 2026 年 12 月 1 日 16:12 UTC（北京时间 12 月 2 日 00:12）发帖，宣布开源 40 亿参数深度研究智能体 DR Tulu 2。同日官方博客确认：首发型号是 DR-Tulu2-4B，用新的 DR-Anything 框架在模拟搜索环境中做强化学习训练；官方称它在 10 项基准中的 9 项上超过所评测的其他开源深度研究智能体，平均比带页面摘要器的 Tongyi DeepResearch 高 9.7 分。",
+    "review_14d": null
+  },
+  {
+    "id": 756,
+    "term": "DR-Anything",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-02T00:32+08:00",
+    "url": "https://allenai.org/blog/dr-tulu2",
+    "excerpt": "Ai2 在 2026 年 12 月 1 日发布 DR Tulu 2 的同一篇官方博客和官方帖中，首次公布框架名 DR-Anything：它能根据文档集合和少量种子，自动生成训练问题、评分标准以及可本地运行的搜索环境，用来训练深度研究智能体。官方称，原先一次 DR Tulu 训练仅搜索 API 就要约 5000 美元，把搜索放到本地后，搜索费用约为 17.52 美元，平均等待时间从约 186 秒降到 0.8 秒。",
+    "review_14d": null
   }
 ]
