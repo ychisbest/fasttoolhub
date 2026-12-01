@@ -7508,5 +7508,35 @@
     "url": "https://unlimited-svg.github.io/",
     "excerpt": "百度官方账号 @Baidu_Inc 于 2026 年 12 月 1 日 02:43 UTC（北京时间 10:43）发帖宣布 ERNIE Unlimited SVG（文心 Unlimited SVG）开源。官方称它先识别对象、轮廓、颜色和元素关系，再一笔一画把图像重绘成带精确坐标和独立图层、可继续编辑的 SVG；推理时约激活 0.5B 参数，可在本地部署。同日公开了技术博客、GitHub 仓库和 Hugging Face 权重。",
     "review_14d": null
+  },
+  {
+    "id": 752,
+    "term": "Nemotron 4",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-01T20:32+08:00",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "excerpt": "NVIDIA 官方新闻账号 @nvidianewsroom 于 2026 年 12 月 1 日 10:32 UTC（北京时间 18:32）发帖宣布扩展开源模型组合，并写明 Nemotron 4 Super 预计于 2027 年初推出。同日新闻稿确认：新的 Nemotron 4 开源模型系列面向长时间运行的编程与知识工作智能体，将首先推出 Super，随后还有 Ultra 与 Lightning；官方称 Super 在编程、数学和多语言基准上吞吐量最高可提升 5 倍。",
+    "review_14d": null
+  },
+  {
+    "id": 753,
+    "term": "Nemotron 3.5 Decision",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-01T20:32+08:00",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "excerpt": "NVIDIA 于 2026 年 12 月 1 日在华盛顿 GTC 的官方新闻稿中首次公布 Nemotron 3.5 Decision：这是 Nemotron 开源系列中的首个决策模型，约 8B 参数，计划 12 月中旬发布。官方称它用于在既定选项中快速、准确地做判断，例如给文档或工单分类、选择要用的模型或工具、判断某项操作是否符合标准，以及是否升级到更大模型或人工处理。",
+    "review_14d": null
+  },
+  {
+    "id": 754,
+    "term": "Model Risk Bench",
+    "source": "x+web",
+    "score": 0.92,
+    "first_seen": "2026-12-01T20:32+08:00",
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+    "excerpt": "NVIDIA 于 2026 年 12 月 1 日在官方博客与华盛顿 GTC 新闻稿中宣布 Model Risk Bench：一套与 Microsoft 以及 Open Secure AI Alliance 等伙伴共同建设的开源模型风险管理套件，把共享风险分类、评测和针对性后训练放在一起，覆盖网络安全、数据保护、内容、人机交互和偏见等。配套仓库为 https://github.com/NVIDIA/model-risk-bench。",
+    "review_14d": null
   }
 ]
