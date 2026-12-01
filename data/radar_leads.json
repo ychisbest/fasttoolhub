@@ -7558,5 +7558,35 @@
     "url": "https://allenai.org/blog/dr-tulu2",
     "excerpt": "Ai2 在 2026 年 12 月 1 日发布 DR Tulu 2 的同一篇官方博客和官方帖中，首次公布框架名 DR-Anything：它能根据文档集合和少量种子，自动生成训练问题、评分标准以及可本地运行的搜索环境，用来训练深度研究智能体。官方称，原先一次 DR Tulu 训练仅搜索 API 就要约 5000 美元，把搜索放到本地后，搜索费用约为 17.52 美元，平均等待时间从约 186 秒降到 0.8 秒。",
     "review_14d": null
+  },
+  {
+    "id": 757,
+    "term": "Amazon Ergo",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-02T04:32+08:00",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "excerpt": "亚马逊官方账号 @awscloud 于 2026 年 12 月 1 日 19:51 UTC（北京时间 12 月 2 日 03:51）发帖，介绍前沿开源权重模型 Amazon Ergo，面向编程与智能体工作。同日署期为 2026 年 12 月 1 日的官方介绍页写道：这是一个 1.1 万亿参数的混合专家（MoE）模型，每个 token 只激活 550 亿参数；在 Amazon Bedrock 上由 Trainium3 提供服务，输出速度超过每秒 400 个 token，定价为每百万输入 token 1 美元、每百万输出 token 3 美元。官方称它在所报告的 7 项编程基准上均位列美国开源权重模型第一。",
+    "review_14d": null
+  },
+  {
+    "id": 758,
+    "term": "CellGemma",
+    "source": "x+web+hf",
+    "score": 0.95,
+    "first_seen": "2026-12-02T04:32+08:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "excerpt": "Google DeepMind 官方账号 @GoogleDeepMind 于 2026 年 12 月 1 日 17:01 UTC（北京时间 12 月 2 日 01:01）发帖，宣布开源新模型 CellGemma，用于预测人体细胞对药物的反应。同日署期为 2026 年 12 月 1 日的 Google 官方博客写道：CellGemma 基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行；训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 扰动和真实治疗数据。官方称与学术伙伴合作，已用它找到能让耐药肿瘤细胞重新对 CAR-T 疗法产生反应的候选化合物，并在实验室验证。",
+    "review_14d": null
+  },
+  {
+    "id": 759,
+    "term": "AWS Greenlight",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-02T04:32+08:00",
+    "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+    "excerpt": "AWS 于 2026 年 12 月 1 日在官方 What's New 和 aboutamazon 介绍页宣布预览新服务 AWS Greenlight：一套自动推理（automated reasoning）服务，把自然语言或文档中的规则转成确定性策略，并在智能体外部、每次动作执行前进行检查。官方写明它可作为 Kiro 的 power，以及 Claude Code 和 Codex 的插件使用，并把策略部署到 Amazon Bedrock AgentCore Gateway 和 Strands Box。本窗口内已出现对该官方公告的讨论，本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
