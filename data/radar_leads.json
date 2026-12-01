@@ -7478,5 +7478,25 @@
     "url": "https://truffle.net/",
     "excerpt": "Truffle 官方账号 @itsalltruffles 于 2026 年 11 月 30 日 18:00 UTC（北京时间 12 月 1 日 02:00）发帖宣布 Truffle¹：一台“由你塑造”的个人电脑，连接你日常使用的应用，并在每晚根据当天使用情况训练自己的模型。官网开放订购，标价 1,999 美元或 12 期每月 180.43 美元。",
     "review_14d": null
+  },
+  {
+    "id": 749,
+    "term": "Olmicro",
+    "source": "x+web+hf",
+    "score": 0.95,
+    "first_seen": "2026-12-01T08:32+08:00",
+    "url": "https://allenai.org/blog/olmicro",
+    "excerpt": "Allen Institute for AI（Ai2）官方账号 @allen_ai 于 2026 年 11 月 30 日 16:31 UTC（北京时间 12 月 1 日 00:31）发帖宣布 Olmicro：五款完全开放的小型基础语言模型，参数量从 275M 到 2.7B，并公开训练全程的 1,707 个中间检查点以及训练数据、代码和评测结果。官方博客同日发布。",
+    "review_14d": null
+  },
+  {
+    "id": 750,
+    "term": "Alike",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-01T08:32+08:00",
+    "url": "https://alike.dev/",
+    "excerpt": "AlikeLabs 创始人兼 CEO @AddiHD02 于 2026 年 11 月 30 日 16:58 UTC（北京时间 12 月 1 日 00:58）发帖，宣布 agent 协作实验室 @AlikeLabs 带着 550 万美元 pre-seed 融资公开亮相。产品名是 Alike：一层共享环境，让 Claude Code、Codex、Cursor 等已有编码智能体通过留下的痕迹间接协作。官网 alike.dev 已开放候补和测试申请。",
+    "review_14d": null
   }
 ]
