@@ -7618,5 +7618,15 @@
     "url": "https://docs.qoder.com/qoder/forge",
     "excerpt": "阿里旗下智能体编程平台 Qoder 的官方账号 @qoder_ai_ide 于 2026 年 12 月 2 日 07:53 UTC（北京时间 15:53）发帖，介绍 Qoder Forge：它会把任务拆成阶段，协调多个智能体完成实现、测试和修复，由用户做关键决策并审阅改动与验证结果。官方文档写明，Forge 是 Qoder Desktop 里覆盖完整软件开发生命周期的目标驱动工作流；用户给出需求和验收标准，智能体规划阶段并协同实施，用户根据验证结果决定是否接受变更。Qoder 更新日志在 2026 年 12 月 1 日一条中将其写为 Forge（Beta）。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 763,
+    "term": "TEXTUR 1",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-02T20:32+08:00",
+    "url": "https://bfl.ai/blog/textur1-graswald",
+    "excerpt": "Black Forest Labs 官方账号 @bfl_ai 于 2026 年 12 月 2 日 11:45 UTC（北京时间 19:45）发帖宣布 TEXTUR 1 上线：这是 Graswald AI 面向模特上身时装图的产品，由 FLUX 3 Image 驱动；双方工程师与 Graswald 的时装团队一起做了定制，使 logo、图案和面料在 4K 图里仍贴近原产品。官方博客写明，它会把原产品细节带到 4K 成图，并在整组数字拍摄中保持同一 AI 模特形象一致。官方帖称，在 2286 次盲测对决中，TEXTUR 1 总体以 69% 的场次胜出，准确度 68%、细节 70%。产品页写明，该模型仅通过 Graswald AI 平台提供。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
