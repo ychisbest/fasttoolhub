@@ -7658,5 +7658,25 @@
     "url": "https://mistral.ai/news/keyrings-textorca-watermark",
     "excerpt": "Mistral 官方博客于 2026 年 12 月 2 日与 Keyrings 一并介绍 TextOrca：这是配套的文本水印检测器，官方称它给出有根据的保守 p 值——对指数项做概率分箱加权，并具有闭式尾部。官方写明，TextOrca 的计算不依赖于 Keyrings 自己的采样器，因此也可以给 TextSeal 的逐 token 分数打分；在同一批 TextSeal 输出上，它比 TextSeal 官方的熵加权检测器检出更多带水印回复。本窗口内 mistral.ai 站点地图新出现该官方博文；从 2026-10-01 到本窗口开始，未检索到更早的官方介绍帖。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 767,
+    "term": "Gemini 4 Live",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-03T04:32+08:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "excerpt": "Google DeepMind 官方账号 @GoogleDeepMind 于 2026 年 12 月 2 日 17:14 UTC（北京时间 12 月 3 日 01:14）发帖，宣布推出两个新的 Gemini Audio 模型，其中 Gemini 4 Live 用于快速、自然的语音对话，并可选用思考模式处理复杂任务。署期同日的 Google 官方博客写明：相对 Gemini 3.8 Live，首次音频延迟缩短到 0.39 秒（官方称快三倍以上），高思考档在 Tau Voice v2 上的分数从 65.1% 升至 79.6%；还为开发者提供主动视频、自定义音色复制，以及 2000 多种预设音色。从 2026-10-01 到本窗口开始，检索官方账号与官方博客链接，没有更早的官方介绍帖。本雷达此前未收录这一名称。",
+    "review_14d": null
+  },
+  {
+    "id": 768,
+    "term": "Gemini 4 Live Translate",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-03T04:32+08:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "excerpt": "Google DeepMind 官方账号 @GoogleDeepMind 于 2026 年 12 月 2 日 17:14 UTC（北京时间 12 月 3 日 01:14）发帖，宣布推出两个新的 Gemini Audio 模型，其中 Gemini 4 Live Translate 用于在 70 多种语言之间做更快、更准确的口语翻译。署期同日的 Google 官方博客写明：相对前代，开始翻译的等待时间从超过 3 秒降到 2 秒以内（接近减半），并改进了整体翻译准确度和扬声器/可穿戴设备上的回声抑制；官方称它在所评测的流式模型中处于翻译质量与延迟的帕累托前沿。从 2026-10-01 到本窗口开始，检索官方账号与官方博客链接，没有更早的官方介绍帖。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
