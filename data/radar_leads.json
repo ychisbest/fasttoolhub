@@ -7588,5 +7588,25 @@
     "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
     "excerpt": "AWS 于 2026 年 12 月 1 日在官方 What's New 和 aboutamazon 介绍页宣布预览新服务 AWS Greenlight：一套自动推理（automated reasoning）服务，把自然语言或文档中的规则转成确定性策略，并在智能体外部、每次动作执行前进行检查。官方写明它可作为 Kiro 的 power，以及 Claude Code 和 Codex 的插件使用，并把策略部署到 Amazon Bedrock AgentCore Gateway 和 Strands Box。本窗口内已出现对该官方公告的讨论，本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 760,
+    "term": "GPT-6.2 Cyber",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-02T12:32+08:00",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "excerpt": "OpenAI 官方账号 @OpenAI 于 2026 年 12 月 2 日 00:23–00:30 UTC（北京时间 08:23–08:30）连续发帖，称 GPT-6.2 Cyber 是其新模型，具备前所未有的网络安全能力，并且更节省 token。符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 获得提前访问。署期为 2026 年 12 月 1 日的官方合作稿《OpenAI and AWS expand partnership at re:Invent》写明：GPT-6.2 Cyber 即将登陆 Bedrock，在网络任务上更强、token 使用也更高效。本雷达此前已收录 GPT-6 Cyber 与 GPT-6.2 Astra / GPT-6.2 Sol，但未收录 GPT-6.2 Cyber 这一单独型号。",
+    "review_14d": null
+  },
+  {
+    "id": 761,
+    "term": "QBot",
+    "source": "x+web",
+    "score": 0.92,
+    "first_seen": "2026-12-02T12:32+08:00",
+    "url": "https://docs.qoder.com/qoder/qbot",
+    "excerpt": "阿里旗下智能体编程平台 Qoder 的官方账号 @qoder_ai_ide 于 2026 年 12 月 2 日 02:53 UTC（北京时间 10:53）发帖，介绍 QBot：一支 7×24 小时在线、可在云端自主完成任务的 AI 团队。用户给出目标后，QBot 会分派任务并跟进，即使笔记本电脑关机也能继续；需要批准或做决定时会回来确认。官方文档写明，2026 年 12 月 2 日 10:00 至 12 月 17 日 23:59（新加坡时间，UTC+8），Qoder 向个人与商业订阅用户提供 1000 QBot Credits 限时体验。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
