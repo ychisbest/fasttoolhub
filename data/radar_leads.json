@@ -7608,5 +7608,15 @@
     "url": "https://docs.qoder.com/qoder/qbot",
     "excerpt": "阿里旗下智能体编程平台 Qoder 的官方账号 @qoder_ai_ide 于 2026 年 12 月 2 日 02:53 UTC（北京时间 10:53）发帖，介绍 QBot：一支 7×24 小时在线、可在云端自主完成任务的 AI 团队。用户给出目标后，QBot 会分派任务并跟进，即使笔记本电脑关机也能继续；需要批准或做决定时会回来确认。官方文档写明，2026 年 12 月 2 日 10:00 至 12 月 17 日 23:59（新加坡时间，UTC+8），Qoder 向个人与商业订阅用户提供 1000 QBot Credits 限时体验。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 762,
+    "term": "Qoder Forge",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-02T16:32+08:00",
+    "url": "https://docs.qoder.com/qoder/forge",
+    "excerpt": "阿里旗下智能体编程平台 Qoder 的官方账号 @qoder_ai_ide 于 2026 年 12 月 2 日 07:53 UTC（北京时间 15:53）发帖，介绍 Qoder Forge：它会把任务拆成阶段，协调多个智能体完成实现、测试和修复，由用户做关键决策并审阅改动与验证结果。官方文档写明，Forge 是 Qoder Desktop 里覆盖完整软件开发生命周期的目标驱动工作流；用户给出需求和验收标准，智能体规划阶段并协同实施，用户根据验证结果决定是否接受变更。Qoder 更新日志在 2026 年 12 月 1 日一条中将其写为 Forge（Beta）。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
