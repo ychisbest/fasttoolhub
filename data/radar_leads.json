@@ -7628,5 +7628,35 @@
     "url": "https://bfl.ai/blog/textur1-graswald",
     "excerpt": "Black Forest Labs 官方账号 @bfl_ai 于 2026 年 12 月 2 日 11:45 UTC（北京时间 19:45）发帖宣布 TEXTUR 1 上线：这是 Graswald AI 面向模特上身时装图的产品，由 FLUX 3 Image 驱动；双方工程师与 Graswald 的时装团队一起做了定制，使 logo、图案和面料在 4K 图里仍贴近原产品。官方博客写明，它会把原产品细节带到 4K 成图，并在整组数字拍摄中保持同一 AI 模特形象一致。官方帖称，在 2286 次盲测对决中，TEXTUR 1 总体以 69% 的场次胜出，准确度 68%、细节 70%。产品页写明，该模型仅通过 Graswald AI 平台提供。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 764,
+    "term": "MolmoWeb 2",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-03T00:32+08:00",
+    "url": "https://allenai.org/blog/molmoweb2",
+    "excerpt": "Allen Institute for AI 官方账号 @allen_ai 于 2026 年 12 月 2 日 16:24 UTC（北京时间 12 月 3 日 00:24）发帖介绍 MolmoWeb 2：一组开源权重的视觉网页智能体，提供 4B、9B、27B 三档，并同步放出训练数据。官方博客写明，它在真实网站上用强化学习训练，用来完成较长的浏览任务；开发者可以在此基础上适配自己的网站与工作流。评测方面，官方称 27B 在 Online-Mind2Web 上的任务成功率从监督微调后的 64.8% 升至强化学习后的 75.3%，在 Odysseys 上的完美完成率从 37.8% 升至 46.0%。本雷达此前未收录这一名称。",
+    "review_14d": null
+  },
+  {
+    "id": 765,
+    "term": "Keyrings",
+    "source": "sitemap+web",
+    "score": 0.93,
+    "first_seen": "2026-12-03T00:32+08:00",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "excerpt": "Mistral 官方博客于 2026 年 12 月 2 日发表 Keyrings and TextOrca：介绍 Keyrings，一种保持多样性、不扭曲输出分布的大模型文本水印方法。官方写明，它在采样时用秘密伪随机函数和 Gumbel-max 抽样，不对模型的 logit 加偏置或重新加权，每一步仍精确服从模型原来的下一个 token 分布；每次请求会选用一组隐藏密钥环，以保留同一提示反复生成时的多样性。可选用 Copula 混合，用少量检测能力换取更多多样性。官方称，在 256 token 的 ML4 输出、目标误报率 0.1% 的条件下，Keyrings 与 Keyrings + Copula 的检测率为 91%–95%，并支持推测解码。该方法保证已用 Lean 4 做机器检查。本窗口内 mistral.ai 站点地图新出现该官方博文；从 2026-10-01 到本窗口开始，未检索到 @MistralAI 或 mistral.ai 链接中的更早官方介绍帖。本雷达此前未收录这一名称。",
+    "review_14d": null
+  },
+  {
+    "id": 766,
+    "term": "TextOrca",
+    "source": "sitemap+web",
+    "score": 0.93,
+    "first_seen": "2026-12-03T00:32+08:00",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "excerpt": "Mistral 官方博客于 2026 年 12 月 2 日与 Keyrings 一并介绍 TextOrca：这是配套的文本水印检测器，官方称它给出有根据的保守 p 值——对指数项做概率分箱加权，并具有闭式尾部。官方写明，TextOrca 的计算不依赖于 Keyrings 自己的采样器，因此也可以给 TextSeal 的逐 token 分数打分；在同一批 TextSeal 输出上，它比 TextSeal 官方的熵加权检测器检出更多带水印回复。本窗口内 mistral.ai 站点地图新出现该官方博文；从 2026-10-01 到本窗口开始，未检索到更早的官方介绍帖。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
