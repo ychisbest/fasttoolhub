@@ -7698,5 +7698,25 @@
     "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/",
     "excerpt": "Spring 官方账号 @springcentral 于 2026 年 12 月 3 日 09:19:47 UTC（北京时间 17:19）发帖 “Introducing Spring AI Agent”，宣布面向 Java 和 Kotlin 的类型安全智能体基础项目，并链接到署期同日、由 Sébastien Deleuze 撰写的 spring.io 官方博客。官方写明：它建立在 Spring AI 2.1 之上，提供 Agent<I, O> 抽象、类型安全的图式编排、持久化执行、A2A 互操作，以及面向虚拟线程的流式处理；目前在 spring-projects-experimental/spring-ai-agent 孵化，计划并入 2027 年 5 月发布的 Spring AI 3.0。JetBrains 同日发文确认这是与 Spring 团队的战略合作，设计受到 Koog 启发。从 2026-01-01 到本窗口开始，检索官方账号 @springcentral，没有更早的官方介绍帖。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 771,
+    "term": "MiniMax M4",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-04T00:32+08:00",
+    "url": "https://www.minimax.io/blog/m4",
+    "excerpt": "MiniMax 官方账号 @MiniMax_AI 于 2026 年 12 月 3 日 15:15:47 UTC（北京时间 23:15）发帖 “Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints”，并发布同日官方研究博客，宣布 natively multimodal 的 MoE 旗舰模型 MiniMax M4：总参数 2.74 万亿、每 token 激活 660 亿、上下文 100 万 token。官方写明它是公司迄今训练过的最强模型，并介绍新的稀疏注意力机制 MSA2 与配套系统 MFlashKV，以降低对 HBM 容量的依赖；API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元、缓存输入 0.05 美元。权重将在完成安全评估后于未来数周开源。检索官方账号在该介绍帖之前的 M4 相关帖，结果为 0。本雷达此前因没有官方发布而暂缓收录，本次按官方首次介绍收录。",
+    "review_14d": null
+  },
+  {
+    "id": 772,
+    "term": "Crashtral",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-04T00:32+08:00",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "excerpt": "Mistral 官方账号 @MistralAI 于 2026 年 12 月 3 日 14:02:31 UTC（北京时间 22:02）发帖 “Introducing Mistral Crash Dynamics, aka Crashtral”，并链接到同日官方博客，宣布 Forged 系列中的首个物理基础模型：可在数秒内预测整车正面碰撞轨迹（结构如何运动、变形并传递应力），而传统高精度仿真可能长达 24 小时。官方写明这是预览版，权重计划于 2027 年 1 月在 Hugging Face 开源；论文为 arXiv:2612.04257（Crashtral: A Foundation Model for Full-Vehicle Crash Simulation），最大版本约 15 亿参数，预训练使用约 4 万次整车碰撞仿真。检索官方账号在该介绍帖之前关于 Crashtral / Crash Dynamics 的帖子，结果为 0。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
