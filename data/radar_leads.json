@@ -7688,5 +7688,15 @@
     "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "excerpt": "Tether AI Research（QVAC）于 2026 年 12 月 3 日在官方 Hugging Face 博客宣布推出 VisionPsy2：面向端侧的下一代轻量多模态视觉语言模型家族，同时放出主力约 850M 的 VisionPsy2-850M 和压缩到约 490M 的 VisionPsy2-490M。官方写明，二者按 Apache 2.0 开放权重（safetensors 与 GGUF），用于研究和教育；可在 Transformers、vLLM 以及 llama.cpp 和 QVAC SDK 中运行。博客给出的研究团队自评（同一套评测、非 thinking 模式）称，VisionPsy2-850M 在 26 项公开基准上的归一化均分为 69.30，是其所测 4B 以下视觉语言模型中最高，并称可与更大的 Qwen3.5-2B（69.25）等模型相比。Hugging Face 仓库的 “initial release” 提交时间为 2026-12-02T20:04:15Z，官方博客署期 12 月 3 日，README 于 2026-12-03T05:13Z–05:16Z 更新；从 2026-11-01 到本窗口开始，检索不到更早的公开讨论或官方介绍帖。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 770,
+    "term": "Spring AI Agent",
+    "source": "x+web",
+    "score": 0.92,
+    "first_seen": "2026-12-03T20:32+08:00",
+    "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/",
+    "excerpt": "Spring 官方账号 @springcentral 于 2026 年 12 月 3 日 09:19:47 UTC（北京时间 17:19）发帖 “Introducing Spring AI Agent”，宣布面向 Java 和 Kotlin 的类型安全智能体基础项目，并链接到署期同日、由 Sébastien Deleuze 撰写的 spring.io 官方博客。官方写明：它建立在 Spring AI 2.1 之上，提供 Agent<I, O> 抽象、类型安全的图式编排、持久化执行、A2A 互操作，以及面向虚拟线程的流式处理；目前在 spring-projects-experimental/spring-ai-agent 孵化，计划并入 2027 年 5 月发布的 Spring AI 3.0。JetBrains 同日发文确认这是与 Spring 团队的战略合作，设计受到 Koog 启发。从 2026-01-01 到本窗口开始，检索官方账号 @springcentral，没有更早的官方介绍帖。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
