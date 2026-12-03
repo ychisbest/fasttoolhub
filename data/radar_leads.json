@@ -7678,5 +7678,15 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "excerpt": "Google DeepMind 官方账号 @GoogleDeepMind 于 2026 年 12 月 2 日 17:14 UTC（北京时间 12 月 3 日 01:14）发帖，宣布推出两个新的 Gemini Audio 模型，其中 Gemini 4 Live Translate 用于在 70 多种语言之间做更快、更准确的口语翻译。署期同日的 Google 官方博客写明：相对前代，开始翻译的等待时间从超过 3 秒降到 2 秒以内（接近减半），并改进了整体翻译准确度和扬声器/可穿戴设备上的回声抑制；官方称它在所评测的流式模型中处于翻译质量与延迟的帕累托前沿。从 2026-10-01 到本窗口开始，检索官方账号与官方博客链接，没有更早的官方介绍帖。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 769,
+    "term": "VisionPsy2",
+    "source": "hf+web",
+    "score": 0.93,
+    "first_seen": "2026-12-03T16:32+08:00",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "excerpt": "Tether AI Research（QVAC）于 2026 年 12 月 3 日在官方 Hugging Face 博客宣布推出 VisionPsy2：面向端侧的下一代轻量多模态视觉语言模型家族，同时放出主力约 850M 的 VisionPsy2-850M 和压缩到约 490M 的 VisionPsy2-490M。官方写明，二者按 Apache 2.0 开放权重（safetensors 与 GGUF），用于研究和教育；可在 Transformers、vLLM 以及 llama.cpp 和 QVAC SDK 中运行。博客给出的研究团队自评（同一套评测、非 thinking 模式）称，VisionPsy2-850M 在 26 项公开基准上的归一化均分为 69.30，是其所测 4B 以下视觉语言模型中最高，并称可与更大的 Qwen3.5-2B（69.25）等模型相比。Hugging Face 仓库的 “initial release” 提交时间为 2026-12-02T20:04:15Z，官方博客署期 12 月 3 日，README 于 2026-12-03T05:13Z–05:16Z 更新；从 2026-11-01 到本窗口开始，检索不到更早的公开讨论或官方介绍帖。本雷达此前未收录这一名称。",
+    "review_14d": null
   }
 ]
