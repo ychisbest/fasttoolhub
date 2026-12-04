@@ -7778,5 +7778,15 @@
     "url": "https://ideogram.ai/features/cli/",
     "excerpt": "Ideogram 官方账号 @ideogram_ai 于 2026 年 12 月 3 日 18:44:53 UTC（北京时间 12 月 4 日 02:44）发帖 “Introducing Ideogram CLI”，宣布官方命令行客户端，可在 Claude Code、Codex、Cursor 或普通终端里生成图像、视频和矢量图并做精确编辑；同日 18:59:19 UTC 再次发帖，链接到产品页 https://ideogram.ai/features/cli/ 。官方写明按量付费、无需订阅，可用 `uv tool install ideogram-cli`、pipx 或 Homebrew 安装，登录后通过 `ideogram run` 调用 Ideogram API 的各个端点。检索官方账号在 18:44 之前关于 Ideogram CLI 的帖子，结果为 0。PyPI 上 ideogram-cli 0.1.82 曾于 2026-11-23 上传，本窗口按官方账号首次介绍收录。本雷达此前未收录这一名称。",
     "review_14d": null
+  },
+  {
+    "id": 779,
+    "term": "Qwen4-35B-A3B",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-04T12:32+08:00",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "excerpt": "阿里巴巴通义千问官方账号 @Alibaba_Qwen 于 2026 年 12 月 4 日 02:06:17 UTC（北京时间 12 月 4 日 10:06）发帖，宣布 Qwen4-35B-A3B 以 Apache 2.0 开源权重，可直接用于真实任务。官方帖写明：这是原生多模态 MoE 模型，总参数 350 亿、每步约激活 30 亿，原生上下文 100 万 token；并称其表现优于稠密的 Qwen3.8-27B，在约三分之一体量下可与 Qwen3.8-Flash-Next 相当。官方权重仓库为 Hugging Face 上的 Qwen/Qwen4-35B-A3B；Hugging Face 于同日发布博文 Welcome Qwen 4: Cutting-edge intelligence on-device。同窗口内 @alibaba_cloud 亦转发开源说明，官方还称 API 已在 Qwen Cloud 上线。检索该介绍之前（截止 2026-12-04T00:25:00Z）带 Qwen4-35B-A3B / Qwen4-35B 且来自 @Alibaba_Qwen 或 @alibaba_cloud、或含 introducing / announcing / open-weight 的官方介绍帖，未见早于本窗的官方首发；此前公开讨论以框架预合并与泄密传闻为主。2026 年 12 月 3 日 07:38 UTC 仍有公开说明称尚无官方发布消息。本雷达此前已收录 Qwen4-27B / Qwen4-Max，但未收录 Qwen4-35B-A3B 这一具体开源型号。",
+    "review_14d": null
   }
 ]
