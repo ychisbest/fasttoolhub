@@ -7798,5 +7798,15 @@
     "url": "https://www.datalab.to/blog/introducing-lumen-extract",
     "excerpt": "Datalab 官方博客于 2026 年 12 月 4 日发表 Introducing Lumen Extract（页面 Last-Modified 为 19:05:49 UTC，北京时间 12 月 5 日 03:05），宣布推出 Lumen 系列最新模型 Lumen Extract，用于结构化抽取。官方写明：在 OmniExtractBench 上，accurate 模式得分为 95.13%，balanced 模式为 94.69%，并称价格约为竞品抽取 API 的十分之一；两种模式现已为美国客户上线，为 /api/v1/extract 与 playground 提供支持，现有调用方式不必修改。上一轮扫描（截至 16:32 UTC）的 sitemap 中尚无该页；检索该名称至本窗口结束，未见更早的官方介绍帖。本雷达此前已收录 Lumen Parse Flash，但未收录 Lumen Extract。",
     "review_14d": null
+  },
+  {
+    "id": 781,
+    "term": "Finance Last Exam",
+    "source": "sitemap+web",
+    "score": 0.93,
+    "first_seen": "2026-12-05T20:32+08:00",
+    "url": "https://www.minimax.io/blog/finance-last-exam",
+    "excerpt": "MiniMax 官方博客于 2026 年 12 月 5 日发表 MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?，宣布推出由从业者共建的金融智能体基准 Finance Last Exam（FLE）v1.0。官方写明：与约 40 名来自全球买方超大型基金、大型投行、顶级战略咨询、资管和保险机构的资深从业者共同创建；覆盖 5 个高杠杆垂类、28 个需数小时至数日完成的工作流、1,335 条原子二元检查，以及 89 条董事总经理（MD）级硬红线门槛，并对 8 个前沿模型做了逾 1,300 次离线沙盒评测。官方给出的 Brief（简短任务指令）带门槛均分为 27.6，八个模型中没有一个达到 40/100（最高为 Claude Opus 5.5 的 38.3）；未设门槛的 Brief 均分为 49.8。方法与排行榜在项目网站 financelastexam.ai 公开，可执行任务包作为受控私有评测套件保留。本窗口对 minimax.io 的 sitemap 扫描（相对上一轮截至 08:32 UTC 的基线）新增了该官方博文；检索该名称自 2026-10-01 至本窗口结束，未见 @MiniMax_AI 的官方介绍帖，最早公开讨论见于 2026-12-05T10:51:27Z。本雷达此前已收录 Science's Last Exam，但未收录 Finance Last Exam。",
+    "review_14d": null
   }
 ]
