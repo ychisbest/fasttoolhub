@@ -7808,5 +7808,45 @@
     "url": "https://www.minimax.io/blog/finance-last-exam",
     "excerpt": "MiniMax 官方博客于 2026 年 12 月 5 日发表 MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?，宣布推出由从业者共建的金融智能体基准 Finance Last Exam（FLE）v1.0。官方写明：与约 40 名来自全球买方超大型基金、大型投行、顶级战略咨询、资管和保险机构的资深从业者共同创建；覆盖 5 个高杠杆垂类、28 个需数小时至数日完成的工作流、1,335 条原子二元检查，以及 89 条董事总经理（MD）级硬红线门槛，并对 8 个前沿模型做了逾 1,300 次离线沙盒评测。官方给出的 Brief（简短任务指令）带门槛均分为 27.6，八个模型中没有一个达到 40/100（最高为 Claude Opus 5.5 的 38.3）；未设门槛的 Brief 均分为 49.8。方法与排行榜在项目网站 financelastexam.ai 公开，可执行任务包作为受控私有评测套件保留。本窗口对 minimax.io 的 sitemap 扫描（相对上一轮截至 08:32 UTC 的基线）新增了该官方博文；检索该名称自 2026-10-01 至本窗口结束，未见 @MiniMax_AI 的官方介绍帖，最早公开讨论见于 2026-12-05T10:51:27Z。本雷达此前已收录 Science's Last Exam，但未收录 Finance Last Exam。",
     "review_14d": null
+  },
+  {
+    "id": 782,
+    "term": "Vidu S3",
+    "source": "x+github+web",
+    "score": 0.95,
+    "first_seen": "2026-12-08T00:32+08:00",
+    "url": "https://x.com/ViduAI_official/status/2129940341440786600",
+    "excerpt": "生数科技（Shengshu Technology）官方账号 @ViduAI_official 于 2026-12-07T14:05:24Z（北京时间 22:05:24）发帖宣布 “Vidu S3 is now open source!”，介绍 Vidu S3：面向实时互动与视频编辑的模型系列，口号为 “Vidu S3: Live. Lively. Alive.”。官方帖列出开源资源：GitHub 仓库 shengshu-ai/Vidu-S3（创建于 2026-12-07T12:41:56Z）、Hugging Face 与 ModelScope 上的 GensPI/Vidu-S3 权重，以及技术报告 arXiv:2612.05429。官方写明新能力包括 S3-Avatar（自然语音、口型、表情与实时动作，身份与运动保持连贯）和 S3-Editing（可在实时流中更换服装、角色、背景或添加特效）。随后官方帖给出试用页 https://www.vidu.com/vidu-stream，并称在 StreamEval 的对话与表演两项上排名第一、复杂多步指令成功率提升 2.6 倍，可在消费级 GPU 上实时输出 1080p。同日官方还宣布已获 vLLM-Omni 与 SGLang 支持。检索该名称在本窗口内的官方介绍帖即上述开源宣布；2026-12-03 的技术报告已预告权重将于 12 月 7 日起公开，但本雷达此前未收录 Vidu S3。",
+    "review_14d": null
+  },
+  {
+    "id": 783,
+    "term": "Transcribe 2.0",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-08T00:32+08:00",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "excerpt": "Cohere 官方账号 @cohere 于 2026-12-07T14:31:24Z（北京时间 22:31:24）发帖宣布 “Introducing Transcribe 2.0.”，称其为开源语音识别模型，同时提供 Nano 尺寸，并以 Apache 2.0 许可发布。官方博客同日发表 Cohere Transcribe 2: Leading Open-Weight Speech Recognition（https://cohere.com/blog/transcribe-2），标题写作 Introducing Transcribe 2，模型 ID 为 cohere-transcribe-2.0（2B）与 cohere-transcribe-2.0-nano（450M）。官方写明：Transcribe 2 在 Hugging Face Open ASR Leaderboard 的英语与多语种轨道上为开源权重第一；七个公开英语数据集词错误率 4.39%，较 2026 年 3 月的原版 Cohere Transcribe 下降 1.87 个百分点，较 OpenAI Whisper large-v3 低 3.45 个百分点。官方还列出词级时间戳、自动语种检测、逐字/顺滑（verbatim/clean）模式，以及 Apache 2.0 权重和二十余个首日合作应用。本雷达此前未收录 Transcribe 2.0。",
+    "review_14d": null
+  },
+  {
+    "id": 784,
+    "term": "Transcribe 2 Nano",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-08T00:32+08:00",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "excerpt": "Cohere 在同一条官方发布线程中于 2026-12-07T14:31:27Z 发帖宣布 “We’re also launching Transcribe Nano, 2.0's small yet mighty sibling.”，官方博客称之为 Transcribe 2 Nano，模型 ID 为 cohere-transcribe-2.0-nano，参数量 450M。官方写明：它是 10 亿参数以下最准确的开源权重模型，以原版 Transcribe 约四分之一的体积接近其准确率，面向端侧与开发者社区；英语词错误率 5.22%，官方称其在英语上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3；离线吞吐量可超过 20,000 倍实时。许可同样为 Apache 2.0，并与 Transcribe 2.0 共享词级时间戳、自动语种检测和 verbatim/clean 模式。本雷达将其作为与 Transcribe 2.0 并列的单独名称收录。",
+    "review_14d": null
+  },
+  {
+    "id": 785,
+    "term": "HappyWan",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-08T00:32+08:00",
+    "url": "https://www.happywan.com/",
+    "excerpt": "阿里巴巴 ATH 团队的官方产品账号 @HappyWanAI 于 2026-12-07T15:56:01Z（北京时间 23:56:01）发帖 “Introducing HappyWan, Alibaba's next-generation video model.”，列出一次生成 45 秒完整故事、最多 70 路全模态参考、精确剪辑、多风格写实画面，以及数十种语言与方言。随后 @alibaba_cloud 于 16:26:17Z 发长帖宣布 “We’re launching HappyWan, the next-generation video model from ATH at Alibaba.”，@AlibabaGroup 亦转发介绍，并称其为“全球首个可一次直出 45 秒片段的视频模型”。官方网站为 https://www.happywan.com/ ，API 申请入口包括 QwenCloud 与阿里云 Model Studio。@runwayml 官方发帖称 “HappyWan is here. Now available in Runway.” 本窗口对站点地图的扫描也新增了 Higgsfield 的 /happy-wan 页面与 ImagineArt 的 /models/wan-4 列表。窗口开始前，社区已用 Black Falcon / Wan 4.0 等代号讨论该模型，但官方产品名 HappyWan 的实验室介绍出现在本窗口。本雷达此前未收录 HappyWan。",
+    "review_14d": null
   }
 ]
