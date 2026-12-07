@@ -7848,5 +7848,25 @@
     "url": "https://www.happywan.com/",
     "excerpt": "阿里巴巴 ATH 团队的官方产品账号 @HappyWanAI 于 2026-12-07T15:56:01Z（北京时间 23:56:01）发帖 “Introducing HappyWan, Alibaba's next-generation video model.”，列出一次生成 45 秒完整故事、最多 70 路全模态参考、精确剪辑、多风格写实画面，以及数十种语言与方言。随后 @alibaba_cloud 于 16:26:17Z 发长帖宣布 “We’re launching HappyWan, the next-generation video model from ATH at Alibaba.”，@AlibabaGroup 亦转发介绍，并称其为“全球首个可一次直出 45 秒片段的视频模型”。官方网站为 https://www.happywan.com/ ，API 申请入口包括 QwenCloud 与阿里云 Model Studio。@runwayml 官方发帖称 “HappyWan is here. Now available in Runway.” 本窗口对站点地图的扫描也新增了 Higgsfield 的 /happy-wan 页面与 ImagineArt 的 /models/wan-4 列表。窗口开始前，社区已用 Black Falcon / Wan 4.0 等代号讨论该模型，但官方产品名 HappyWan 的实验室介绍出现在本窗口。本雷达此前未收录 HappyWan。",
     "review_14d": null
+  },
+  {
+    "id": 786,
+    "term": "Vernier",
+    "source": "x+web",
+    "score": 0.93,
+    "first_seen": "2026-12-08T04:32+08:00",
+    "url": "https://x.com/allen_ai/status/2129988802512830736",
+    "excerpt": "艾伦人工智能研究所（Ai2）官方账号 @allen_ai 于 2026-12-07T17:17:58Z（北京时间 12 月 8 日 01:17:58）发布线程首帖：“Vernier, our new open model, adds that detail down to 100 meters.” 官方博客 https://allenai.org/blog/weather-downscaling 标注 2026 年 12 月 7 日。Vernier 把 NOAA 的 3 公里 HRRR 预报细化到 100 米，输出 2 米气温、2 米露点和 10 米风。官方称在未见过的站点与月份上，相对 HRRR 风速误差下降 59%、气温 26%、露点 38%。代码、权重与训练数据开放。论文 arXiv:2611.39922 于 11 月 29 日提交，12 月 5 日起有社区转述 Hugging Face 发布，但官方 @allen_ai 介绍线程在本窗口，本雷达此前未收录。",
+    "review_14d": null
+  },
+  {
+    "id": 787,
+    "term": "Live Search Arena",
+    "source": "x+sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-08T04:32+08:00",
+    "url": "https://x.com/epochal/status/2130005907098743106",
+    "excerpt": "Epochal 官方账号 @epochal 于 2026-12-07T18:25:56Z（北京时间 12 月 8 日 02:25:56）发帖：“Today, we share our methodology of benchmarking search engines. Introducing Live Search Arena!” 官方称它使用来自实时数据源的新鲜搜索查询，并排比较两组搜索结果，查询和评判结论公开并在 https://arena.epochal.com/ 持续刷新。本窗口站点地图新增官方博客 https://epochal.com/blog/introducing-live-search-arena 。社区 12 月 4 日、6 日已有提及；12 月 3 日官方另介绍过 Epochal Live Search API。本雷达已收录 Epochal 与 Epochal Time Portal，此前未收录 Live Search Arena。",
+    "review_14d": null
   }
 ]
