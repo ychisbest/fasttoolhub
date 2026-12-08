@@ -7868,5 +7868,15 @@
     "url": "https://x.com/epochal/status/2130005907098743106",
     "excerpt": "Epochal 官方账号 @epochal 于 2026-12-07T18:25:56Z（北京时间 12 月 8 日 02:25:56）发帖：“Today, we share our methodology of benchmarking search engines. Introducing Live Search Arena!” 官方称它使用来自实时数据源的新鲜搜索查询，并排比较两组搜索结果，查询和评判结论公开并在 https://arena.epochal.com/ 持续刷新。本窗口站点地图新增官方博客 https://epochal.com/blog/introducing-live-search-arena 。社区 12 月 4 日、6 日已有提及；12 月 3 日官方另介绍过 Epochal Live Search API。本雷达已收录 Epochal 与 Epochal Time Portal，此前未收录 Live Search Arena。",
     "review_14d": null
+  },
+  {
+    "id": 788,
+    "term": "Beam 2",
+    "source": "x+web",
+    "score": 0.92,
+    "first_seen": "2026-12-08T08:32+08:00",
+    "url": "https://x.com/reflection_ai/status/2130038467321380880",
+    "excerpt": "Reflection 官方账号 @reflection_ai 于 2026-12-07T20:35:19Z（北京时间 12 月 8 日 04:35:19）发帖：“Pretraining for Beam 2 is complete. Beam 2 is our 839B-parameter (39B active) MoE model trained on 30.7T tokens.” 官方称，在留出困惑度上，预训练基座优于 Beam Base，计算效率提升 2 倍，并优于其评测的所有其他开源权重基座模型。官方博客 Pretraining Beam 2（https://reflection.ai/blog/pretraining-beam2）标注 2026 年 12 月 8 日。官方写明中期训练和后训练仍在进行。本窗口开始于 2026-12-07T20:32:00Z，该官方帖在窗口内。本雷达已收录 Beam，此前未收录 Beam 2。",
+    "review_14d": null
   }
 ]
