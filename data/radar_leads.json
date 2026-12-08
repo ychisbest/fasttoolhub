@@ -7878,5 +7878,15 @@
     "url": "https://x.com/reflection_ai/status/2130038467321380880",
     "excerpt": "Reflection 官方账号 @reflection_ai 于 2026-12-07T20:35:19Z（北京时间 12 月 8 日 04:35:19）发帖：“Pretraining for Beam 2 is complete. Beam 2 is our 839B-parameter (39B active) MoE model trained on 30.7T tokens.” 官方称，在留出困惑度上，预训练基座优于 Beam Base，计算效率提升 2 倍，并优于其评测的所有其他开源权重基座模型。官方博客 Pretraining Beam 2（https://reflection.ai/blog/pretraining-beam2）标注 2026 年 12 月 8 日。官方写明中期训练和后训练仍在进行。本窗口开始于 2026-12-07T20:32:00Z，该官方帖在窗口内。本雷达已收录 Beam，此前未收录 Beam 2。",
     "review_14d": null
+  },
+  {
+    "id": 789,
+    "term": "LingDT-Decision-Fast-1.0",
+    "source": "x+hf+web",
+    "score": 0.9,
+    "first_seen": "2026-12-08T12:32+08:00",
+    "url": "https://x.com/AntLingAGI/status/2130124438154977742",
+    "excerpt": "蚂蚁 Ling 官方账号 @AntLingAGI 于 2026-12-08T02:16:56Z（北京时间 12 月 8 日 10:16:56）发布线程首帖：“Introducing LingDT-Decision-Fast-1.0, Ant Digital’s new open-source decision model built on Ant Ling’s Ling-3.0-tiny.” 官方列出：10 个信息抽取基准宏平均 66.65%，在 9 个参评模型中排名第 1；15 个单选基准宏平均准确率 85.56%，优于 Jev 1.13.0；相对 4B 前代请求吞吐量最高提升 2.83 倍。线程后续帖写明基于 79 亿总参数 / 约 13 亿激活的 MoE 骨干，采用混合线性注意力（KDA + Gated MLA，3:1），带原生非自回归决策与抽取头；一个模型原生支持四类任务 Noul、Choice、Score、Extraction；已开源，可在 OpenRouter 免费试用。Hugging Face 仓库 antdigital-ai/LingDT-Decision-Fast-1.0 创建于 2026-12-07T09:49:11Z。第三方早在 2026 年 11 月 26 日起就提到该模型在 OpenRouter 上的免费端点，但官方账号的 “Introducing” 介绍帖在本窗口（2026-12-08T00:32:00Z 至 04:32:00Z）内。本雷达此前未收录 LingDT。",
+    "review_14d": null
   }
 ]
