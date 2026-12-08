@@ -1,0 +1,13 @@
+---
+slug: "vega"
+term: "Vega"
+date: "2026-12-09T04:32+08:00"
+source: "x+web"
+score: 0.9
+url: "https://x.com/NianticSpatial/status/2130347171857748032"
+locale: "zh"
+excerpt: "Niantic Spatial 官方账号 @NianticSpatial 于 2026-12-08T17:02:00Z（北京时间 12 月 9 日 01:02:00）发帖：“Introducing Vega, Niantic Spatial’s real-world foundation model for physical AI. • Reconstruct metric 3D over 15× faster on one GPU • Rebuild at city scale over 500× faster: San Francisco in street-level detail in one weekend • Build visual positioning maps in seconds…” 官方博客《Introducing Vega》（https://www.nianticspatial.com/blog/vega，日期 2026 年 12 月 8 日）写明：Vega 把普通图像转成照片级、带真实尺度的 3D 重建，范围从单个物体到整座城市；标准输入下比此前的最佳方法快 15 倍以上（1 分钟 360° 视频约 1 分钟重建，25 英亩无人机测绘不到 2 分钟）；城市级重建快 500 倍以上，一个包含 150 亿个高斯的旧金山高斯泼溅在一个周末内建成；几秒内即可建立数百平方米的视觉定位地图；能匹配夜间、极端视角或多年以后拍摄的图像。博客称 Vega 是多模态统一模型，采用混合专家结构，目标是让各种空间输入（手机视频、无人机测绘、LiDAR、卫星图像、历史地图）汇入同一个紧凑的“神经地图”。应用场景包括现场巡检、GPS 失效时的定位，以及具身智能的 real-to-sim。本雷达此前未收录 Vega。"
+intro: "**Vega** 是 **Niantic Spatial**（Pokémon GO 开发商分拆出来的空间智能公司）推出的面向物理 AI 的真实世界基础模型。Niantic Spatial 官方账号 [@NianticSpatial](https://x.com/NianticSpatial) 于 2026-12-08T17:02:00Z（北京时间 12 月 9 日 01:02:00）发帖：[“Introducing Vega, Niantic Spatial’s real-world foundation model for physical AI.”](https://x.com/NianticSpatial/status/2130347171857748032)\n\n官方博客 [Introducing Vega](https://www.nianticspatial.com/blog/vega)（2026 年 12 月 8 日）写明 Vega 目前能做到：\n\n- **重建速度提升 15 倍以上**：标准输入下超过此前的最佳方法。1 分钟 360° 视频约 1 分钟重建；小物体 55 秒；25 英亩无人机测绘不到 2 分钟；大型水下场地 2 分 47 秒（单 GPU）。\n- **从场地扩展到城市，快 500 倍以上**：以街道级细节重建一座城市，一个包含 150 亿个高斯的旧金山高斯泼溅在一个周末内建成。\n- **几秒内建立视觉定位地图**：几秒内可绘制数百平方米，并称在多个公开定位基准上误差最低。\n- **困难条件下定位**：可以匹配夜间、极端视角或多年以后拍摄的图像，包括用历史照片与同一张地图匹配。\n\n技术上，博客称 Vega 采用前馈方式，一次性预测场景；计算成本随场地的大小和细节增长，而不是随图像数量增长。它以 3D 高斯泼溅形式重建场景，同时重建墙面、镜面、玻璃等表面的几何，并输出可用于仿真和巡检的 3D 网格。Vega 是多模态统一模型，采用混合专家结构，目标是把手机视频、无人机测绘、LiDAR、卫星图像和历史地图等输入汇入同一个紧凑的“神经地图”；博客称一条街道的神经地图只需几 MB。\n\n官方列出的应用：智能现场作业（帮助巡检人员和巡检机器人在巡检或维护前定位已建图的资产）、GPS 失效时的定位、具身智能的 real-to-sim（重建部署场地用于机器人训练和测试，再用同一张地图在现场定位机器人）。"
+explain: "## 为什么值得关注\n\n这是 Niantic Spatial 官方账号在本窗口内首次发布 **Vega**，官方博客同日上线。本雷达此前未收录 Vega，也未收录 Niantic Spatial 的其他产品。\n\n它是一个具体的模型名。需要注意“Vega”这个词本身比较常见，本条特指 Niantic Spatial 的物理 AI 基础模型。\n\n它的定位是让机器理解真实世界：把照片、视频和传感器数据转成带真实尺度的 3D 重建和定位地图，服务于机器人导航、现场巡检和仿真训练。\n\n## 局限\n\n官方博客中的速度和精度数字是公司自己给出的说法，部分图表标注为示意（ILLUSTRATIVE）。官方账号在回复中提到可以加入 waitlist，说明 Vega 处于早期开放阶段；本条不假设它已经全面开放。博客没有给出模型参数量或许可证，本条不写这些信息。"
+usage: "## 如何使用与跟进\n\n1. 阅读官方博客 [Introducing Vega](https://www.nianticspatial.com/blog/vega)，了解重建速度、城市级扩展、定位能力和应用场景。\n2. 查看官方发布帖 [Introducing Vega（X）](https://x.com/NianticSpatial/status/2130347171857748032)。\n3. 如果想试用，官方账号在回复中提到了 waitlist（等候名单），可以关注官方博客和账号获取入口。\n4. 适合关注的方向：机器人导航与定位、现场巡检、数字孪生与仿真、无人机测绘。\n5. 评估时注意区分公司自报的性能数字与第三方独立测试。"
+---

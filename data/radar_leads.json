@@ -7888,5 +7888,55 @@
     "url": "https://x.com/AntLingAGI/status/2130124438154977742",
     "excerpt": "蚂蚁 Ling 官方账号 @AntLingAGI 于 2026-12-08T02:16:56Z（北京时间 12 月 8 日 10:16:56）发布线程首帖：“Introducing LingDT-Decision-Fast-1.0, Ant Digital’s new open-source decision model built on Ant Ling’s Ling-3.0-tiny.” 官方列出：10 个信息抽取基准宏平均 66.65%，在 9 个参评模型中排名第 1；15 个单选基准宏平均准确率 85.56%，优于 Jev 1.13.0；相对 4B 前代请求吞吐量最高提升 2.83 倍。线程后续帖写明基于 79 亿总参数 / 约 13 亿激活的 MoE 骨干，采用混合线性注意力（KDA + Gated MLA，3:1），带原生非自回归决策与抽取头；一个模型原生支持四类任务 Noul、Choice、Score、Extraction；已开源，可在 OpenRouter 免费试用。Hugging Face 仓库 antdigital-ai/LingDT-Decision-Fast-1.0 创建于 2026-12-07T09:49:11Z。第三方早在 2026 年 11 月 26 日起就提到该模型在 OpenRouter 上的免费端点，但官方账号的 “Introducing” 介绍帖在本窗口（2026-12-08T00:32:00Z 至 04:32:00Z）内。本雷达此前未收录 LingDT。",
     "review_14d": null
+  },
+  {
+    "id": 790,
+    "term": "Nano Banana 3",
+    "source": "x+sitemap+web",
+    "score": 0.96,
+    "first_seen": "2026-12-09T04:32+08:00",
+    "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+    "excerpt": "Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-08T17:02:42Z（北京时间 12 月 9 日 01:02:42）发帖：“Nano Banana 3 is here. 🍌 Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.” 同一分钟 @GoogleAI（17:02:40Z）发帖 “say hello to Nano Banana 3, our best and most precise image model yet”。官方博客《Introducing Nano Banana 3》（https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/，署名 Google DeepMind 产品经理 Bea Alessio 与 Nicole Segaran，日期 2026 年 12 月 8 日）写明新能力：点击、涂画或用提示词分离单个对象；把平面图像拆成背景、物体、文字图层并补全被遮挡部分；用十六进制色号重新上色、按字体名改样式；透明背景；在 API 或 Google Flow 中请求 SVG 输出，得到可编辑的实时文字与随场景变化的效果。改进包括多轮编辑一致性、角色/产品一致性、文字渲染与本地化、原生 1K/2K 输出并可放大到 4K 和 8K、品牌与风格参考图控制。每张生成或编辑的图像都带有 SynthID 水印和 C2PA 内容凭证。此前几轮扫描中 Nano Banana 3 只是泄露和预告（例如 2032_dec08 记录 @GeminiApp 11:33Z 的预告帖），本窗口是首次官方正式发布。本雷达此前未收录 Nano Banana 系列。",
+    "review_14d": null
+  },
+  {
+    "id": 791,
+    "term": "Magenta RealTime 3",
+    "source": "x+hf+web",
+    "score": 0.93,
+    "first_seen": "2026-12-09T04:32+08:00",
+    "url": "https://x.com/GoogleMagenta/status/2130345319649219027",
+    "excerpt": "Google Magenta 官方账号 @GoogleMagenta 于 2026-12-08T16:54:38Z（北京时间 12 月 9 日 00:54:38）发布线程首帖：“Today we’re launching Magenta RealTime 3 (MRT3): a live accompaniment model that responds dynamically to your playing. It follows your harmony and rhythm, or can lead you into entirely new musical territory”。线程链接官方博客 https://magenta.withgoogle.com/magenta-realtime-3（日期 2026 年 12 月 8 日）、GitHub https://github.com/magenta/magenta-realtime 和 Hugging Face 权重 https://huggingface.co/google/magenta-realtime-3。官方博客写明：MRT3 是开放权重、可在本地运行的实时伴奏音乐模型，属于全双工 audio-to-audio 模型，持续处理输入音频流并跟着演奏；模型规模 2.3B；帧长 40 ms；通过预测未来 320 ms 的输出与输入保持同步；在 Apple Silicon 上通过开源 C++/MLX 流式引擎本地运行；同时发布 HelloA2A 应用，方便在笔记本上用麦克风或音频接口开始演奏。官方还与格莱美获奖小提琴家 Charles Yang 合作进行了舞台演出。此前社区在 12 月 7–8 日已提到该模型出现在 Hugging Face，官方账号的发布线程在本窗口（2026-12-08T16:32Z 至 20:32Z）内。本雷达此前未收录 Magenta RealTime。",
+    "review_14d": null
+  },
+  {
+    "id": 792,
+    "term": "Vega",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-09T04:32+08:00",
+    "url": "https://x.com/NianticSpatial/status/2130347171857748032",
+    "excerpt": "Niantic Spatial 官方账号 @NianticSpatial 于 2026-12-08T17:02:00Z（北京时间 12 月 9 日 01:02:00）发帖：“Introducing Vega, Niantic Spatial’s real-world foundation model for physical AI. • Reconstruct metric 3D over 15× faster on one GPU • Rebuild at city scale over 500× faster: San Francisco in street-level detail in one weekend • Build visual positioning maps in seconds…” 官方博客《Introducing Vega》（https://www.nianticspatial.com/blog/vega，日期 2026 年 12 月 8 日）写明：Vega 把普通图像转成照片级、带真实尺度的 3D 重建，范围从单个物体到整座城市；标准输入下比此前的最佳方法快 15 倍以上（1 分钟 360° 视频约 1 分钟重建，25 英亩无人机测绘不到 2 分钟）；城市级重建快 500 倍以上，一个包含 150 亿个高斯的旧金山高斯泼溅在一个周末内建成；几秒内即可建立数百平方米的视觉定位地图；能匹配夜间、极端视角或多年以后拍摄的图像。博客称 Vega 是多模态统一模型，采用混合专家结构，目标是让各种空间输入（手机视频、无人机测绘、LiDAR、卫星图像、历史地图）汇入同一个紧凑的“神经地图”。应用场景包括现场巡检、GPS 失效时的定位，以及具身智能的 real-to-sim。本雷达此前未收录 Vega。",
+    "review_14d": null
+  },
+  {
+    "id": 793,
+    "term": "SPECTER3",
+    "source": "x+hf+web",
+    "score": 0.93,
+    "first_seen": "2026-12-09T04:32+08:00",
+    "url": "https://x.com/allen_ai/status/2130396866932003222",
+    "excerpt": "艾伦人工智能研究所（Ai2）官方账号 @allen_ai 于 2026-12-08T20:19:28Z（北京时间 12 月 9 日 04:19:28）发布线程首帖：“Today we’re introducing SPECTER3, a family of embedding models for scientific papers & patents, plus SPECTER-Bench for training & evaluating scientific retrieval systems.” 官方博客《SPECTER3: Embeddings for scientific search and patent retrieval》（https://allenai.org/blog/specter3，日期 2026 年 12 月 8 日）写明：SPECTER3 在 SPECTER2（2023 年发布，Hugging Face 下载量超过 1200 万次）的基础上，改造现代基于大语言模型的嵌入模型及其训练方法，面向科学家和研究智能体日常进行的检索。此次发布四个嵌入模型：SPECTER3-small 和 SPECTER3-base（分别基于 Microsoft 的 270M 和 0.6B Harrier 模型）、SPECTER3-large（基于 Octen-Embedding-4B）、SPECTER3-late（基于 Perplexity 的 pplx-embed-v2-late-0.6b，采用 late interaction）。SPECTER2 最多读取 512 个 token，SPECTER3 可以读取最长 32,000 个 token 的整篇论文。官方称在 SPECTER-Bench 的 48 个全库检索集（每次检索 1,000 篇以上文档）上，SPECTER3-base 的 recall@100 为 82.4%，SPECTER2 为 67.1%，SPECTER3-large 最高为 83.8%。SPECTER-Bench 包含 11 个训练任务、28 个开发集和 54 个测试集，覆盖论文和专利。Hugging Face 上本窗口新建了 allenai/specter3-results 空间。本雷达此前未收录 SPECTER 系列。",
+    "review_14d": null
+  },
+  {
+    "id": 794,
+    "term": "Cora",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-09T04:32+08:00",
+    "url": "https://x.com/canva/status/2130361856879624651",
+    "excerpt": "Canva 官方账号 @canva 于 2026-12-08T18:00:21Z（北京时间 12 月 9 日 02:00:21）发帖：“Meet Cora. The most powerful creative assistant we’ve ever built 🚀 Turn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and matches your brand from the start.” Canva 官方新闻稿《Meet Cora: your imagination has a new assistant》（https://www.canva.com/newsroom/news/cora-ai-creative-partner/，日期 2026 年 12 月 8 日）写明：Cora 是 Canva 的新 AI 创意伙伴，可以接手整个项目，从精细编辑到整套营销活动；Cora 创作的内容都可编辑、可协作。此前的 Canva AI 依赖多个分别负责不同任务的智能体，而 Cora 由单个智能体驱动，能从头到尾完成整个项目；它结合前沿推理模型和 Canva Research 自研的 Craft、Brush 模型。Canva 称通过这次重建，在 Canva 上提供 AI 的成本最多降低 95%。Cora 提供 Standard、Premium、Ultra 三个档位，从今天起面向全球 Canva Free、Pro 和 Business 用户推出。站点地图扫描发现 The Verge 新增了 Canva Cora 发布报道。本雷达此前已收录 Canva Craft（id 226）和 Canva Brush（id 331），未收录 Cora。",
+    "review_14d": null
   }
 ]
