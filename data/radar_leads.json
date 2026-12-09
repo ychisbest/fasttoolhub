@@ -7978,5 +7978,35 @@
     "url": "https://x.com/FujitsuOfficial/status/2130588288880611812",
     "excerpt": "富士通官方账号 @FujitsuOfficial 于 2026-12-09T09:00:07Z（北京时间 17:00:07）发帖：“人とマルチロボットによる高精度かつ安全な協働を支援する「Fujitsu Kozuchi Physical OS」のV1.0を開発🤖 3つのコア技術とセキュリティ技術により、刻々と変化する現場の状況に対応し、業務の効率化と現場全体の最適化を目指します。” 富士通全球官网新闻稿《Fujitsu develops Fujitsu Kozuchi Physical OS V1.0》（川崎，2026 年 12 月 9 日）介绍：Fujitsu Kozuchi Physical OS 是一个物理 AI 平台，旨在支持人与机器人安全、精确地协作。它整合了三项核心技术——大脑智能（brain intelligence）、世界智能（world intelligence）和多机器人协调控制——以及物理 AI 安全技术。官方评测数字：大脑智能使机器人动作平均加快 2.4 倍；世界智能在仿真中把任务执行效率提高约 3.4 倍；在内部基准上，多机器人协调控制把协调任务成功率从传统技术的 81.3% 提高到 98.3%；更高效的并行作业使完成全部任务所需的计划总时间比传统技术减少约 25%。新闻稿 https://global.fujitsu/en-global/pr/news/2026/12/09-01。本雷达此前未收录 Fujitsu Kozuchi Physical OS（此前记录的是 2026-12-04 的 Fujitsu Kozuchi PHOTON，未补录）。",
     "review_14d": null
+  },
+  {
+    "id": 799,
+    "term": "iDroid",
+    "source": "github+x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-10T00:32+08:00",
+    "url": "https://x.com/weishu1024/status/2130650346611687523",
+    "excerpt": "KernelSU 作者 weishu（@weishu1024，GitHub tiann）于 2026-12-09T13:06:42Z（北京时间 21:06:42）发帖：“iOS 27.2 running on Android in an ordinary app — no root or bootloader unlock required. Runs unmodified Apple firmware, boots in seconds, at up to 120 FPS with GPU acceleration. Try it out & source code here 👇” GitHub 仓库 tiann/iDroid 创建于 2026-12-09T12:52:57Z，发布约 3 小时后已有约 670 星；v0.1 版本于 13:14:01Z 发布。README 说明：iDroid 在一个普通 Android 应用里运行未修改的 iOS 固件用户空间（launchd、约 200 个守护进程、backboardd 和 SpringBoard），直到主屏幕；没有 CPU 模拟，也没有虚拟机，由自写的 ikernel 代替 XNU 内核。官网 idroid.run。",
+    "review_14d": null
+  },
+  {
+    "id": 800,
+    "term": "Craft Sharing Protocol",
+    "source": "x+github+web",
+    "score": 0.88,
+    "first_seen": "2026-12-10T00:32+08:00",
+    "url": "https://x.com/ServiceNow/status/2130665033029779718",
+    "excerpt": "ServiceNow 官方账号 @ServiceNow 于 2026-12-09T14:05:04Z（北京时间 22:05:04）发帖：“Enterprises should get smarter with every problem their people and AI agents solve. Instead, someone teaches their AI agent the real cause of a bug, the session ends, and the next person's agent starts from scratch. That's why we're open-sourcing the Craft Sharing Protocol. It saves what worked, why, and when it applies, so what one person learns with an AI agent becomes know-how the whole organization can use. … It's a v0.19 spec, developed in the open and designed to evolve through real-world use. 29 launch partners will be piloting CSP and helping shape its future.” GitHub 仓库 craftsharingprotocol/craftsharingprotocol 创建于 2026-12-09T12:18:52Z，Apache 2.0 许可。官网 craftsharingprotocol.org 称其为“An open protocol for publishing, finding, and verifying what AI agents learn from real work.”",
+    "review_14d": null
+  },
+  {
+    "id": 801,
+    "term": "Gemini Minis",
+    "source": "x+sitemap+web",
+    "score": 0.78,
+    "first_seen": "2026-12-10T00:32+08:00",
+    "url": "https://x.com/ThomasOrTK/status/2130699146684412313",
+    "excerpt": "Google Cloud CEO Thomas Kurian（@ThomasOrTK）于 2026-12-09T16:20:37Z（北京时间 12 月 10 日 00:20:37）发帖：“Since opening early access in October, we’ve seen tremendous demand for the Gemini agent — our universal agent for work … Today, we’re expanding global access for companies of every size, along with new capabilities. … Introducing minis (coming soon): Build specialized agents in two forms — personal minis that extend your Gemini agent exclusively for you, and team minis that work as coworker agents across shared workflows. Both inherit your security and governance controls, have unique identities, and are fully auditable.” The Verge 报道《Google is rolling out its Gemini AI agent for work》（2026-12-09T14:30Z）写道：Google 正在全球推出 Gemini agent，“it’s also announcing that people will be able to make specialized ‘Minis’ AI agents for individual or team use.”",
+    "review_14d": null
   }
 ]
