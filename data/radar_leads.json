@@ -7948,5 +7948,35 @@
     "url": "https://x.com/SakanaAILabs/status/2130530540944289939",
     "excerpt": "Sakana AI 官方账号 @SakanaAILabs 于 2026-12-09T05:10:38Z（北京时间 13:10:38）发帖：“Introducing AutoSim: agents that write simulators from data. AutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.” 官方帖说明：在长时程推演上，与深度学习、符号回归和程序搜索基线相比，AutoSim 在 20 个问题（从仿真基准到烟雾羽流、油滴的真实观测）中于最终步取得最佳结果的数据集数量最多（20 个中 9 个）；Sakana 表示在访谈科学家的基础上以开源方式发布 AutoSim，附带可接入自有编程智能体的 skills，以及用于查看推演过程和数学到代码映射的交互式查看器。官方博客《AutoSim: Agents that write simulators from data》（https://pub.sakana.ai/autosim/，日期 2026 年 12 月 9 日）把这种方法称为 “programmatic regression”（程序化回归）：编码智能体提出、执行并根据观测数据迭代改进仿真代码，生成的程序和搜索历史可供领域专家检查、编辑和引导。论文《Programmatic Discovery of Physical Dynamics》（https://arxiv.org/abs/2612.11280，作者 Dennis G. Wilson、Robert Tjarko Lange、Aravinth Kulanthaivelu、Stefania Druga）；代码 https://github.com/SakanaAI/AutoSim（Apache-2.0）。本雷达此前未收录 AutoSim。",
     "review_14d": null
+  },
+  {
+    "id": 796,
+    "term": "Nanbeige4.3-3B",
+    "source": "x+hf+web",
+    "score": 0.93,
+    "first_seen": "2026-12-09T20:32+08:00",
+    "url": "https://x.com/nanbeige/status/2130603795818389678",
+    "excerpt": "南北阁（Nanbeige，BOSS 直聘 / 看准科技旗下大模型实验室）官方账号 @nanbeige 于 2026-12-09T10:01:44Z（北京时间 18:01:44）发帖：“🚀 We're releasing Nanbeige4.3-3B! Built on Nanbeige4.2-3B's Looped Transformer with On-Policy Distillation from Nanbeige4.3-33B + RL, it ranks #1 among open-weight models under 20B on the Artificial Analysis Intelligence Index (15).” 官方 Hugging Face 模型卡介绍：Nanbeige4.3-3B 是基于 Nanbeige4.2-3B 的紧凑型智能体模型，采用 Looped Transformer（循环 Transformer）架构，只有 3B 非嵌入参数；在编程、工具调用、专业办公、深度研究和推理等场景中，它超过所有 ≤4B 基线，整体上也领先更大的 9B–15B 模型，并支持快速的 Non-Thinking 模式。Artificial Analysis 于 09:17Z 发帖：Nanbeige4.3-3B 在 AA 智能指数上得到 15 分，是总参数 20B 以下开源权重模型中最高的，领先 MiniCPM5-15B-A2.5B（11）和 K2 Horizon 3.7B（8）；它是稠密的 4.17B 参数（3B 非嵌入）推理模型，仅支持文本输入输出。模型页 https://huggingface.co/Nanbeige/Nanbeige4.3-3B；合集 https://huggingface.co/collections/Nanbeige/nanbeige43-3b。本雷达此前只收录了 Nanbeige4.3-33B（id 261，2026-10-26），未单独收录 Nanbeige4.3-3B。",
+    "review_14d": null
+  },
+  {
+    "id": 797,
+    "term": "Universal Brain Model",
+    "source": "x+github+web",
+    "score": 0.93,
+    "first_seen": "2026-12-09T20:32+08:00",
+    "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+    "excerpt": "Meta AI 研究员 Jean-Rémi King（@JeanRemiKing）于 2026-12-09T11:10:27Z（北京时间 19:10:27）发帖：“We're very happy to release Universal Brain Model 🧠 A single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracranial, fMRI & fNIRS recordings, it ranks first on every device of NeuralBench.” Meta FAIR 官方博客介绍：Universal Brain Model 用 113,000 小时的脑活动记录训练，这些记录来自 526 项研究、超过 35,000 人，覆盖五种设备（EEG、MEG、颅内脑电 iEEG、fMRI、fNIRS）；模型通过同一个编码器读取所有设备，训练方式是遮住每段记录的四分之三并预测被遮住的部分，同时预测受试者看到或听到的刺激。官方称，在更新后的 NeuralBench（74 项任务）上与 60 个已有模型比较，Universal Brain Model 在五种设备上均排名第一，并在 35 个“设备 × 领域”评测中的 24 个排名第一（线程帖）。代码 https://github.com/facebookresearch/universal-brain（MIT）；权重 https://huggingface.co/facebook/universal-brain-base（CC BY-NC 4.0）；论文 https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf；演示与博客 https://aidemos.atmeta.com/universal-brain/blog/。GitHub 仓库 facebookresearch/universal-brain 创建于 2026-12-09T09:17:43Z。本雷达此前未收录 Universal Brain Model。",
+    "review_14d": null
+  },
+  {
+    "id": 798,
+    "term": "Fujitsu Kozuchi Physical OS",
+    "source": "x+web",
+    "score": 0.88,
+    "first_seen": "2026-12-09T20:32+08:00",
+    "url": "https://x.com/FujitsuOfficial/status/2130588288880611812",
+    "excerpt": "富士通官方账号 @FujitsuOfficial 于 2026-12-09T09:00:07Z（北京时间 17:00:07）发帖：“人とマルチロボットによる高精度かつ安全な協働を支援する「Fujitsu Kozuchi Physical OS」のV1.0を開発🤖 3つのコア技術とセキュリティ技術により、刻々と変化する現場の状況に対応し、業務の効率化と現場全体の最適化を目指します。” 富士通全球官网新闻稿《Fujitsu develops Fujitsu Kozuchi Physical OS V1.0》（川崎，2026 年 12 月 9 日）介绍：Fujitsu Kozuchi Physical OS 是一个物理 AI 平台，旨在支持人与机器人安全、精确地协作。它整合了三项核心技术——大脑智能（brain intelligence）、世界智能（world intelligence）和多机器人协调控制——以及物理 AI 安全技术。官方评测数字：大脑智能使机器人动作平均加快 2.4 倍；世界智能在仿真中把任务执行效率提高约 3.4 倍；在内部基准上，多机器人协调控制把协调任务成功率从传统技术的 81.3% 提高到 98.3%；更高效的并行作业使完成全部任务所需的计划总时间比传统技术减少约 25%。新闻稿 https://global.fujitsu/en-global/pr/news/2026/12/09-01。本雷达此前未收录 Fujitsu Kozuchi Physical OS（此前记录的是 2026-12-04 的 Fujitsu Kozuchi PHOTON，未补录）。",
+    "review_14d": null
   }
 ]
