@@ -1,0 +1,14 @@
+---
+slug: "midjourney-v9"
+term: "Midjourney V9"
+date: "2026-12-10T04:32+08:00"
+source: "x"
+score: 0.93
+url: "https://x.com/midjourney/status/2130759354194518145"
+locale: "zh"
+excerpt: "Midjourney 官方账号 @midjourney 于 2026-12-09T20:19:52Z（北京时间 12 月 10 日 04:19:52）发帖：“Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy!” 随后官方于 20:28:28Z 发帖 “Midjourney Office Hours and V9 Launch Party 12/9”，链接一场 X Space。社区用户从 18:46Z 起陆续晒出 V9 作品（例如 “Midjourney V9 is LIVE!”）。此前本雷达在 0032_dec06 扫描中记录过 “Midjourney V9 — third-party rumor that it may land ‘as early as next week.’ Not launched.”，当时未收录；本雷达数据库中此前没有 Midjourney 相关词条。"
+intro: "**Midjourney V9** 是 **Midjourney** 于 2026 年 12 月 9 日发布的新一代**图像模型**。Midjourney 官方账号 [@midjourney](https://x.com/midjourney/status/2130759354194518145) 于 2026-12-09T20:19:52Z（北京时间 12 月 10 日 04:19:52）发帖宣布：\n\n> Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy!\n\n### 官方列出的新特性\n\n- **实时图像预览（live-image previews）**：一边输入提示词一边看到预览图。中文社区用户描述：网页版输入提示词和参数后，左边能看到预览，可以大概知道提示词会生成什么样的画面。\n- **4K 放大（4K upscaler）**。\n- **新的编辑模型（new edit model）**。\n- **更好的文字排版（beautiful typography）**。\n- **“思考模式”（thinking mode）**：面向更长、更复杂的提示词，官方称是 Midjourney 迄今最长、最复杂的提示词支持。\n\n官方用 “Nuanced. Detailed. Thoughtful.” 形容 V9。\n\n### 发布活动\n\n官方在 20:28:28Z 发帖 “Midjourney Office Hours and V9 Launch Party 12/9”，链接一场 X Space；另一条帖子提供了提问入口。\n\n### 此前的传闻\n\n在正式发布前，V9 已多次被讨论：本雷达 0032_dec06 扫描记录过第三方传闻称 V9 可能“最早下周”推出，当时判断为未发布；GitHub 上也有第三方的 “Midjourney V9 prompt tracker”，自称 “Pre-Release Tracker”。本窗口内官方正式宣布上线。"
+explain: "## 为什么值得关注\n\nMidjourney V9 是本窗口（2026-12-09 16:32Z–20:32Z，即北京时间 12 月 10 日 00:32–04:32）内由 Midjourney 官方正式发布的新名字：官方帖 20:19:52Z “Today we’re releasing our V9 image models”。此前只有传闻和预发布追踪，本雷达数据库此前没有 Midjourney 词条。\n\n值得关注的点：\n\n- **交互方式变化**：实时预览让用户在输入时就能看到画面走向，减少反复试错。\n- **复杂提示词**：thinking mode 面向更长、更复杂的提示词。\n- **配套能力**：4K 放大、新编辑模型和文字排版，覆盖从生成到修改、放大的流程。\n- **同类竞争**：同一窗口内，BFL 发布了 FLUX 3.1 Video，Ideogram 发布了开放权重的 Ideogram 4.6 Dev，图像/视频生成赛道竞争密集。\n\n## 局限\n\n- 官方帖只列出特性名称，没有给出基准分数或价格变化；本页不对这些做推断。\n- 社区有人称 V9 为 “alpha”，官方帖本身未使用这个说法。"
+usage: "## 如何使用与跟进\n\n1. 阅读官方发布帖 [@midjourney 20:19Z](https://x.com/midjourney/status/2130759354194518145)。\n2. 查看发布派对 X Space：[@midjourney 20:28Z](https://x.com/midjourney/status/2130761520586059977)。\n3. 在 Midjourney 网页版输入提示词，观察实时预览；尝试较长、较复杂的提示词以体验 thinking mode。\n4. 使用 4K 放大和新编辑模型处理生成结果。\n5. 适合关注的人群：插画师、设计师、内容创作者，以及关注图像生成模型竞争的研究者。"
+---
+

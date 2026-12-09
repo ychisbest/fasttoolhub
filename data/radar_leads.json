@@ -8008,5 +8008,55 @@
     "url": "https://x.com/ThomasOrTK/status/2130699146684412313",
     "excerpt": "Google Cloud CEO Thomas Kurian（@ThomasOrTK）于 2026-12-09T16:20:37Z（北京时间 12 月 10 日 00:20:37）发帖：“Since opening early access in October, we’ve seen tremendous demand for the Gemini agent — our universal agent for work … Today, we’re expanding global access for companies of every size, along with new capabilities. … Introducing minis (coming soon): Build specialized agents in two forms — personal minis that extend your Gemini agent exclusively for you, and team minis that work as coworker agents across shared workflows. Both inherit your security and governance controls, have unique identities, and are fully auditable.” The Verge 报道《Google is rolling out its Gemini AI agent for work》（2026-12-09T14:30Z）写道：Google 正在全球推出 Gemini agent，“it’s also announcing that people will be able to make specialized ‘Minis’ AI agents for individual or team use.”",
     "review_14d": null
+  },
+  {
+    "id": 802,
+    "term": "FLUX 3.1 Video",
+    "source": "x+sitemap+web",
+    "score": 0.95,
+    "first_seen": "2026-12-10T04:32+08:00",
+    "url": "https://x.com/bfl_ai/status/2130707248989307321",
+    "excerpt": "Black Forest Labs 官方账号 @bfl_ai 于 2026-12-09T16:52:49Z（北京时间 12 月 10 日 00:52:49）发帖：“Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality reference-to-video generation. Trained to preserve the details of your characters and products. Both the Quality and Fast models debut at #1 and #2 on @Intelligence_ai (creators of DesignArena) for Multi-Image to Video and Multimodal to Video. License the weights and customize to your data, IP, products.” 官方博客《FLUX 3.1 Video: Ranked #1 for reference-to-video》（https://bfl.ai/blog/flux-3-1-video）写明：可在一次请求中组合图片、视频片段和音频，生成带声音的视频；Quality 档在 Design Arena 两个参考生视频榜单上首发即排名第一，生成速度比平均水平快 2.4 倍以上（两张参考图生成 5 秒 720p 视频用时 28.1 秒）。本轮竞品 sitemap 新增了该博客和 docs.bfl.ai 下 5 个 FLUX 3.1 视频文档页。本雷达此前收录了 FLUX 3.1 Image（id 774，2026-12-04），未收录 FLUX 3.1 Video。",
+    "review_14d": null
+  },
+  {
+    "id": 803,
+    "term": "Ideogram 4.6 Dev",
+    "source": "x+sitemap+hf+github",
+    "score": 0.9,
+    "first_seen": "2026-12-10T04:32+08:00",
+    "url": "https://x.com/ideogram_ai/status/2130708995627507861",
+    "excerpt": "Ideogram 官方账号 @ideogram_ai 于 2026-12-09T16:59:45Z（北京时间 12 月 10 日 00:59:45）发布线程首帖：“Introducing our new open image model: Ideogram 4.6 Dev. It's a 9B diffusion model and the world's most precise edit model. It follows natural language and JSON, has a permissive license with full weights and doesn't overfilter. Fine-tune it, own it, build it into your products.” 线程说明：Ideogram 4.6 在多步编辑榜单上排名第一，超过 Nano Banana 3；Ideogram 4.6 Dev 是它的开放版本，harness 略有不同；它是同时支持文生图和图像编辑的单一 checkpoint，原生 4K、最高 16 MP；同时发布全精度权重以及 8-bit 和 4-bit 版本，两个较小版本都能放进单张 24 GB 显卡；年收入低于 100 万美元可免费商用。GitHub 仓库 ideogram-oss/ideogram4.6 的 README 写明：参数 9.3B，代码 Apache-2.0，权重采用 “Ideogram 4.6 Non-Commercial” 许可（允许非商业使用，以及年收入低于 100 万美元的公司商用），权重在 Hugging Face 上为 gated。本轮竞品 sitemap 新增了 https://ideogram.ai/models/4.6-dev/ 和 imagine.art 的 ideogram-4-6-dev 模型页。本雷达此前收录了 Ideogram 4.6（id 696，2026-11-20），未单独收录 Ideogram 4.6 Dev。",
+    "review_14d": null
+  },
+  {
+    "id": 804,
+    "term": "FastPAN2",
+    "source": "x+hf+web",
+    "score": 0.88,
+    "first_seen": "2026-12-10T04:32+08:00",
+    "url": "https://x.com/IFM_AI/status/2130709067437846845",
+    "excerpt": "Institute of Foundation Models（IFM）官方账号 @IFM_AI 于 2026-12-09T17:00:02Z（北京时间 12 月 10 日 01:00:02）发布线程首帖：“FastPAN2 simulates 20 seconds of the world in 9 seconds on 8 GPUs. ⚡ Introducing FastPAN2: PAN 2, our 29B world model, distilled to 8 steps. Up to 20× faster, with quality on par.” 线程说明提速来自两处模型改动：每次模拟的推理步数从 100 降到 8（DMPDD 蒸馏，即 DMD2 + PDD，guidance 已蒸馏进模型），以及 VSA2 稀疏注意力（90% 稀疏）；两个模型在同一 FastVideo 栈上对比。单 GPU 上 20 秒模拟从约 14 分钟降到 41.5 秒（19.9 倍）。评测：盲测人工比较统计上持平；6D-PI 83.95 vs 84.48；step completion 74.17 vs 75.10；RBench 56.97 vs 54.71；Physics-IQ Verified 48.24 vs 50.41。Hugging Face 权重 https://huggingface.co/IFM/FastPAN2（Apache-2.0）；推理代码 https://haoailab.com/FastVideo/cookbook/pan/fastpan2/。本雷达此前收录了 PAN 2（id 594，2026-11-11），未收录 FastPAN2。",
+    "review_14d": null
+  },
+  {
+    "id": 805,
+    "term": "Midjourney V9",
+    "source": "x",
+    "score": 0.93,
+    "first_seen": "2026-12-10T04:32+08:00",
+    "url": "https://x.com/midjourney/status/2130759354194518145",
+    "excerpt": "Midjourney 官方账号 @midjourney 于 2026-12-09T20:19:52Z（北京时间 12 月 10 日 04:19:52）发帖：“Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy!” 随后官方于 20:28:28Z 发帖 “Midjourney Office Hours and V9 Launch Party 12/9”，链接一场 X Space。社区用户从 18:46Z 起陆续晒出 V9 作品（例如 “Midjourney V9 is LIVE!”）。此前本雷达在 0032_dec06 扫描中记录过 “Midjourney V9 — third-party rumor that it may land ‘as early as next week.’ Not launched.”，当时未收录；本雷达数据库中此前没有 Midjourney 相关词条。",
+    "review_14d": null
+  },
+  {
+    "id": 806,
+    "term": "Tinker Serving",
+    "source": "x+sitemap+web",
+    "score": 0.84,
+    "first_seen": "2026-12-10T04:32+08:00",
+    "url": "https://x.com/tinkerapi/status/2130749853617770694",
+    "excerpt": "Thinking Machines Lab 的 Tinker 官方账号 @tinkerapi 于 2026-12-09T19:42:07Z（北京时间 12 月 10 日 03:42:07）发帖：“Announcing the public beta for Tinker Serving — run production inference for your trained checkpoints straight from Tinker!” 官方博客《Tinker Serving: Public Beta》（2026 年 12 月 9 日）：“We are launching the public beta for Tinker Serving. Now, your custom model goes from training run to production API in one place.” 无需候补名单，沿用现有 API key；测试版支持的基座模型包括 Inkling 2 Small、Inkling 2 Mini、GLM-5.3、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017、Qwen3.8-27B、Qwen4-35B-A3B；推理价格与普通 Tinker sampling 相同；提供 OpenAI 兼容 API、Anthropic 兼容 Messages API，以及面向低延迟、暴露原始 token 和完整 logprobs 的流式推理 SDK。本轮竞品 sitemap 新增了 https://thinkingmachines.ai/news/tinker-serving/。本雷达此前未收录 Tinker 或 Tinker Serving。",
+    "review_14d": null
   }
 ]
