@@ -7938,5 +7938,15 @@
     "url": "https://x.com/canva/status/2130361856879624651",
     "excerpt": "Canva 官方账号 @canva 于 2026-12-08T18:00:21Z（北京时间 12 月 9 日 02:00:21）发帖：“Meet Cora. The most powerful creative assistant we’ve ever built 🚀 Turn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and matches your brand from the start.” Canva 官方新闻稿《Meet Cora: your imagination has a new assistant》（https://www.canva.com/newsroom/news/cora-ai-creative-partner/，日期 2026 年 12 月 8 日）写明：Cora 是 Canva 的新 AI 创意伙伴，可以接手整个项目，从精细编辑到整套营销活动；Cora 创作的内容都可编辑、可协作。此前的 Canva AI 依赖多个分别负责不同任务的智能体，而 Cora 由单个智能体驱动，能从头到尾完成整个项目；它结合前沿推理模型和 Canva Research 自研的 Craft、Brush 模型。Canva 称通过这次重建，在 Canva 上提供 AI 的成本最多降低 95%。Cora 提供 Standard、Premium、Ultra 三个档位，从今天起面向全球 Canva Free、Pro 和 Business 用户推出。站点地图扫描发现 The Verge 新增了 Canva Cora 发布报道。本雷达此前已收录 Canva Craft（id 226）和 Canva Brush（id 331），未收录 Cora。",
     "review_14d": null
+  },
+  {
+    "id": 795,
+    "term": "AutoSim",
+    "source": "x+github+web",
+    "score": 0.92,
+    "first_seen": "2026-12-09T16:32+08:00",
+    "url": "https://x.com/SakanaAILabs/status/2130530540944289939",
+    "excerpt": "Sakana AI 官方账号 @SakanaAILabs 于 2026-12-09T05:10:38Z（北京时间 13:10:38）发帖：“Introducing AutoSim: agents that write simulators from data. AutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.” 官方帖说明：在长时程推演上，与深度学习、符号回归和程序搜索基线相比，AutoSim 在 20 个问题（从仿真基准到烟雾羽流、油滴的真实观测）中于最终步取得最佳结果的数据集数量最多（20 个中 9 个）；Sakana 表示在访谈科学家的基础上以开源方式发布 AutoSim，附带可接入自有编程智能体的 skills，以及用于查看推演过程和数学到代码映射的交互式查看器。官方博客《AutoSim: Agents that write simulators from data》（https://pub.sakana.ai/autosim/，日期 2026 年 12 月 9 日）把这种方法称为 “programmatic regression”（程序化回归）：编码智能体提出、执行并根据观测数据迭代改进仿真代码，生成的程序和搜索历史可供领域专家检查、编辑和引导。论文《Programmatic Discovery of Physical Dynamics》（https://arxiv.org/abs/2612.11280，作者 Dennis G. Wilson、Robert Tjarko Lange、Aravinth Kulanthaivelu、Stefania Druga）；代码 https://github.com/SakanaAI/AutoSim（Apache-2.0）。本雷达此前未收录 AutoSim。",
+    "review_14d": null
   }
 ]
