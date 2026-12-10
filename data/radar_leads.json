@@ -8058,5 +8058,55 @@
     "url": "https://x.com/tinkerapi/status/2130749853617770694",
     "excerpt": "Thinking Machines Lab 的 Tinker 官方账号 @tinkerapi 于 2026-12-09T19:42:07Z（北京时间 12 月 10 日 03:42:07）发帖：“Announcing the public beta for Tinker Serving — run production inference for your trained checkpoints straight from Tinker!” 官方博客《Tinker Serving: Public Beta》（2026 年 12 月 9 日）：“We are launching the public beta for Tinker Serving. Now, your custom model goes from training run to production API in one place.” 无需候补名单，沿用现有 API key；测试版支持的基座模型包括 Inkling 2 Small、Inkling 2 Mini、GLM-5.3、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017、Qwen3.8-27B、Qwen4-35B-A3B；推理价格与普通 Tinker sampling 相同；提供 OpenAI 兼容 API、Anthropic 兼容 Messages API，以及面向低延迟、暴露原始 token 和完整 logprobs 的流式推理 SDK。本轮竞品 sitemap 新增了 https://thinkingmachines.ai/news/tinker-serving/。本雷达此前未收录 Tinker 或 Tinker Serving。",
     "review_14d": null
+  },
+  {
+    "id": 807,
+    "term": "RF-0.5",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-10T08:32+08:00",
+    "url": "https://x.com/RoboForce_ai/status/2130810005171695992",
+    "excerpt": "RoboForce 官方账号 @RoboForce_ai 于 2026-12-09T23:41:08Z（北京时间 12 月 10 日 07:41:08）发帖：“Introducing RF-0.5, Geometry and Touch for the Last Millimeter”。官方博客《RF-0.5: Geometry and Touch for the Last Millimeter》（2026 年 12 月 9 日，RoboForce Team）写道：“We are introducing RF-0.5, a general robotic manipulation model for precision-critical, contact-rich industrial tasks.” 官方称在真实工业质检任务上，连续 24 小时、1 mm 精度下成功率 99.1%，达到人工日产量的 70%；接触插入测试中，有触觉时成功率 88%，无触觉时 28%。官方写明 RF-0.5 目前仍是研究阶段，下一步才进入生产。本雷达数据库此前没有 RF-0.5。",
+    "review_14d": null
+  },
+  {
+    "id": 808,
+    "term": "Linear Review Agent",
+    "source": "x+web",
+    "score": 0.87,
+    "first_seen": "2026-12-10T08:32+08:00",
+    "url": "https://x.com/linear/status/2130811387249357122",
+    "excerpt": "Linear 官方账号 @linear 于 2026-12-09T23:46:37Z（北京时间 12 月 10 日 07:46:37）发帖：“Introducing Linear’s Review Agent. Best-in-class automated code review that looks beyond the diff.” 同一天 22:22:55Z，官方在 Orbit 活动上宣布 “Today at Orbit, we are unveiling the new Linear”，并列出 Workbench、Linear Code、Review Agent、Signals、Autopilot、Documents。官方文档页标题为 “Linear Review Agent”，说明它用代码库和 Linear 工作区里的产品背景审查 pull request，而不只看 diff。Standard 每次审查 0.98 美元，Deep（默认）每次 2.60 美元，使用工作区 AI credits。本雷达数据库此前没有 Linear Review Agent。",
+    "review_14d": null
+  },
+  {
+    "id": 809,
+    "term": "WorldCal",
+    "source": "x+github+web",
+    "score": 0.82,
+    "first_seen": "2026-12-10T08:32+08:00",
+    "url": "https://x.com/reactorworld/status/2130810191398551984",
+    "excerpt": "Reactor 相关官方账号 @reactorworld 于 2026-12-09T23:41:52Z（北京时间 12 月 10 日 07:41:52）发帖：“Introducing WorldCal: a tool that measures how far any world model is from reality, one phenomenon at a time.” 官方博客《World Calibration: Measuring Divergence Between World Models and Reality》（作者 Thomas W. Mitchel）写道：“WorldCal is a tool that measures the divergence between real and model rollouts with respect to task-relevant phenomena.” 博客强调 WorldCal 是工具而不是固定基准，可用任意真实视频数据集和一种编码器。代码仓库 reactor-team/reactor-world-calibration 创建于 2026-12-09T18:32:05Z，早于本窗口起点 20:32Z，但官方 X 介绍帖在本窗口内，本雷达此前未收录 WorldCal。",
+    "review_14d": null
+  },
+  {
+    "id": 810,
+    "term": "Linear Code",
+    "source": "x+web",
+    "score": 0.8,
+    "first_seen": "2026-12-10T08:32+08:00",
+    "url": "https://x.com/linear/status/2130790323647631450",
+    "excerpt": "Linear 官方账号 @linear 于 2026-12-09T22:22:55Z（北京时间 12 月 10 日 06:22:55）发帖：“Today at Orbit, we are unveiling the new Linear.” 其中列出：“Linear Code: Automate or send fixes to our cloud agent. Test changes in a live preview”。官方产品页标题为 “Linear Code – Cloud Coding Agent”，文档称 “Linear Code is the cloud coding agent built into Linear”。Linear 在 2026 年 6 月 11 日的更新日志已写过 Linear Agent 可以用 Claude Code 和 Codex 写代码（coding sessions）；本窗口是官方把 “Linear Code” 作为产品名放进 Orbit 发布。本雷达数据库此前没有 Linear Code。",
+    "review_14d": null
+  },
+  {
+    "id": 811,
+    "term": "Linear Workbench",
+    "source": "x+web",
+    "score": 0.76,
+    "first_seen": "2026-12-10T08:32+08:00",
+    "url": "https://x.com/linear/status/2130802499007488290",
+    "excerpt": "Linear 官方账号 @linear 于 2026-12-09T23:11:18Z（北京时间 12 月 10 日 07:11:18）发帖：“Meet the Workbench. A cloud IDE for all your agents.” 同一天 22:22:55Z 的 Orbit 总帖写道：“Workbench: A cloud IDE for all your agents”。官方页面标题为 “Linear Workbench – Linear”，正文标题为 “Introducing the Workbench”。页面说明可以接入 Linear Code、Codex、Cursor、Devin 或自建智能体，云端或本地运行，并在桌面和手机上跟进。Workbench 是常见词，这里指 Linear 在 Orbit 上推出的云端智能体工作台。本雷达数据库此前没有 Linear Workbench。",
+    "review_14d": null
   }
 ]
