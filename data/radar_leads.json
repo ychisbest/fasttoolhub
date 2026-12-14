@@ -8378,5 +8378,25 @@
     "url": "https://x.com/my0x4c/status/2132371904333848623",
     "excerpt": "“今天，松延动力正式发布了仿生机器人 X-Head 1 全身版，同时推出了一个名叫「默渊」的男性仿生机器人形象。” X 账号 @my0x4c 于 2026-12-14T07:07:34Z（北京时间 12 月 14 日 15:07:34）发帖。证券时报（来源：人民财讯）2026-12-14 13:27 报道：“12月14日，松延动力推出全新仿生机器人产品X-Head 1全身版，并发布基于该产品打造的IP形象‘默渊’。” 报道称 X-Head 1 全身版能理解用户意图与语义信息，并借助仿生交互大模型实现语音、口型、面部表情、眼神及头部动作的协调。2026 年 4 月松延动力发布的是小型仿生人头 X-Head 1（小月）。本雷达此前没有 X-Head 1 全身版。",
     "review_14d": null
+  },
+  {
+    "id": 839,
+    "term": "DeepSeek-V4.1-Flash-1214",
+    "source": "x+hf+sitemap",
+    "score": 0.92,
+    "first_seen": "2026-12-14T20:32+08:00",
+    "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+    "excerpt": "“🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task completion.” DeepSeek 官方账号 @deepseek_ai 于 2026-12-14T12:28:35Z（北京时间 12 月 14 日 20:28:35）发布这条帖子，同一线程说明权重已在 Hugging Face 和 ModelScope 开放。DeepSeek API 文档更新日志以 “Date: 2026-12-14”“DeepSeek-V4.1-Flash-1214 Update” 为题写道：“DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214.”，并说明 API 调用方式和价格不变，继续使用 deepseek-flash 即可。Hugging Face 上 deepseek-ai/DeepSeek-V4.1-Flash-1214 的仓库创建于 2026-12-12T15:40:56Z，公开发布提交 “Release DeepSeek-V4.1-Flash-1214” 的时间为 2026-12-14T11:39:37Z；模型卡称它在 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 的基础上升级，许可 MIT，上下文 1M tokens。官方列出的成绩包括 Terminal Bench 4.1 61.1、Terminal Bench Science 0.1 46.5、SWE-sweep 13.1、OSWorld V2.1 83.3、THU-ResearchMath 65.7，并强调并行工具调用、长程电脑自主操作（Computer Use）以及从零构建项目的能力提升。本雷达此前没有 DeepSeek-V4.1-Flash-1214。",
+    "review_14d": null
+  },
+  {
+    "id": 840,
+    "term": "Seed 2.2 Preview",
+    "source": "x+web",
+    "score": 0.8,
+    "first_seen": "2026-12-14T20:32+08:00",
+    "url": "https://x.com/leo114119/status/2132391563078848550",
+    "excerpt": "“12月14日，豆包工作宣布上线全新模型Seed 2.2 Preview。” 凤凰网科技 12 月 14 日报道。报道援引官方介绍：“相较于上一代模型，Seed 2.2 Preview新增音频输入，多模态理解能力进一步增强；在面向专业工作的Agent能力表现上突出，游戏开发、Code to Video和3D建模能力进步显著，模型性能进一步提升。”，并称在豆包工作内使用 Seed 2.2 Preview 可享受限时优惠，按 0.05x 倍率消耗豆包订阅额度；稍早前“豆包2.2 Preview”出现在模型服务页面的可选列表中。X 上最早的相关帖子之一是 @chasen_liao 于 2026-12-14T07:11:16Z（北京时间 12 月 14 日 15:11:16）发布的：“豆包 2.2 Preview 这次也不算有太惊艳的提升吧”；@leo114119 于 08:25:41Z 发帖称豆包 2.2 Preview 已经出现在豆包工作以及豆包客户端中。BlockBeats 2026-12-14 19:06 快讯称字节跳动当天在「豆包工作」和豆包客户端上线 Seed 2.2 Preview。该名字在上一轮 1632 扫描的窗口内已经出现，但上一轮未收录，也没有审阅记录，本轮作为新名字收录。本雷达此前没有 Seed 2.2 Preview。",
+    "review_14d": null
   }
 ]
