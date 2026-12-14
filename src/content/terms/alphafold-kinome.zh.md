@@ -1,0 +1,13 @@
+---
+slug: "alphafold-kinome"
+term: "AlphaFold Kinome"
+date: "2026-12-14T12:32+08:00"
+source: "x+sitemap+web"
+score: 0.9
+url: "https://x.com/GoogleDeepMind/status/2131026645905551768"
+locale: "zh"
+excerpt: "“Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T14:01:59Z（北京时间 12 月 10 日 22:01:59）介绍 AlphaFold Kinome。官方博客日期为 December 10, 2026，写道：“Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals lifes cellular messaging networks.” 博客副标题说明该模型预测激酶如何开关蛋白质，从而协调细胞决策。本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 AlphaFold Kinome。"
+intro: "**AlphaFold Kinome** 是 Google DeepMind 发布的、预测细胞信号传导中激酶作用的分子生物学模型。\n\n来源原文摘录：\n\n> Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell.\n\nGoogle DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T14:01:59Z（北京时间 12 月 10 日 22:01:59）介绍 AlphaFold Kinome。官方博客日期为 December 10, 2026，写道：“Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals lifes cellular messaging networks.” 博客副标题说明该模型预测激酶如何开关蛋白质，从而协调细胞决策。本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 AlphaFold Kinome。\n\n原始来源：[https://x.com/GoogleDeepMind/status/2131026645905551768](https://x.com/GoogleDeepMind/status/2131026645905551768)；官方页面：[https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)。"
+explain: "## 为什么值得关注\n\nAlphaFold Kinome 是在本次扫描窗口（2026-12-10 08:32 至 2026-12-14 12:31，北京时间）内出现或由官方正式介绍的具体名字，来源类型为 x+sitemap+web。\n\nGoogle DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T14:01:59Z（北京时间 12 月 10 日 22:01:59）介绍 AlphaFold Kinome。官方博客日期为 December 10, 2026，写道：“Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals lifes cellular messaging networks.” 博客副标题说明该模型预测激酶如何开关蛋白质，从而协调细胞决策。本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 AlphaFold Kinome。\n\n## 如何理解这个名字\n\n这里的 AlphaFold Kinome 指上述官方发布或官方页面中的具体产品、模型或项目，不是泛指的描述性说法。页面内容只依据已核对的原始帖子和官方页面，没有补充未经证实的参数或日期。\n\n## 局限\n\n- 以上信息来自发布当时的官方表述，后续可用性、价格或开放范围可能变化。\n- 如果官方页面与第三方报道不一致，应以官方页面为准。"
+usage: "## 如何使用与跟进\n\n1. 查看原始来源：[https://x.com/GoogleDeepMind/status/2131026645905551768](https://x.com/GoogleDeepMind/status/2131026645905551768)。\n2. 查看官方页面：[https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)。\n3. 搜索 “AlphaFold Kinome” 时，优先看官方账号、官方博客、官方代码仓库或模型页。\n4. 使用前核对官方说明中的可用范围、许可和访问条件。"
+---

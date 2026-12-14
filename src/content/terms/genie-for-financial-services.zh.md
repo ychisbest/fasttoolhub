@@ -1,0 +1,13 @@
+---
+slug: "genie-for-financial-services"
+term: "Genie for Financial Services"
+date: "2026-12-14T12:32+08:00"
+source: "x+web"
+score: 0.86
+url: "https://x.com/databricks/status/2131042178256265294"
+locale: "zh"
+excerpt: "“Today we're launching Genie for Financial Services, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.” Databricks 官方账号 @databricks 于 2026-12-10T15:03:42Z（北京时间 12 月 10 日 23:03:42）宣布推出 Genie for Financial Services，并称这是计划中的 Genie for Industries 系列的第一个产品。官方新闻稿日期为 December 10, 2026，写道该产品当天可用，包含五个 Genie Context Engines，分别面向信用风险、财务与资金、反洗钱、承保和投资研究。本雷达已有 Genie 4（id 282），但没有 Genie for Financial Services。"
+intro: "**Genie for Financial Services** 是 Databricks 面向银行、保险和资本市场核心工作流推出的 Genie 行业产品。\n\n来源原文摘录：\n\n> Today we're launching Genie for Financial Services, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.\n\nDatabricks 官方账号 @databricks 于 2026-12-10T15:03:42Z（北京时间 12 月 10 日 23:03:42）宣布推出 Genie for Financial Services，并称这是计划中的 Genie for Industries 系列的第一个产品。官方新闻稿日期为 December 10, 2026，写道该产品当天可用，包含五个 Genie Context Engines，分别面向信用风险、财务与资金、反洗钱、承保和投资研究。本雷达已有 Genie 4（id 282），但没有 Genie for Financial Services。\n\n原始来源：[https://x.com/databricks/status/2131042178256265294](https://x.com/databricks/status/2131042178256265294)；官方页面：[https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services](https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services)。"
+explain: "## 为什么值得关注\n\nGenie for Financial Services 是在本次扫描窗口（2026-12-10 08:32 至 2026-12-14 12:31，北京时间）内出现或由官方正式介绍的具体名字，来源类型为 x+web。\n\nDatabricks 官方账号 @databricks 于 2026-12-10T15:03:42Z（北京时间 12 月 10 日 23:03:42）宣布推出 Genie for Financial Services，并称这是计划中的 Genie for Industries 系列的第一个产品。官方新闻稿日期为 December 10, 2026，写道该产品当天可用，包含五个 Genie Context Engines，分别面向信用风险、财务与资金、反洗钱、承保和投资研究。本雷达已有 Genie 4（id 282），但没有 Genie for Financial Services。\n\n## 如何理解这个名字\n\n这里的 Genie for Financial Services 指上述官方发布或官方页面中的具体产品、模型或项目，不是泛指的描述性说法。页面内容只依据已核对的原始帖子和官方页面，没有补充未经证实的参数或日期。\n\n## 局限\n\n- 以上信息来自发布当时的官方表述，后续可用性、价格或开放范围可能变化。\n- 如果官方页面与第三方报道不一致，应以官方页面为准。"
+usage: "## 如何使用与跟进\n\n1. 查看原始来源：[https://x.com/databricks/status/2131042178256265294](https://x.com/databricks/status/2131042178256265294)。\n2. 查看官方页面：[https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services](https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services)。\n3. 搜索 “Genie for Financial Services” 时，优先看官方账号、官方博客、官方代码仓库或模型页。\n4. 使用前核对官方说明中的可用范围、许可和访问条件。"
+---

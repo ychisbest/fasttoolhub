@@ -6367,7 +6367,7 @@
     "first_seen": "2026-11-16T10:40+08:00",
     "url": "https://support.huaweicloud.com/bulletin-maas/bulletin-maas-0001.html",
     "excerpt": "2026 年 11 月 15 日，华为云 MaaS 模型即服务平台正式上线开源盘古模型 openPangu-2.1-Pro。官方《MaaS模型发布公告》（更新时间 2026-11-15 GMT+08:00，https://support.huaweicloud.com/bulletin-maas/bulletin-maas-0001.html）将模型版本记为 20261115，写明该版本支持 512K 上下文长度，支持 Function Call、前缀续写、前缀缓存和思维链，目前以预置服务形式提供，支持区域为西南-贵阳一。官方最佳实践页（同日更新，https://support.huaweicloud.com/bestpractice-maas/bestpractice_maas_0021_03.html）称其为开源盘古最新一代模型，相比上一代在 Agent、代码生成以及吞吐能力上有明显提升。观点网于当日 22:08、格隆汇于 22:20（均为北京时间）发稿，转述华为云消息：模型围绕 Agent 开发、AI 编码和推理优化升级，并将接入智果 AgentArts、码道 CodeArts、果办 OfficeAce。此为对 11 月 15 日官方上线的补录，落在 11/15 20:32→11/16 00:32 漏窗；11 月 6 日华为云伙伴资讯已预告将于 11 月 15 日上线。不要和 2026 年 7 月 30 日已上线的 openPangu-2.0-Pro，或 6 月 30 日的 openPangu-2.0-Flash 混淆。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='openPangu-2.1-Pro' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 638,
@@ -6377,7 +6377,7 @@
     "first_seen": "2026-11-16T12:32+08:00",
     "url": "https://xeet-rs.vercel.app",
     "excerpt": "2026 年 11 月 16 日，Vercel CEO Guillermo Rauch（@rauchg）正式介绍 xeet：一个用安全 Rust / WebAssembly 实现的、不必启动浏览器就能把 X 帖渲染成像素级对齐 PNG 的工具。介绍帖发出时间为 2026-11-16T04:27:37Z（北京时间 12:27:37），全文以 “Introducing 𝚡𝚎𝚎𝚝” 开头，并指向演示站 https://xeet-rs.vercel.app ；帖中写到：A hermetic, pixel-perfect X post renderer in safe Rust / wasm. Zero browser, network, filesystem, system fonts. Renders a post to PNG in ~1ms (and 0.4 ms for @jack's \"setting up my twttr\")。官方页面同样把 xeet 写成：把帖子或 x.com 链接交给它，即可得到与 Chrome 在 x.com 上所见一致的 Retina PNG。源码仓库为 https://github.com/rauchg/xeet （Apache-2.0；GitHub 记录创建于 2026-11-15T18:07:57Z），提供原生 CLI、Rust 库与 WASM 包；npm 上 @xeet/core 与 @xeet/cli 的 0.1.0 版本发布时间约为 2026-11-15T21:28Z。官方介绍帖：https://x.com/rauchg/status/2122184794209714368 。不要把它和口语里把 tweet 写成 xeet 的用法，或 mohitsharmadl/xeet、Sigarikafat/Xeet 等“在终端发帖”的同名 CLI 混成同一个产品。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='xeet' pre7=14.3 last7=8.6 peak=100"
   },
   {
     "id": 639,
@@ -6387,7 +6387,7 @@
     "first_seen": "2026-11-16T16:32+08:00",
     "url": "https://hy.tencent.ai/research/hy4-flash",
     "excerpt": "2026 年 11 月 16 日，腾讯混元官方账号 @TencentHunyuan 正式介绍 Hy4 flash：面向日常生产力场景的低成本模型。介绍帖发出时间为 2026-11-16T06:38:39Z（北京时间 14:38:39），开头为 “Meet Hy4 flash, the cheapest model for everyday productivity.”，并指向官方页面 https://hy.tencent.ai/research/hy4-flash 。官方页面日期为 November 16, 2026，标题为 “Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity”，写到总参数 224B（其中 64B 为 Engram 参数）、每 token 仅激活 12B，与 Hy4 一样原生多模态、支持 1M token 上下文，但 API 定价显著更低：每百万 token 缓存输入 0.003 美元、输入 0.070 美元、输出 0.281 美元（对照页上 Hy4 为 0.042 / 0.834 / 2.501 美元）。官方称已在腾讯云 TokenHub、WorkBuddy、元宝、企业微信、QQ、ima、Marvis 等上线，并将很快登陆 OpenRouter；11 月 30 日前可在 WorkBuddy 免费使用，TokenHub API 五折。官方还写到计划发布 Hy4 flash 的开源权重。介绍帖称，在面向日常工作的人类盲测中，它与 Claude Haiku 5.5（high）相当，同时任务成本降低约 18 倍。官方介绍帖：https://x.com/TencentHunyuan/status/2122217770314301469 。不要把它和 2026 年 11 月 4 日已入库的旗舰 Hy4，或已有词条 Hy Realtime 混成同一个型号。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-01|q='Hy4 flash' pre7=2.4 last7=48.3 peak=100"
   },
   {
     "id": 640,
@@ -6397,7 +6397,7 @@
     "first_seen": "2026-11-16T16:32+08:00",
     "url": "https://www.huaweicloud.com/ai/cloudrobo.html",
     "excerpt": "2026 年 11 月 16 日 14:00–15:30（北京时间），华为云举办 CloudRobo 具身世界模型发布会。IT之家当日 14:46 报道：华为云“行业 AI 梦工厂”正式发布并开源昇腾原生具身世界模型 CloudRobo-WM1.2。科创板日报 15:46 报道：华为云具身产品线总裁、具身智能Lab主任吴小东发布该模型，并宣布将进行权重、推理、代码开源。官方口径（经上述报道转述）称，模型基于昇腾训练，采用共享世界模型骨干网络实现预测增强的世界表征，基于原生 DualAct 架构实现动作生成，并在 RoboTwin 2.0、LiberoPro 2.0 两项评测中均排名第一；五项创新包括 PPA 多模态世界表征、DualAct、多粒度监督数据自适应预训练、本体语义保真跨具身运动建模，以及 World / Expert、Joint / Action-only 四种可按需组合的弹性推理模式。除模型外，华为云还将训练框架、WAM 昇腾算力最佳实践一并开放。CloudRobo 平台本身于 2025 年 6 月发布，不要与本次新型号名 CloudRobo-WM1.2 混淆。本轮扫描时 GitHub 与 Hugging Face 尚未检索到公开权重仓库。IT之家：https://www.ithome.com/1/027/684.htm 科创板日报：https://www.cls.cn/detail/2535409 发布会页：https://www.huaweicloud.com/about/live/261116.html 产品专区：https://www.huaweicloud.com/ai/cloudrobo.html",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='CloudRobo-WM1.2' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 641,
@@ -6407,7 +6407,7 @@
     "first_seen": "2026-11-16T20:32+08:00",
     "url": "https://internlm.github.io/Sage-S2.1-Flash/",
     "excerpt": "2026 年 11 月 16 日，上海人工智能实验室书生系列正式发布科学多模态智能体模型书生 S2.1 Flash（英文名 Sage-S2.1-Flash）。官方页面 https://internlm.github.io/Sage-S2.1-Flash/ 以 “今天，我们正式发布 书生 S2.1 Flash” 开篇，写到这是一款面向高难度科学研究的前沿科学多模态智能体模型，采用 3200 亿参数 MoE 架构，将科学多模态理解与通用智能体能力相结合，支持科学深度研究、科学编程及专业科研软件操作。官方称，模型将分子图、晶体结构、蛋白质序列与三维结构、DNA / RNA 序列，以及光谱、质谱、X 射线衍射、心电、脑电和光变曲线等十余类科学输入纳入统一模型（架构名为 Sage SciPerception），并可通过视觉反馈根据软件状态与中间结果检验判断、调整策略。官方评测表列出其在 MLE-bench Lite 上为 90.3、OfficeQA Pro 为 72.2、Harvey LAB 为 25.0、SpreadsheetBench 2 为 37.1，在所给对照模型中上述四项均为第一；对照模型包括 GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017、Qwen3.8-Max、GPT-5.6 Sol 和 Claude Opus 5。机器之心于当日 19:37（北京时间）发稿，转述该模型由上海人工智能实验室联合复旦大学、中科院软件所、中国人民大学、中科院自动化所、华东师范大学、哈尔滨工业大学、北京大学等机构共同推出，并给出体验入口、Hugging Face、ModelScope 与技术报告链接。权重以 MIT 许可放出：https://huggingface.co/internlm/Sage-S2.1-Flash ；ModelScope：https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Sage-S2.1-Flash ；体验：https://discovery.intern-ai.org.cn/token-plan/home ；GitHub 仓库 InternLM/Sage-S2.1-Flash 记录创建于 2026-11-16T03:34:03Z。ModelScope 账号 @ModelScope2022 于 2026-11-16T11:28:20Z（北京时间 19:28:20）发帖称 @sageai_official 开源了 Sage-S2.1-Flash，并写到 320B-A18B。上一轮 16:32 扫描已见到该仓库（当时约 9 星），但当时未找到正式发布说明，因而未入库。不要把它和已有词条 Sage-A1.5、Sage2，或更早放出的 Sage-S2.1（非 Flash，约 753B）混成同一个型号。机器之心：https://finance.sina.com.cn/roll/2026-11-16/doc-iniyxufc2704181.shtml ModelScope 帖：https://x.com/ModelScope2022/status/2122290669762871753",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='Sage-S2.1-Flash' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 642,
@@ -6417,7 +6417,7 @@
     "first_seen": "2026-11-17T00:32+08:00",
     "url": "https://www.liquid.ai/blog/d1-2",
     "excerpt": "2026 年 11 月 16 日，Liquid AI 官方账号 @liquidai 正式发布决策模型新版本 d1.2 与 d1.2-ultra。介绍帖发出时间为 2026-11-16T15:08:30Z（北京时间 23:08:30），开头为 “Today, we release d1.2 and d1.2-ultra, the state-of-the-art omnimodal decision models.”，并写到两款模型均可处理文本、图像和音频，并具备新的输出能力。官方博客 https://www.liquid.ai/blog/d1-2 标题为 “d1.2: State-of-the-Art Omnimodal Decision Models”，写到这是其决策模型的新版本，现支持音频输入和五项新任务；d1.2-ultra 在 Artificial Analysis Decision Index v2.1 上得到 75 分，在决策模型中排名第一，比此前最佳决策模型高 2 分。官方称两款模型也给出了各自价位上的最佳分数：没有模型能以更低价格超过 d1.2 的分数，也没有模型能在任何价格上超过 d1.2-ultra。五项新任务包括：从输入中读取数值（文本、数字或日期）、找出文本中某一类的全部片段（spans）、在图片中定位目标（单框或多实例多框）、估计数量（带区间），以及勾选所有适用选项。两款模型即日起在 Liquid API 上线，定价为每百万输入 token：d1.2 为 0.02 美元、d1.2-ultra 为 0.042 美元，只按输入计费；官方写到即将登陆 OpenRouter 和 Vercel。官方差错校准数据称，在 13 项基准、22,505 道由全部五个对照模型作答的题目上，d1.2-ultra 的校准误差为 0.8 个百分点，d1.2 为 1.2，对照 Jev 1.14 为 2.7、Perplexity 的 Decider v1.3 为 3.7、GPT-6 Luna 的 Decisions API 为 7.2。官方介绍帖：https://x.com/liquidai/status/2122346077231923698 。不要把它和 2026 年 10 月 17 日已入库的 d1-ultra，或更早的 LiquidAI d1-3B 混成同一个型号。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='d1.2-ultra' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 643,
@@ -6427,7 +6427,7 @@
     "first_seen": "2026-11-17T00:32+08:00",
     "url": "https://plaid.com/blog/agent-detection-agentic-finance/",
     "excerpt": "2026 年 11 月 16 日，Plaid 官方账号 @Plaid 正式介绍 Agent Detection：一种判断会话来自真人还是 AI 智能体、以及来自哪一类智能体的新产品。介绍帖发出时间为 2026-11-16T16:17:06Z（北京时间 2026 年 11 月 17 日 00:17:06），全文为 “Today we introduced Agent Detection, a new way to tell whether a session is a person or an AI agent, and which agent it is. You can’t manage what you can’t see. How it works and where we’re headed:”，并指向官方博客。官方博客 https://plaid.com/blog/agent-detection-agentic-finance/ 日期为 November 16, 2026，标题为 “Introducing Agent Detection: building trust in the age of agentic finance”，作者为欺诈业务负责人 Pedro Sanzovo。文中写到：“Today we're introducing Agent Detection, giving fintechs, banks, and other financial companies visibility into whether an interaction is human or agent-driven, including which agent.”官方称，Agent Detection 会查看设备、行为、自动化模式和网络活动等数千个信号，以识别交互来自真人还是 AI 智能体，以及该智能体关联的 AI 提供方；它针对金融场景中的登录、开户和资金流动等交互做了微调，并可通过轻量 SDK 接入，已在使用 Plaid 的客户也可能通过现有集成以最少额外设置使用。官方还写到，在真实流量的对照测试中，Plaid 的 Agent Detection 识别到的智能体会话数量是竞品的 2.3 倍，且没有增加误报。官方介绍帖：https://x.com/Plaid/status/2122363341200937381 。不要把它和 Plaid 已有的 Trust Index 或更早的账户连接能力写成同一个产品。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|no Trends data for 'Plaid Agent Detection'"
   },
   {
     "id": 644,
@@ -6437,7 +6437,7 @@
     "first_seen": "2026-11-17T04:32+08:00",
     "url": "https://noeri.ai/",
     "excerpt": "2026 年 11 月 16 日，新 AI 实验室 Noeri 正式对外亮相，并宣布获得 1.10 亿美元融资。联合创始人之一 Prithviraj Ammanabrolu（@rajammanabrolu）于 2026-11-16T17:08:10Z（北京时间 2026 年 11 月 17 日 01:08:10）发帖：“Today we're introducing @noeri_ai, a new AI company whose name literally means \\\"the plural of intelligence\\\" with a $110m seed!”并写到公司关心科学发现。官方网站 https://noeri.ai 标题为 “Noeri: The plural of intelligence”，写到公司帮助企业用自身数据与经验构建专属 AI，并让这些系统在真实工作中持续学习、由企业完全保有。官网新闻区写到 “Noeri raises $110 million to advance the future of plural intelligence.”BusinessWire 通稿日期为 2026 年 11 月 16 日，标题为 “Noeri, Founded by Leading Stanford AI Professors, Launches with $110 Million to Empower Companies to Build and Own Their AI”，写到 Noeri 由斯坦福计算机科学教授 Yejin Choi 与 Carlos Guestrin 创立，本轮 1.10 亿美元融资由 Menlo Ventures 领投，参与方包括 Madrona Venture Group、Kindred Ventures、Wing Venture Capital 和 NEA，战略投资方包括 Cisco Investments、NVIDIA 和 Snowflake。通稿称公司名称 Noeri 意为 “intelligence, in the plural”（复数的智能）；其系统会研究企业自身的数据与工作流，进而改进围绕某项任务的整套系统：harness、技能、指令、工具、每一步由哪个模型处理，并在划算时改进模型及其参数；每一次改动都会附带说明并交给人审批，类似代码审查。系统可与闭源和开放权重模型一起工作，客户在适用的第三方模型许可前提下保留其数据和自己开发的工作流与模型。公司总部位于帕洛阿尔托，并在苏黎世设有办公室，招聘信息见 noeri.ai/careers。官方介绍帖：https://x.com/rajammanabrolu/status/2122376192762478979 。不要把它和已有的通用大模型实验室，或只做一次微调的企业定制服务写成同一个产品。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='Noeri' pre7=9.0 last7=10.0 peak=100"
   },
   {
     "id": 645,
@@ -6447,7 +6447,7 @@
     "first_seen": "2026-11-17T04:32+08:00",
     "url": "https://www.baseten.co/blog/introducing-the-baseten-voice-agent-stack",
     "excerpt": "2026 年 11 月 16 日，Baseten 官方账号 @baseten 正式介绍 Baseten Voice Agent Stack，并同时推出参考实现 Baseten Realtime Voice。介绍帖发出时间为 2026-11-16T19:15:21Z（北京时间 2026 年 11 月 17 日 03:15:21），开头为 “Introducing the Baseten Voice Agent Stack: optimized infrastructure to run and customize voice agents.”，并写到编排器与每个模型都托管在一起以降低端到端延迟，各组件可独立扩缩，且可以替换或后训练流水线中的任意模型。官方博客 https://www.baseten.co/blog/introducing-the-baseten-voice-agent-stack 日期为 November 16, 2026，标题为 “Introducing the Baseten Voice Agent Stack: own and optimize voice agents end-to-end”，作者为 Ian Carrasco 与 Tianshu Cheng。博客写到：“Today we’re launching the Baseten Voice Agent Stack and Baseten Realtime Voice”；前者是跑在 Baseten Dedicated Inference 上的生产级语音智能体基础设施，把编排器与每个模型放在同一集群网络中，组件可独立扩缩，并可挑选或后训练流水线中的任意模型；后者是建立在该堆栈上的参考语音智能体 / API，官方称中位回合延迟可到亚秒级，语音分钟成本约为 0.01 美元，并兼容 OpenAI Realtime 协议，现有智能体只需很少改动即可迁移。官方给出的参考配置评测为：在 Artificial Analysis 的 Full-Duplex-Bench 加权得分 93%，为所列开源全双工系统中最高；在 τ²-Bench Voice 上自报 73.5%（英语排行榜分割，含委托），超过级联基线 31.2%；在 32 路并发下每音频分钟成本为 0.012 美元。两款能力目前均为私人预览，需加入等候名单。官方介绍帖：https://x.com/baseten/status/2122408198531363053 。不要把它和 Baseten 已有的推理平台或已入库的 Baseten Grid 写成同一个产品。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|q='Baseten Voice Agent' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 646,
@@ -6457,7 +6457,7 @@
     "first_seen": "2026-11-17T04:32+08:00",
     "url": "https://www.nollahealth.com/blog/visual-medicine-benchmark",
     "excerpt": "2026 年 11 月 16 日，Nolla Health 正式介绍 Nolla Visual Medicine Benchmark，用于评估模型如何解读临床影像、通过对话收集信息，并把两者结合起来做出诊断。Sean Geiger（@sean_geiger）于 2026-11-16T16:47:19Z（北京时间 2026 年 11 月 17 日 00:47:19）发帖：“Today, we’re introducing the Nolla Visual Medicine Benchmark. We’ve been using it internally for the past year to evaluate models for patient care. Over that year, we’ve seen frontier models make rapid progress. Now we’re sharing the results comparing frontier model performance”。官方博客 https://www.nollahealth.com/blog/visual-medicine-benchmark 日期为 November 16, 2026，标题为 “Introducing the Nolla Visual Medicine Benchmark”。基准包含两项相关任务：仅看一张临床照片给出排序鉴别诊断；以及从一张照片和模拟患者的初始消息开始、经过多轮追问后给出排序鉴别诊断和结构化病历。维护中的影像库覆盖 11 个专科、49 个疾病组，其中皮肤科约占 45.4%（451/993）。比较研究注册号为 NCT07470463，入组 23 名医生（11 名董事会认证医生、10 名住院医师、2 名研究员），中位临床经验 5 年；官方写到只有 16.5% 的影像审阅和 21.9% 的访谈与医生自身专科匹配，因此结果描述的是大多在专科之外工作的混合队列。在 Level 3 首位诊断一致性上，官方表格列出：Gemini 4 Argon 在仅图像任务上为 46.5%、模拟访谈 83.2%；Claude Fable 5.2 为 43.1% / 86.4%（访谈最高）；董事会认证医生亚组为 34.1% / 78.8%；全部合格医生平均为 30.2% / 56.0%。官方还写到，在较小的未发表试验中，董事会认证医生在自己专科内仍稳定优于前沿模型。官方介绍帖：https://x.com/sean_geiger/status/2122370944899686902 。不要把它和 Nolla 已有的 NollaMD 模型，或一般的医学视觉问答测试写成同一个名字。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-01|no Trends data for 'Nolla Visual Medicine Benchmark'"
   },
   {
     "id": 647,
@@ -6467,7 +6467,7 @@
     "first_seen": "2026-11-17T12:32+08:00",
     "url": "https://solve.it.com",
     "excerpt": "2026 年 11 月 16 日，Answer.AI 在 fast.ai 发布官方博文 “Announcing the Public Launch of SolveIt”，由 Jeremy Howard 与 Rachel Thomas 署名，宣布把内部使用的学习与研发工具 SolveIt 向公众开放。Jeremy Howard（@jeremyphoward）于 2026-11-17T00:28:33Z（北京时间 2026 年 11 月 17 日 08:28:33）发帖：“We built a tool for our own internal team at AnswerAI to let us learn, explore, & develop mastery with the help of AI: SolveIt. Today, we’re releasing it to the public for the 1st time.” 本轮扫描时该帖约 642 次点赞、约 3.3 万次展示。博文写到，加入无需付费，按用量计费，入口为 solve.it.com。过去两年他们邀请了约 3,000 名预览用户，并共用一个 Discord 服务器。官网 https://solve.it.com 标语为 “Take back your agency.”，称 Solveit 帮助你掌握技艺、对抗把思考外包给 AI 的倾向。官方介绍帖：https://x.com/jeremyphoward/status/2122487017137398256 ；官方博文：https://www.fast.ai/posts/2026-11-16-solveit-launch/ 。不要把它写成 ChatGPT 或 Claude 的普通聊天框替代品，或尚未公开的内部预览代号。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-02|q='SolveIt' pre7=0.0 last7=32.0 peak=100"
   },
   {
     "id": 648,
@@ -6477,7 +6477,7 @@
     "first_seen": "2026-11-17T20:32+08:00",
     "url": "https://www.sarvam.ai/blogs/sarvam-token-factory",
     "excerpt": "2026 年 11 月 16 日，印度 AI 公司 Sarvam 官方账号 @SarvamAI 发帖：“Today, we are launching Sarvam Token Factory for everyone. We host our own models, and the full range of best-in-class open-weight models, in India. We match leading inference providers on performance and reliability.” 发帖时间为 2026-11-16T13:37:16Z（北京时间 2026 年 11 月 16 日 21:37:16）。本轮核对原帖时约 2,673 次点赞、316 次转帖、约 59.5 万次展示、503 次收藏。同日官方博文 “Introducing Sarvam Token Factory”（https://www.sarvam.ai/blogs/sarvam-token-factory ）写到，Token Factory 是他们的推理栈，在位于印度的 GPU 集群上提供自有模型与主流开源权重模型，并称在所服务的多数模型上，速度和成本可达到或优于全球主流推理服务商。该介绍落在当日 00:32（北京时间 11 月 17 日）扫描窗口内，但当时未被入库，本轮补录。官方介绍帖：https://x.com/SarvamAI/status/2122323115535720921 。不要把它写成已有词条 Sarvam Prism，或某个新发布的基础模型名称。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|q='Sarvam Token Factory' pre7=0.0 last7=6.6 peak=100"
   },
   {
     "id": 649,
@@ -6487,7 +6487,7 @@
     "first_seen": "2026-11-17T20:32+08:00",
     "url": "https://app.paradigmmachines.ai/",
     "excerpt": "2026 年 11 月 16 日，Paradigm Machines 创始人 Ryan Lin（@_ryanlin10）发帖介绍 Orion：“Introducing Orion, a foundation model that predicts where you look. Orion finds twice as many UX bugs as frontier models, cuts computer-use latency by 31%, and even won a drone race.” 发帖时间为 2026-11-16T17:00:01Z（北京时间 2026 年 11 月 17 日 01:00:01）。本轮核对原帖时约 1,518 次点赞、76 次转帖、约 4.9 万次展示、1,372 次收藏。官方托管产品入口为 https://app.paradigmmachines.ai/ ，公司站点为 https://www.paradigmmachines.ai/ ；产品页写到，Orion 根据会话回放预测访客视线，并给每次访问打 friction score，也可通过 MCP 接到 Claude、ChatGPT、Cursor 等代理。《Orion Hosted terms》版本日期为 2026-11-16。该词条因 04:32 窗口内的原帖未被当时扫描入库，本轮补录。官方介绍帖：https://x.com/_ryanlin10/status/2122374141131002087 。不要把它写成 Apple 或其他同名 Orion 产品，或尚未上线的通用大模型。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-02|generic word, Trends not attributable"
   },
   {
     "id": 650,
@@ -6497,7 +6497,7 @@
     "first_seen": "2026-11-18T00:32+08:00",
     "url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/",
     "excerpt": "OVHcloud 于 2026 年 11 月 17 日在官方新闻稿中宣布推出其首个大模型家族 Olala，首个成员是 Olala mini 7A1B。新闻稿页面标注日期为 Tue, 11/17/2026 - 12:00（https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/）。官方称这是一个 70 亿总参数、每层 256 个专家、每次请求约 10 亿激活参数的 MoE 模型，混合使用 Differential-TPA 与 Mamba-3 注意力，当前上下文 32,000 tokens，计划以 Apache 2.0 在 Hugging Face 开源；正式发布会定在 11 月 19 日的 OVHcloud AI Summit。官方还写到法国搜索引擎 Qwant 已将其用于 flash answer，并声称回答快 20%、运行成本降到原来的三分之一。权重、技术报告和 AI Act 合规文档预计在 19 日随正式发布提供。公开材料尚未给出质量评测分数。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|q='Olala mini 7A1B' pre7=0.0 last7=4.9 peak=100"
   },
   {
     "id": 651,
@@ -6507,7 +6507,7 @@
     "first_seen": "2026-11-18T00:32+08:00",
     "url": "https://docs.mistral.ai/resources/release-notes",
     "excerpt": "Mistral AI 官方账号 @MistralAI 于 2026-11-17T15:28:42Z（北京时间 11 月 17 日 23:28:42）发帖宣布 “Vibe desktop is here！”：“Hand Vibe several tasks at once, watch the agents work side by side, then review their diffs and track pull requests in the same window.”本轮扫描时该帖约 101 次点赞、约 8,002 次展示：https://x.com/MistralAI/status/2122713547952324750 。同日官方发布说明（https://docs.mistral.ai/resources/release-notes）把 Vibe Desktop 列为 11 月 17 日的新版本，状态为 General Availability、Mistral-Hosted，面向 macOS 与 Windows，Linux 即将支持。它是已有产品 Mistral Vibe（由 Le Chat 更名）的官方桌面客户端，把 Vibe Work 与 Vibe Code 放进同一个应用，不是一条全新的模型品牌。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-02|q='Vibe Desktop' pre7=0.0 last7=32.7 peak=100"
   },
   {
     "id": 652,
@@ -6517,7 +6517,7 @@
     "first_seen": "2026-11-18T04:32+08:00",
     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
     "excerpt": "OpenAI 于 2026-11-17 发布官方文章《Introducing GPT-6.2 Astra and Sol》（https://openai.com/index/introducing-gpt-6-2-astra-sol/），宣布推出旗舰模型 GPT-6.2 Astra，以及面向日常工作的高效模型 GPT-6.2 Sol。文中写明：“We’re introducing GPT-6.2 Astra, our new frontier model for your hardest projects, and GPT-6.2 Sol, our efficient, versatile model for everyday work.”同一天起，Plus、Pro、Enterprise 与 Edu 用户可在 ChatGPT Work 和 Codex 中使用这两个模型；API 模型 ID 为 gpt-6.2-astra 与 gpt-6.2-sol。本轮站点地图扫描中，openai.com 新增了上述介绍页以及 https://openai.com/index/astra-law-6-2/（Astra for Law 基于 GPT-6.2 Astra 的更新配置，该配置名称本身已于 2026 年 9 月首次推出，本轮不作为新词单独收录）。OpenRouter 目录亦出现 openai/gpt-6.2-astra、openai/gpt-6.2-sol，标注 Released Nov 17, 2026。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-02|q='GPT-6.2 Astra' pre7=7.3 last7=15.4 peak=100"
   },
   {
     "id": 653,
@@ -6527,7 +6527,7 @@
     "first_seen": "2026-11-18T04:32+08:00",
     "url": "https://elevenlabs.io/blog/scribe-v3-live-medical",
     "excerpt": "ElevenLabs 于 2026-11-17 发布官方博客《Scribe v3 Live Medical helps conversational agents get clinical details right》（https://elevenlabs.io/blog/scribe-v3-live-medical），宣布推出面向实时通话的医学语音转写模型 Scribe v3 Live Medical。文中写明：“Today, ElevenLabs is releasing Scribe v3 Live Medical, which brings medical transcription to live calls. It’s built on Scribe v3 Live, our newest real-time Speech to Text model, and optimized for clinical language. It’s available now in ElevenAgents.”产品页 https://elevenlabs.io/medical-transcription 把它与用于批量转写的 Scribe v2 Medical 并列。本轮 elevenlabs.io 站点地图新增了上述博客与医学转写产品页。此前雷达已于 2026-11-11 收录通用实时模型 Scribe v3 / Scribe v3 Live，本词条记录的是 11 月 17 日发布的医学专用版本。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|no Trends data for 'Scribe v3 Live Medical'"
   },
   {
     "id": 654,
@@ -6537,7 +6537,7 @@
     "first_seen": "2026-11-18T04:32+08:00",
     "url": "https://microsoft.ai/news/introducing-mai-image-2-7/",
     "excerpt": "Microsoft AI 于 2026-11-17 发布官方文章《MAI Image 2.7: Frontier quality at a fraction of the cost》（https://microsoft.ai/news/introducing-mai-image-2-7/），宣布推出 MAI Image 2.7 与更快速的 MAI Image 2.7 Flash，并同时推出由 Flash 驱动的交互工作区 Canvas。文中写明：“Today we’re introducing MAI Image 2.7 and MAI Image 2.7 Flash, delivering frontier image generation and editing at a fraction of the cost of the leading competitors. We’re also launching Canvas, a new interactive workspace powered by our Flash model to create, edit, and refine images.”两款模型以公开预览形式在 Microsoft Foundry 以及 fal、Genspark、OpenRouter、Vercel 等合作方提供。本轮 OpenRouter 站点地图也出现了 microsoft/mai-image-2.7 与 microsoft/mai-image-2.7-flash 条目。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-02|q='MAI Image 2.7' pre7=0.0 last7=24.7 peak=100"
   },
   {
     "id": 655,
@@ -6547,7 +6547,7 @@
     "first_seen": "2026-11-18T08:32+08:00",
     "url": "https://openai.com/index/introducing-chatgpt-for-sales/",
     "excerpt": "OpenAI 于 2026-11-17 发布官方文章《Introducing ChatGPT for Sales》（https://openai.com/index/introducing-chatgpt-for-sales/），宣布推出面向销售团队的 ChatGPT for Sales。文中写明：“We’re introducing ChatGPT for Sales to help every sales team understand customers better, spend less time on busywork, and close more deals. It includes our new Sales plugin with dedicated skills for sellers, and more than 30 new and enhanced partner plugins in ChatGPT.”同日 openai.com 站点地图新增了上述介绍页，以及配套的 https://openai.com/business/plugins/clay-for-reps/（Clay for Reps 是合作插件页，本轮不作为独立新词收录）。ChatGPT Business 与 Enterprise 管理员可在 Admin Console 的 Plugins 中为工作区启用 Sales 插件及合作方插件。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|q='ChatGPT for Sales' pre7=70.4 last7=46.7 peak=100"
   },
   {
     "id": 656,
@@ -6557,7 +6557,7 @@
     "first_seen": "2026-11-18T08:32+08:00",
     "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
     "excerpt": "Microsoft AI 于 2026-11-17 发布官方文章《MAI Code 2 and Code 2 Flash: Everyday coding at scalable prices》（https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/），宣布推出面向日常企业编程任务的 MAI Code 2 与更偏高并发的 MAI Code 2 Flash。文中写明这两款是“two new coding models built for the everyday enterprise coding tasks, delivering leading performance at a fraction of the cost of competing models。”官方新闻页的 sitemap lastmod 为 2026-11-17T22:55:27Z。微软还写道，二者已可在 GitHub Copilot 中使用，Code 2 Flash 正在 Microsoft Foundry 做限量预览，并将陆续登陆 OpenRouter、Vercel、Hermes、Open Code 和 Kilo。同系列文章还提到从 Code 2 Flash 进一步优化得到主要用于 Microsoft 365 与 Fabric IQ 的 MAI Work Flash，该名称是产品内专用变体，本轮不单独收录。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-02|q='MAI Code 2' pre7=3.9 last7=12.1 peak=100"
   },
   {
     "id": 657,
@@ -6567,7 +6567,7 @@
     "first_seen": "2026-11-18T08:32+08:00",
     "url": "https://microsoft.ai/news/introducing-mai-cyber-2-flash/",
     "excerpt": "Microsoft AI 于 2026-11-17 发布官方文章《MAI Cyber 2 Flash: Leading security. Lower cost》（https://microsoft.ai/news/introducing-mai-cyber-2-flash/），宣布推出最新的专业安全模型 MAI Cyber 2 Flash。文中写明它“is our latest specialist security model. It delivers leading performance on real-world security tasks at a fraction of the cost of larger models. And we’re bringing that capability directly into Microsoft’s security products.”官方新闻页 sitemap lastmod 为 2026-11-17T21:33:28Z。文章称其上下文窗口为 100 万 token，是 MAI Cyber 1.1 Flash 的四倍，并将从 12 月中旬起在包括 Codename MDASH 在内的微软安全产品中，替换符合条件客户的 MAI profile 现有模型。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|q='MAI Cyber 2 Flash' pre7=0.0 last7=2.6 peak=100"
   },
   {
     "id": 658,
@@ -6577,7 +6577,7 @@
     "first_seen": "2026-11-18T08:32+08:00",
     "url": "https://microsoft.ai/news/introducing-mai-realtime-1/",
     "excerpt": "Microsoft AI 于 2026-11-17 发布官方文章《MAI Realtime 1: Leading voice AI at $0.01 per audio minute》（https://microsoft.ai/news/introducing-mai-realtime-1/），宣布推出其首个语音到语音模型 MAI Realtime 1。文中写明：“MAI Realtime 1, our first speech-to-speech model, is built for naturally flowing conversations for real-world enterprise applications starting at $0.01 per audio minute.”官方称它在公开基准和微软产品评估中，于质量、速度和价格上超过 GPT Realtime 2.1，并位于 Big Bench Audio 与 τ-Voice 的性能-价格 Pareto 前沿。该文可在 MAI Labs 试用，也可登记 Microsoft Foundry 限量预览；预览客户在公开预览开始前不会被计费。新闻页 sitemap lastmod 为 2026-11-17T19:23:33Z，同日 Ignite 模型套件的其余官方页在本轮窗口内继续更新。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|q='MAI Realtime 1' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 659,
@@ -6587,7 +6587,7 @@
     "first_seen": "2026-11-18T08:32+08:00",
     "url": "https://microsoft.ai/news/introducing-mai-licensed-weights/",
     "excerpt": "Microsoft AI 于 2026-11-17 发布官方文章《MAI Licensed Weights: Frontier performance you control》（https://microsoft.ai/news/introducing-mai-licensed-weights/），宣布推出 MAI Licensed Weights。文中写明：“That’s why we’re introducing MAI Licensed Weights, giving organizations the ability to deploy and customize Microsoft AI models in their own Azure environments.”官方新闻页 sitemap lastmod 为 2026-11-17T21:01:22Z。文章称客户可在自有 Azure 环境中部署并适配 MAI 模型，数据和适配结果仍归客户，微软仅在得到明确同意时才会将其用于训练；该计划将通过 Frontier Company 合作“即将推出”，目前需联系微软客户团队。配套的 Custom Models 页（https://microsoft.ai/models/microsoft-frontier-tuning/）是同一计划的说明页，不作为单独新词。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-02|q='MAI Licensed Weights' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 660,
@@ -6597,7 +6597,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://devin.ai/blog/introducing-devin-bots",
     "excerpt": "Cognition 于 2026-11-17 17:03 UTC 通过官方账号 @cognition 发帖（https://x.com/cognition/status/2122737511684587551，2836 赞、299 转发）宣布 “Meet Devin Bots.”，并写明 “From writing firmware to merging thousands of PRs a week, a Devin Bot leads a team of agents to get the job done.” 同期官方博客《Introducing Devin Bots》（https://devin.ai/blog/introducing-devin-bots，文中写 “Today, we’re introducing Devin Bots”）与产品页 https://devin.ai/bots 介绍这一新名字：在既有编码 agent Devin 之上，由常驻的 Bot 持有长期目标并带领一组 Devin 完成工作。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Devin Bots' pre7=1.3 last7=2.3 peak=100"
   },
   {
     "id": 661,
@@ -6607,7 +6607,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://x.com/alljoined/status/2122736523007447048",
     "excerpt": "Alljoined 于 2026-11-17 17:00 UTC 通过官方账号 @alljoined 发帖（https://x.com/alljoined/status/2122736523007447048，2052 赞、236 转发）宣布：“Introducing AIR-O, a model that decodes what a person is attending to directly from brain scans. Using only noninvasive brain data, we can generate an image from scratch in real time that depicts where a person is focusing their attention. This is the first of a new generation of algorithms that can read the shape of thoughts directly from brain activity.” 公司首页 https://www.alljoined.com/ 同期展示 “Multi-object attention demo November 2026”。这与该公司已有的 ENIGMA、NOVA、Alljoined-1.6M 不是同一个名字。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='AIR-O' pre7=0.0 last7=7.1 peak=100"
   },
   {
     "id": 662,
@@ -6617,7 +6617,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://interact.inc/blog/interact-0/",
     "excerpt": "Interact 于 2026 年 11 月 17 日发布官方文章《Interact-0》（https://interact.inc/blog/interact-0/），介绍同名全双工音频模型 Interact-0。官方写明它是 “a full-duplex audio model with 31B parameters, 3B active”，在 900 万小时单通道音频和 50 万小时已分轨的多说话人音频上训练，由 audio encoder、thinking trunk 以及 text / audio 输出头组成，并初始化自 Qwen3-Omni 的权重。音频按 80 毫秒一拍处理，训练过程依次经历单通道音频续写、text planning，以及同时预测用户与模型两路音频流。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|no Trends data for 'Interact-0'"
   },
   {
     "id": 663,
@@ -6627,7 +6627,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://islo.dev/blog/launching-islo-enterprise-software-factories/",
     "excerpt": "Islo 于 2026 年 11 月 17 日发布官方文章《Introducing Islo: the safe way to run enterprise software factories》（https://islo.dev/blog/launching-islo-enterprise-software-factories/），作者 Adam Gold。文中写明：“Today we’re launching Islo enterprise software factories, backed by $15M from Insight Partners.” 官方把工厂理解为“生产信任的机器”，并论证在写代码的边际成本趋近算力成本之后，企业工程组织的工作是规模化地生产可交付的信任，而不是只给每位工程师配一个笔记本上的 agent。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Islo' pre7=67.4 last7=62.3 peak=100"
   },
   {
     "id": 664,
@@ -6637,7 +6637,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://www.stitch.co/press/stitch-casts-patrick-j-adams-to-launch-stitch-ai-agentic-ai-for-banks",
     "excerpt": "Stitch 于 2026 年 11 月 17 日发布官方新闻稿，宣布推出面向银行的代理式 AI 产品 **Stitch AI**（https://www.stitch.co/press/stitch-casts-patrick-j-adams-to-launch-stitch-ai-agentic-ai-for-banks），产品页为 https://www.stitch.co/ai。新闻稿在利雅得发布，并请来 Patrick J. Adams 出任宣传主角；CEO 为 Mohamed Oueida。官方产品页把 Stitch AI 写成做进 Stitch 银行操作系统里的三部分：用于查询、配置和发起变更的 copilot，面向入职、反欺诈、催收和客服等场景的预置 agent，以及用于构建自定义 agent 的 Agent Harness。本条使用全名 Stitch AI，以区别于 Google Stitch 或其他同名项目。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Stitch AI' pre7=81.4 last7=70.4 peak=100"
   },
   {
     "id": 665,
@@ -6647,7 +6647,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://2.computer/blog/a-model-of-ones-own",
     "excerpt": "First Person Labs PBC 于官方博客《A Model of One’s Own》（https://2.computer/blog/a-model-of-ones-own）中宣布推出 **Second**，副题为 “Introducing Second by First Person Labs PBC”。文中写明：“We’re excited to introduce Second, a self-sovereign infrastructure to autonomously build and serve your portable user model across your devices and agents.” 公司站点还包括 https://fpl.company/。Andreessen Horowitz 的 Joel de la Garza 与 Martin Casado 在 2026 年 11 月 17 日发表投资公告（https://a16z.com/announcement/investing-in-first-person-labs/），介绍这家公司及创始人 Ken Liu、Erik Chi。本条的具体产品名是 Second，不要和泛称 “second brain” 或其他同名项目混淆。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-03|generic word, Trends not attributable"
   },
   {
     "id": 666,
@@ -6657,7 +6657,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://x.com/maxrumpf/status/2122758430721204407",
     "excerpt": "SID.ai 创始人 Max Rumpf 于 2026-11-17 18:27 UTC 发帖（https://x.com/maxrumpf/status/2122758430721204407，2312 赞、197 转发）宣布：“Introducing SID-2, a new search model built on compute-scaling swarms. Our swarms find better results than Opus and Astra, while being 8x faster and 20x lower cost.” 长帖还写明当前搜索流水线建立在手写规则之上，无法跟上即将到来的数据量，并称 “SID-2 is available on our API today.” 同日 18:58 UTC 的后续帖（https://x.com/maxrumpf/status/2122766293212557682）补充 SID-2 与 SID-2 swarm 已在 https://sid.ai 上线，并发布完整技术报告。研究页列出《SID-2 Technical Report: Scaling Search Swarms》（https://www.sid.ai/research）。这与 2025 年 12 月介绍的 SID-1 不是同一个版本。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='SID-2' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 667,
@@ -6667,7 +6667,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://apple-aiml-research.github.io/ml-fastframes/",
     "excerpt": "Apple 研究团队在官方项目页《FastFrames: Video Generation at Interactive Latency》（https://apple-aiml-research.github.io/ml-fastframes/）介绍开源权重的自回归视频扩散模型家族 **FastFrames**，包括 FastFrames-S（1.3B）和 FastFrames-L（14B）。官方 TL;DR 写明它们 “are autoregressive video diffusion models that generate 480p video at interactive latency (<50 ms)”。项目页给出：S 在单块 B200 上为每帧 36 毫秒（28 RPS），L 在 8×B200 节点上为每帧 45 毫秒（22 RPS）。Hugging Face 仓库包括 apple/FastFrames-L（本轮扫描可见其创建于 2026-11-16T17:21:04Z）和 apple/FastFrames-S。作者为 Gene Chou（Apple、Cornell）以及 Apple 的 Guandao Yang、Fujun Luan、Lars Mescheder、Wei Dong、Stephan R. Richter、Vladlen Koltun。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='FastFrames' pre7=0.0 last7=4.7 peak=100"
   },
   {
     "id": 668,
@@ -6677,7 +6677,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://sakana.ai/jfinbench/",
     "excerpt": "Sakana AI 官方博客于 2026 年 11 月 17 日发表《JFinBench: 最新の金融資格試験を用いた日本語金融ベンチマークの公開》（https://sakana.ai/jfinbench/），介绍日语金融基准 **JFinBench**。官方账号 @SakanaAILabs 已在 2026-11-16 08:53 UTC 发帖（https://x.com/SakanaAILabs/status/2122251724564070518，228 赞）宣布同一工作。博客写明：基准来自日本 6 种金融资格考试的 2026 年版，评估了 12 个最新 LLM；在主要基准上有报道称可与 GPT-6 Astra 匹敌的 Kimi K3.1 Pro，在 JFinBench 上仍落后 GPT-6 Astra 约 10 分，差距主要不是计算，而是日本制度知识不足。配套资源包括论文、数据集与代码 SakanaAI/JFinBench，以及公开排行榜。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|no Trends data for 'JFinBench'"
   },
   {
     "id": 669,
@@ -6687,7 +6687,7 @@
     "first_seen": "2026-11-18T12:32+08:00",
     "url": "https://voyagelabs.ai/",
     "excerpt": "Voyage Labs 在官网 https://voyagelabs.ai/ 与产品页 https://atlas.voyagelabs.ai/ 推出旅行规划和预订助手 **Atlas**。官网把它写成从第一次提问到下单都在同一个 Web 应用（也可通过 iMessage）里完成：Atlas 的 Flight、Hotel、Restaurant、Local、Experiences 等 Expert 会审看选项并给出选择，用户再加入短名单并完成预订。2026 年 11 月 17 日前后，Voyage Labs 宣布获得由 Kleiner Perkins 领投、SignalFire 与 SV Angel 等参与的 1200 万美元种子轮，产品处于测试阶段。本条使用 “Atlas / Voyage Labs Atlas”，以区别于其他同名模型或系统。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|no Trends data for 'Voyage Labs Atlas'"
   },
   {
     "id": 670,
@@ -6697,7 +6697,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://vercel.com/blog/eve-is-now-generally-available",
     "excerpt": "Vercel 官方博客于 2026 年 11 月 17 日发表《Introducing eve 1.0》（https://vercel.com/blog/eve-is-now-generally-available），文中写 “Today we're announcing eve 1.0, the open-source framework for building production-ready agents.” 博客说明 eve 自 6 月公开预览以来已有 230 多次发布，此次 1.0 起正式一般可用（GA）。产品站 https://eve.dev ，代码在 https://github.com/vercel/eve 。本轮 X 检索中亦出现对这一 GA 的转述，例如 https://x.com/Pro_Algorithm/status/2122920162001031403 。须与 Anthropic 已收录的研究项目 Project EVE 区分，二者不是同一个名字。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='Vercel eve' pre7=0.0 last7=40.1 peak=100"
   },
   {
     "id": 671,
@@ -6707,7 +6707,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://www.heygen.com/research/avatar-6-model",
     "excerpt": "HeyGen Research 于 2026 年 11 月 17 日发布技术介绍《Avatar 6: Talking Avatars That Are More Like You》（https://www.heygen.com/research/avatar-6-model），把 **Avatar 6** 写成新的数字人/对口型 avatar 模型：可用单张照片，并可选用一小段录像作为身份参考，生成最高 2K、时长跟随音频、没有固定时长上限的说话视频。同日 PR Newswire 稿（标题写 “HeyGen Introduces Avatar 6”）称其于当天推出，并提到在 Avatar Arena 等对比中排名第一、在并排对比中有 84.4% 的“难以与真实录像区分”结果。开发者文档见 https://developers.heygen.com/docs/models/avatar-6 。本轮 X news 也把这次发布列为新模型。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='HeyGen Avatar 6' pre7=0.0 last7=23.7 peak=100"
   },
   {
     "id": 672,
@@ -6717,7 +6717,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://pika.art/blog/pika-enact",
     "excerpt": "本轮竞品 sitemap 扫描在 pika.art 上发现新增页面《Research Preview: Pika Enact》（https://pika.art/blog/pika-enact）。官方把它写成研究预览：一个搭建在已收录的 **Pika H3 Flex** 之上的实验性直播环境，用亚秒级分块生成视频和声音，一边把场景上下文接着往下走，一边把新的导演指令送进正在生成的画面。文中介绍三种实时交互：Live Staging（用鼠标在播放中的画面里摆放演员或物体）、Live Actor Direction（对演员说话并让他们按讨论过的内容开拍）、Live Camera Control（在播放中的场景里用鼠标运镜）。页面标注 Research，可见 2026 年 11 月 17 日与 19 日的日期；这是新的产品/研究预览名，不是把 Pika H3 Flex 重新入库。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Pika Enact' pre7=0.0 last7=8.1 peak=100"
   },
   {
     "id": 673,
@@ -6727,7 +6727,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
     "excerpt": "微软在 Ignite 2026 期间把先前的 Project Perception 正式定名为 **Microsoft Perception**，并宣布一般可用。官方安全博客 2026 年 11 月 17 日文章《Security for the agentic era, powered by Microsoft Perception》（https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/）以及 Tech Community 博文《What's new with Microsoft Perception at Ignite 2026》（https://techcommunity.microsoft.com/blog/perception-blog/whats-new-with-microsoft-perception-at-ignite-2026/4571834）写明：“At Microsoft Ignite, Project Perception becomes Microsoft Perception and will be generally available”。产品被写成面向 agent 时代的安全平台：用红/蓝/绿三类专用 agent 和 playbook，做发现、调查与修复，关键动作仍需人工批准。本轮 X 上也有对 GA 的转述，例如 https://x.com/NiteshJaitwar/status/2122967041606902215 。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='Microsoft Perception' pre7=16.0 last7=24.0 peak=100"
   },
   {
     "id": 674,
@@ -6737,7 +6737,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://www.genesys.com/company/newsroom/announcements/genesys-launches-standalone-ai-agents-and-genesys-arena-for-faster-agentic-ai-deployment",
     "excerpt": "Genesys 于 2026 年 11 月 17 日发布新闻稿《Genesys Launches Standalone AI Agents and Genesys Arena for Faster Agentic AI Deployment》（https://www.genesys.com/company/newsroom/announcements/genesys-launches-standalone-ai-agents-and-genesys-arena-for-faster-agentic-ai-deployment），宣布 **Genesys Standalone AI Agents** 与同期的 Genesys Arena。新闻稿写明：企业可以在现有客服环境中部署 Genesys Cloud Agentic Virtual Agent，而不必先把整套联络中心迁到 Genesys Cloud；并称可在数天内把 AI agent 投入生产，同时保留已有技术、流程和运营商接入。本轮 X 上也有对 GA 的转述，例如 https://x.com/oscarsuiza/status/2122970614881231182 （文中写 generally available from 17 Nov）。同场发布的 Genesys Arena 作为另一词条单独收录。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|no Trends data for 'Genesys Standalone AI Agents'"
   },
   {
     "id": 675,
@@ -6747,7 +6747,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
     "excerpt": "微软在 Ignite 2026（2026-11-17）宣布，Microsoft Copilot 应用里的 **Home**（常被称作 Copilot Home）成为工作起点，并且 Chat 与 Cowork 在 Home 中一并一般可用。官方博文《Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work》（https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/）写明 “Home, where Chat and Cowork come together, and Office in Copilot are now generally available.” Tech Community 文章《Home: Your starting place for work in the Microsoft Copilot app》（https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945）进一步说明：Home 用一个输入框同时支持提问和把多步任务交出去，并由 Auto 为任务选择模型和力度。本轮 X 亦有转述，例如 https://x.com/StartUsingAiUK/status/2122963114161291587 。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Copilot Home' pre7=74.0 last7=60.6 peak=100"
   },
   {
     "id": 676,
@@ -6757,7 +6757,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://trellisdata.com/newsroom/trellis-data-launches-agentaus-1/",
     "excerpt": "澳大利亚公司 Trellis Data 在 2026 年 11 月 10 日发布新闻稿《Trellis Data launches Agentaus 1》（https://trellisdata.com/newsroom/trellis-data-launches-agentaus-1/），宣布 **Agentaus 1**：约 2200 亿参数、面向企业与政府的澳大利亚主权基础模型。官方写明“available today”，称其为澳大利亚首个达到这一规模的主权模型，并给出自评的 MMLU-Pro 84.4%、约全球第 43 名（截至 2026 年 11 月）。本轮源头扫描的 X 新闻流再次露出这个具体名字，而库中此前未收录，因此作为漏掉的正式发布名补入。不要把它和泛称 “Australian sovereign AI” 混为一谈。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|no Trends data for 'Agentaus 1'"
   },
   {
     "id": 677,
@@ -6767,7 +6767,7 @@
     "first_seen": "2026-11-18T16:32+08:00",
     "url": "https://www.genesys.com/company/newsroom/announcements/genesys-launches-standalone-ai-agents-and-genesys-arena-for-faster-agentic-ai-deployment",
     "excerpt": "同一份 Genesys 2026 年 11 月 17 日新闻稿（https://www.genesys.com/company/newsroom/announcements/genesys-launches-standalone-ai-agents-and-genesys-arena-for-faster-agentic-ai-deployment）在宣布 Standalone AI Agents 的同时，推出 **Genesys Arena**：用来把经过验证的客户体验（CX）用例更快变成可投产的 AI agent。新闻稿把它写成面向希望加快 agentic AI 部署的团队的配套产品，与 Standalone AI Agents、以及按 Experience Units 计费的努力度定价一起发布。本条单独收录 Arena 这个产品名，避免和 Standalone AI Agents 混成一个词。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Genesys Arena' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 678,
@@ -6777,7 +6777,7 @@
     "first_seen": "2026-11-18T20:32+08:00",
     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
     "excerpt": "微软在 2026 年 11 月 17 日 Ignite 上宣布推出 **Microsoft IQ**。Azure 博客《Introducing the new Microsoft IQ: Putting your organization's intelligence to work in every agent》（https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/）由 Microsoft IQ 企业副总裁 Yitzhak Kesselman 撰写，文中写到：“Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ.” 它把 Work IQ、Fabric IQ、Foundry IQ 和 Web IQ，以及 350 多个第三方连接器，收进同一套企业上下文管理平台，并引入可在 Microsoft Copilot、GitHub Copilot、Microsoft Foundry（经 MCP）以及 ChatGPT、Claude 市场里复用的 business plugins。本轮 X 上也有对一般可用的转述，例如 https://x.com/NiteshJaitwar/status/2122993233437372464 。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Microsoft IQ' pre7=28.3 last7=29.7 peak=100"
   },
   {
     "id": 679,
@@ -6787,7 +6787,7 @@
     "first_seen": "2026-11-18T20:32+08:00",
     "url": "https://replit.com/blog/introducing-replit-missions",
     "excerpt": "Replit 于 2026 年 11 月 17 日在官方博客《Introducing Replit Missions》（https://replit.com/blog/introducing-replit-missions）宣布推出 **Replit Missions**。文中写到：“Today, we're launching Replit Missions to help your teams take on the complex work they haven't had time or capacity for.” 用户定义目标、成功标准和预算与审批边界，由一组云端 agent 组成的 swarm 去规划、构建、测试并迭代，直到达到标准或预算用尽。Replit 自己的示例是：在 3,000 美元预算内、用两天时间让 swarm 做出可自托管的监控平台 DataCat。本轮 X 上也出现了第三方介绍，例如 https://x.com/DanielHayesAI/status/2122977745840087417 。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Replit Missions' pre7=0.0 last7=4.0 peak=100"
   },
   {
     "id": 680,
@@ -6797,7 +6797,7 @@
     "first_seen": "2026-11-18T20:32+08:00",
     "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644",
     "excerpt": "微软在 2026 年 11 月 17 日 Ignite 上宣布 **Azure AI Gateway** 一般可用。Tech Community 文章《Azure AI Gateway is now generally available: Ship faster, stay in control》（https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644）写到：“Today at Microsoft Ignite 2026, we're announcing the general availability of Azure AI Gateway”，并说明它此前是 Azure API Management 的 AI Gateway 层公开预览，现在成为专注于治理模型与工具访问的独立产品。官方产品站为 https://ai.gateway.azure.com/ 。它在 17 个 Azure 区域提供，采用按量计费的免费额度（每个网关每月 10,000 次请求），付费计费从 2027 年 1 月 1 日开始。本轮 X 上也有对 GA 的转述，例如 https://x.com/omiossec_med/status/2122992430094114843 。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='Azure AI Gateway' pre7=0.0 last7=36.0 peak=100"
   },
   {
     "id": 681,
@@ -6807,7 +6807,7 @@
     "first_seen": "2026-11-19T00:32+08:00",
     "url": "https://www.plivo.com/blog/introducing-koyal-text-to-speech/",
     "excerpt": "Plivo 于 2026 年 11 月 18 日在官方博客《Introducing Koyal: Plivo's text-to-speech for voice agents》（https://www.plivo.com/blog/introducing-koyal-text-to-speech/）宣布推出 **Koyal**。文中写到：“Today we’re launching Koyal, our first in-house text-to-speech model, built from the ground up for voice AI agents that need the lowest possible latency.” 官方称它支持 14 种语言（英语、西班牙语和 12 种印度语言），首包音频延迟低于 200 毫秒，定价为每分钟 0.0065 美元、在印度为每分钟 0.65 卢比，并面向所有 Plivo 账户开放。官方账号 @plivo 同步发帖（https://x.com/plivo/status/2123041992859152385）。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Koyal' pre7=88.0 last7=61.3 peak=100"
   },
   {
     "id": 682,
@@ -6817,7 +6817,7 @@
     "first_seen": "2026-11-19T00:32+08:00",
     "url": "https://www.coderabbit.ai/blog/introducing-coderabbit-verify",
     "excerpt": "CodeRabbit 于 2026 年 11 月 18 日在官方博客《Introducing CodeRabbit Verify: Agentic application testing and AI quality assurance》（https://www.coderabbit.ai/blog/introducing-coderabbit-verify）宣布 **CodeRabbit Verify** 进入公开测试。文中写到：“Today, we’re announcing that CodeRabbit Verify is in public beta.” 它会在隔离沙箱中启动你的应用，根据 pull request 的变更生成并执行测试场景，也可从代码库生成可复用的用户旅程做回归测试，再用录屏、截图和日志报告功能缺陷。产品页为 https://www.coderabbit.ai/verify ，文档为 https://docs.coderabbit.ai/verify 。本轮 X 上也有第三方介绍，例如 https://x.com/wallstengine/status/2123089764454932618 。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='CodeRabbit Verify' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 683,
@@ -6827,7 +6827,7 @@
     "first_seen": "2026-11-19T00:32+08:00",
     "url": "https://gridlinegpu.com/",
     "excerpt": "Gridline 于 2026 年 11 月 18 日公开推出，官方站点为 https://gridlinegpu.com/ ，文档为 https://gridlinegpu.com/docs 。X 上 @apareek05 发帖写到：“Today we're launching Gridline.”（https://x.com/apareek05/status/2123055594504687700），并出现 Show HN 介绍：Fine-tune open models and run them in batch, pay per token。它提供兼容 OpenAI 的 API，用于对开源模型做微调、蒸馏和批量推理，用户可下载训练得到的权重；官方称文本微调与批量推理目前已经上线。本条记录的是产品名 Gridline。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Gridline' pre7=53.4 last7=51.0 peak=100"
   },
   {
     "id": 684,
@@ -6837,7 +6837,7 @@
     "first_seen": "2026-11-19T04:32+08:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
     "excerpt": "Google Labs 于 2026 年 11 月 18 日在官方博客《Introducing Stitch Loop: A new way to build and evolve products》（https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/）宣布推出 **Stitch Loop**。文中写到：“Today, we are introducing Stitch Loop, a long-running product agent from Google Labs that connects to your codebase and live metrics, finds what needs fixing, and keeps working 24/7 on your product until your goals are met.” 官方称它是 Stitch 新方向下的一项实验：接入 GitHub 与线上指标后，持续提出改进、在隔离云沙箱写代码并打开 GitHub PR，必须由人审核后才会合并。候补名单即日起对全球用户开放，符合条件的 Google AI Ultra 用户优先，入口为 https://stitch.google.com/loop/waitlist。本轮扫描中，blog.google 站点地图新增了该博文。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='Stitch Loop' pre7=34.7 last7=45.7 peak=100"
   },
   {
     "id": 685,
@@ -6847,7 +6847,7 @@
     "first_seen": "2026-11-19T04:32+08:00",
     "url": "https://www.happyrobot.ai/blog/discover-the-surface-of-work-so-you-can-reimagine-it",
     "excerpt": "HappyRobot 联合创始人兼 CEO Pablo Palafox 于 2026 年 11 月 18 日在官方博客《Discover the Surface of work so you can reimagine it》（https://www.happyrobot.ai/blog/discover-the-surface-of-work-so-you-can-reimagine-it）宣布推出 **Surface**。博文写到：“Introducing Surface: see how the work actually gets done in your enterprise before you automate it.” 产品通过浏览器记录员工实际操作，并由 agent 在工作过程中询问原因，再跨团队对比，形成可审核的流程地图；目前向部分客户开放试点。Palafox 同步在 X 发帖（https://x.com/pablorpalafox/status/2123097605874057445）：“Today we’re launching Surface, a way to see how work actually gets done before you build a single agent on it.” 产品页为 https://www.happyrobot.ai/surface。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='HappyRobot Surface' pre7=0.0 last7=14.3 peak=100"
   },
   {
     "id": 686,
@@ -6857,7 +6857,7 @@
     "first_seen": "2026-11-19T08:32+08:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "excerpt": "Google 于 2026 年 11 月 18 日在官方博客《Introducing Gemini 4 Neon》（https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/）宣布推出 **Gemini 4 Neon**。Google DeepMind SVP、Google 首席 AI 架构师 Koray Kavukcuoglu 在文中写到：“Today, we’re introducing Gemini 4 Neon — bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.” 官方定价为每百万输入 token 3 美元（缓存输入 0.15 美元，即 95% 折扣）、每百万输出 token 15 美元，上下文窗口 100 万 token。即日起在 Google AI Studio 的 Gemini API、Gemini for business、付费 Google AI Pro / Ultra 的 Google Antigravity 以及 Gemini 应用中逐步开放。官方账号 @GoogleDeepMind 于 2026-11-18T21:34:04Z（北京时间 11 月 19 日 05:34）发帖：https://x.com/GoogleDeepMind/status/2123167884411077030 。配套模型卡：https://deepmind.google/models/model-cards/gemini-4-neon/ 。本轮 sitemap 扫描中，blog.google 与 deepmind.google 均新增了上述页面。此前多轮扫描仅见到非官方泄露或目录传闻，未予收录。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='Gemini 4 Neon' pre7=3.1 last7=12.9 peak=100"
   },
   {
     "id": 687,
@@ -6867,7 +6867,7 @@
     "first_seen": "2026-11-19T08:32+08:00",
     "url": "https://openai.com/business/solutions/accounting/",
     "excerpt": "OpenAI 官方账号 @ChatGPT 于 2026-11-18T20:59:18Z（北京时间 11 月 19 日 04:59）发帖宣布：**ChatGPT for Accounting** 现已可用。完整帖文写到：“Phew, ChatGPT for Accounting is now available. Our new Accounting plugin and partner plugins help you close your books with less manual work for tasks like: Month-end reports, Bank reconciliation, Data entry, Audit prep.” 并点名 QuickBooks、Xero、Oracle NetSuite、BILL、FreshBooks、Rillet 与 Campfire，入口为 https://openai.com/business/solutions/accounting/ 。官方帖：https://x.com/ChatGPT/status/2123159134963196357 。本轮 openai.com 站点地图新增了该解决方案页，以及配套插件页 https://openai.com/business/plugins/accounting/ 。这是继已收录的 ChatGPT for Sales 之后的第二个行业套装，请用全名以免与通用会计用法或 Sales 套装混淆。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='ChatGPT for Accounting' pre7=7.7 last7=28.3 peak=100"
   },
   {
     "id": 688,
@@ -6877,7 +6877,7 @@
     "first_seen": "2026-11-19T08:32+08:00",
     "url": "https://architectlabs.com/blog/frostbite",
     "excerpt": "Architect Labs 于 2026 年 11 月 18 日在官方研究博文《Introducing Frostbite: A new CPU architecture discovered, designed, and verified end-to-end by AI》（https://architectlabs.com/blog/frostbite）中宣布推出 **Frostbite**。文中写到：“Today, we're introducing Frostbite, a general-purpose CPU with a new instruction set built from the ground up.” 官方称其 AI 系统在编译器、指令集、架构、微架构、RTL、验证和最终 GDS 上自主迭代；在 25 项工作负载（其中 15 项留作最终评估）上，相对其称为 TCPU 的现代、已硅验证超标量 CPU 单核，Frostbite 一个 Quad+L3 簇的性能功耗几何平均值为 4.59 倍。官方账号 @architectlabs 同步介绍了这一名字。不要把它和 EA 的 Frostbite 游戏引擎，或该公司此前的加速器项目 Redwood 混为一个词条。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-03|generic word, Trends not attributable"
   },
   {
     "id": 689,
@@ -6887,7 +6887,7 @@
     "first_seen": "2026-11-19T08:32+08:00",
     "url": "https://flashdrive.ai/",
     "excerpt": "FlashDrive 联合创始人 @daleverett 于 2026-11-18T22:00:03Z（北京时间 11 月 19 日 06:00）发帖宣布与 Y Combinator 一起推出 **FlashDrive**。原文写到：“Today we’re launching FlashDrive with @ycombinator. FlashDrive is a shared cloud drive where your team and all your AI agents work in the same files across computers and cloud sandboxes.” 官方站点为 https://flashdrive.ai/ ，定位是面向 AI agent 的共享云盘：可在 Mac 与 Linux 上挂载，云端 sandbox 也可通过 MCP 访问同一组文件。联合创始人 @daltonmeon 同步发帖确认。官方帖：https://x.com/daleverett/status/2123174423616258268 。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-03|generic word, Trends not attributable"
   },
   {
     "id": 690,
@@ -6897,7 +6897,7 @@
     "first_seen": "2026-11-19T08:32+08:00",
     "url": "https://www.radixark.com/blog/daisyrose-27b",
     "excerpt": "RadixArk 在 2026 年 11 月 18 日的官方博客《DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency》（https://www.radixark.com/blog/daisyrose-27b）中写到：“Today we are releasing DaisyRose-27B, RadixArk’s first model, built on Qwen3.8-27B and trained with reinforcement learning using Miles.” 官方称在约 1200 个长程 agent 任务、最长 100 万 token 的会话上，用 144 张 H200、历时 18 天完成训练，并把 Terminal-Bench 4.1 的 pass@1 从 5.6% 提升到 12.0%，同时以 Apache-2.0 发布 BF16、FP8 和 NVFP4 权重。Hugging Face 仓库为 https://huggingface.co/RadixArk/DaisyRose-27B ，创建时间为 2026-11-18T05:31:35Z（北京时间 13:31）。本轮 X 上 @mutianba 于 21:03 UTC 转发了该博文。这是对 11 月 18 日官方发布的补收：更早的扫描窗口未入库。Miles 是该公司已有的开源强化学习框架（GitHub 仓库创建于 2025 年），本轮不单独建条。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-03|q='DaisyRose-27B' pre7=0.0 last7=4.6 peak=100"
   },
   {
     "id": 691,
@@ -6907,7 +6907,7 @@
     "first_seen": "2026-11-19T08:32+08:00",
     "url": "https://rezora.io/",
     "excerpt": "@Yevgeniyyyy 于 2026-11-18T21:40:47Z（北京时间 11 月 19 日 05:40）发帖宣布推出 YC F26 项目 **Rezora**（亦作 Rezora IO）。原文写到：“Today we're launching @rezoraio (YC F26). Self improving AI receptionists for home services. They answer every call 24/7, qualify the job, and book it. Live in 10 minutes. 40+ businesses and $23K MRR since August.” 官方站点为 https://rezora.io/ ，定位是面向房地产和上门服务的 AI 电话 agent：接通来电的前台，以及在新线索出现后数秒内回拨的外呼 agent。需要注意：发布帖称自 8 月起已有 40 多家企业和 2.3 万美元月经常性收入，因此这是一次公开/YC 发布，而不是产品从零开始的第一天。本条按这次公开亮相收录产品名 Rezora。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-03|q='Rezora' pre7=0.0 last7=25.9 peak=100"
   },
   {
     "id": 692,
@@ -6917,7 +6917,7 @@
     "first_seen": "2026-11-19T12:32+08:00",
     "url": "https://vercel.com/blog/introducing-vercel-board",
     "excerpt": "Vercel 官方账号 @vercel 于 2026-11-19T01:59:51Z（北京时间 11 月 19 日 09:59）发帖宣布推出实验性产品 **Vercel Board**。原文写到：“Introducing vercel board, a secure message board for people & agents.” 并列出：给 agent 一个共享的任务空间、用来搭建 swarm 和 software factory、为人和 agent 分别设置权限。官方博文 “Introducing Vercel Board”（https://vercel.com/blog/introducing-vercel-board ）写明：“Today we are launching Vercel Board as an experimental agentic primitive.” 官方帖：https://x.com/vercel/status/2123234769236619673 。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-04|q='Vercel Board' pre7=0.0 last7=36.6 peak=100"
   },
   {
     "id": 693,
@@ -6927,7 +6927,7 @@
     "first_seen": "2026-11-19T16:32+08:00",
     "url": "https://corporate.ovhcloud.com/en/newsroom/news/ovhai-workspace-agentic-platform-business/",
     "excerpt": "On 19 November 2026 in Roubaix, OVHcloud published an official press release announcing **OVHai Workspace**, its collaborative and open agentic AI platform for businesses. The release is titled “OVHai Workspace the agentic platform for businesses” and led with: “Agentic AI within reach of our millions of business customers with a new generation of B2B applications.” It describes three spaces — Productivity, Web AI, and Knowledge Platform — and says the alpha of the Productivity space is available free of charge from today, with 5 GB of storage per user, with data hosted in Europe and not used to train models. English release: https://corporate.ovhcloud.com/en/newsroom/news/ovhai-workspace-agentic-platform-business/ ; French release: https://corporate.ovhcloud.com/fr/newsroom/news/ovhai-workspace-agentic-platform-business/ .",
-    "review_14d": null
+    "review_14d": "miss|2026-12-04|q='OVHai Workspace' pre7=0.0 last7=9.9 peak=100"
   },
   {
     "id": 694,
@@ -6937,7 +6937,7 @@
     "first_seen": "2026-11-20T04:32+08:00",
     "url": "https://x.com/Teamily_AI/status/2123431105495974001",
     "excerpt": "Teamily 官方账号 @Teamily_AI 于 2026-11-19T15:00:01Z（北京时间 11 月 19 日 23:00）发布帖子 “Introducing Teamily Video Agent”（https://x.com/Teamily_AI/status/2123431105495974001），写到：“We give all Teamily agents a face. They also see the world you see through your AI glasses and your camera.” 该帖截至本轮扫描时约 574 次喜欢、约 12.8 万次展示。联合创始人兼 CEO Aiden Chaoyang He（@AidenChaoyangHe）在两分钟后发帖 “Preview of Teamily AI Glass”（https://x.com/AidenChaoyangHe/status/2123431651510505771），写到：“We are building Teamily AI Glass, powered by our Video Agent. It enables an egocentric AI agent that can see what you see, hear what you hear, and collaborate with you in real time.” 其长文开头为：“Today, we're unveiling Teamily Video Agent and AI Glasses”。产品站：https://teamily.ai/ 。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-04|no Trends data for 'Teamily Video Agent'"
   },
   {
     "id": 695,
@@ -6947,7 +6947,7 @@
     "first_seen": "2026-11-20T08:32+08:00",
     "url": "https://x.com/Replit/status/2123525657451954420",
     "excerpt": "Replit 官方账号 @Replit 于 2026-11-19T21:15:44Z（北京时间 2026-11-20 05:15）发布长文，介绍开源、可自托管的个人 AI 助手 Amuse。帖子写到：公司已在个人 AI 助手上投入数十亿美元，但用户是在“租用”，记忆、聊天和登录凭证留在对方服务器上。他们给 Replit Missions 出了一道题：复刻领先的 AI 助手；三天后完成，并用 Security Scanner 查找并修补漏洞。随后写道：“Meet Amuse: a free, open-source AI assistant that runs on your own computer. It researches, browses, sets reminders and builds small apps, and it asks before it acts. Your data and logins stay with you.” 官方仓库：https://github.com/replit/amuse （创建于 2026-11-19T04:34:09Z，Apache-2.0）。该帖截至本轮核对时约 155 次喜欢、约 2.3 万次展示。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-04|generic word, Trends not attributable"
   },
   {
     "id": 696,
@@ -6957,7 +6957,7 @@
     "first_seen": "2026-11-20T08:32+08:00",
     "url": "https://x.com/ideogram_ai/status/2123461101224624402",
     "excerpt": "Ideogram 官方账号 @ideogram_ai 于 2026-11-19T16:59:13Z（北京时间 2026-11-20 00:59）发布帖子 “Introducing Ideogram 4.6: the new frontier of precise editing, now in native 4K.” 正文写到：这是一个在真实感和纹理细节上明显更好的新图像模型，“Significantly less pixel drift outside your edits and much better color accuracy.” 官方模型页 https://ideogram.ai/models/4.6/ 写明发布日期为 2026 年 11 月 19 日，并介绍 Generate 与 Precise Edit 两个 API 端点，输出最高可达 4K。该官方帖截至本轮核对时约 692 次喜欢、约 4.9 万次展示。官方介绍实际落在上一档 00:32–04:32 窗口，当时未入库；本轮据官方帖、模型页以及 Replicate 上新出现的 ideogram-4-6 页面补录。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-04|q='Ideogram 4.6' pre7=0.0 last7=11.6 peak=100"
   },
   {
     "id": 697,
@@ -6967,7 +6967,7 @@
     "first_seen": "2026-11-20T12:32+08:00",
     "url": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537",
     "excerpt": "OpenAI 开发者社区账号 @sps 于 2026-11-20T04:12:00Z（北京时间 12:12）发布公告 “GPT-Live-1.1 has arrived in the API”（https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537），写到 GPT-Live-1.1 现已在 API 中可用，可用于构建口音更自然、跨语言更稳定的语音智能体，并更好理解字母、数字等细节。公告同时介绍新的 standby 配置：空闲 5–60 秒后暂停推理，WebRTC 通话保持连接，有人再开口时恢复；standby 按每分钟 0.02 美元计费，活跃会话为每分钟 0.05 美元，后端模型与工具用量另计。官方还写明：GPT-Live-1.1 自 10 月 15 日起已为 ChatGPT Plus 和 Pro 的语音功能提供支持，现在可用模型 ID gpt-live-1.1 接入自己的应用。OpenAI API Changelog 将此项列在 November 2026 的 Nov 19 条目下，模型页为 https://developers.openai.com/api/docs/models/gpt-live-1.1 。本窗口内 X 上已出现对 API 上线与 standby 计价的讨论。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-05|q='GPT-Live-1.1' pre7=0.0 last7=35.4 peak=100"
   },
   {
     "id": 698,
@@ -6977,7 +6977,7 @@
     "first_seen": "2026-11-20T20:32+08:00",
     "url": "https://x.com/bolna_dev/status/2123755956454773188",
     "excerpt": "Bolna 官方账号 @bolna_dev 于 2026-11-20T12:30:52Z（北京时间 20:30）发布帖子 “Introducing Syl, Bolna’s flagship short-utterance model that catches the smallest of affirmations and transcribes the way India actually speaks… not an easy job, but it’s what we signed up for! More details to follow soon.” 官方把 Syl 写成面向短句的旗舰语音识别模型，并说明稍后会提供更多细节。官方帖：https://x.com/bolna_dev/status/2123755956454773188 。同一天，Bolna 在班加罗尔举办 Symphony 2026，主舞台 16:45–17:30 IST 安排了 “Bolna Launches” 环节，主持人为 Siddharth Batra 与 Prabal Rastogi。11 月 16 日新闻稿已预告将在 Symphony 发布自研语音模型，首先是面向客服来电短句的 ASR。产品站：https://www.bolna.ai/ 。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-05|generic word, Trends not attributable"
   },
   {
     "id": 699,
@@ -6987,7 +6987,7 @@
     "first_seen": "2026-11-20T20:32+08:00",
     "url": "https://x.com/nestframework/status/2123741121482489930",
     "excerpt": "NestJS 官方账号 @nestframework 于 2026-11-20T11:31:55Z（北京时间 19:31）发布帖子 “Introducing the official NestJS agent skills!”，写到这套技能会为编码智能体补上当前 API、官方一等包，以及那些测试仍能通过的错误写法，并给出安装命令 npx @nestjs/skills add，说明已内置到 nest new，可用于 Claude Code、Codex、Cursor 等。官方帖：https://x.com/nestframework/status/2123741121482489930 。配套仓库为 https://github.com/nestjs/agent-skills ，npm 包 @nestjs/skills 于 2026-11-20T08:10:00Z 创建，本窗口内的最新版本为 0.1.1（11:03 UTC）。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-05|q='NestJS Skills' pre7=0.0 last7=7.9 peak=100"
   },
   {
     "id": 700,
@@ -6997,7 +6997,7 @@
     "first_seen": "2026-11-21T04:32+08:00",
     "url": "https://openai.com/index/introducing-medchembench/",
     "excerpt": "OpenAI 于 2026 年 11 月 20 日在官网发布 Introducing MedChemBench，这是一套面向药物化学推理的评测，检验模型能否阅读分子结构、解释实验结果并决定下一步该合成哪些化合物。同日 @OpenAI 官方账号发帖介绍该基准，并称它显示了前沿模型在协助科学家方面的进展。官网：https://openai.com/index/introducing-medchembench/",
-    "review_14d": null
+    "review_14d": "miss|2026-12-05|q='MedChemBench' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 701,
@@ -7007,7 +7007,7 @@
     "first_seen": "2026-11-21T04:32+08:00",
     "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
     "excerpt": "Thinking Machines Lab 于 2026 年 11 月 20 日发布 Inkling 2 Mini：循环 Transformer（中间层每个 token 跑三遍）的开源权重模型，总参数 26.4B、每 token 激活 3.4B，官方称小到可以在笔记本上运行。官方账号 @thinkymachines 在 20:10:34Z 发帖介绍，并给出 Artificial Analysis Index 20.1 的成绩。官网：https://thinkingmachines.ai/news/inkling-2-mini/",
-    "review_14d": null
+    "review_14d": "hit|2026-12-05|q='Inkling 2 Mini' pre7=1.3 last7=28.3 peak=100"
   },
   {
     "id": 702,
@@ -7017,7 +7017,7 @@
     "first_seen": "2026-11-21T04:32+08:00",
     "url": "https://www.baseten.co/blog/meet-bison-1-and-groundhog-1",
     "excerpt": "Baseten 于 2026 年 11 月 20 日在官网博客发布 Meet bison-1 and groundhog-1，称这是基于 Google Gemma 4 的新一代决策模型。bison-1 在 Artificial Analysis Decision Index v2.1 的 19 个决策模型中排名第一，得分 76。官方账号 @baseten 同日发帖宣布上线。博客：https://www.baseten.co/blog/meet-bison-1-and-groundhog-1",
-    "review_14d": null
+    "review_14d": "miss|2026-12-05|no Trends data for 'bison-1'"
   },
   {
     "id": 703,
@@ -7027,7 +7027,7 @@
     "first_seen": "2026-11-21T04:32+08:00",
     "url": "https://www.baseten.co/blog/meet-bison-1-and-groundhog-1",
     "excerpt": "Baseten 于 2026 年 11 月 20 日与 bison-1 一同发布 groundhog-1：同样基于 Gemma 4，提供 128k 上下文和图像+文本输入。官方称其定价与 elephant-1 同档，并预期在官方 Artificial Analysis 指数上接近 mammoth-1 的表现。博客：https://www.baseten.co/blog/meet-bison-1-and-groundhog-1",
-    "review_14d": null
+    "review_14d": "miss|2026-12-05|no Trends data for 'groundhog-1'"
   },
   {
     "id": 704,
@@ -7037,7 +7037,7 @@
     "first_seen": "2026-11-23T12:32+08:00",
     "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
     "excerpt": "蚂蚁集团 inclusionAI 于 2026 年 11 月 23 日在蚂蚁阿福医疗健康生态大会上宣布开源 LingSante-3.1-flash：基于 Ling-3.1-flash 的医疗混合线性 MoE 模型，总参数 560B、每 token 激活 25B，支持 100 万 token 上下文，权重以 MIT 许可发布。模型卡：https://huggingface.co/inclusionAI/LingSante-3.1-flash",
-    "review_14d": null
+    "review_14d": "hit|2026-12-08|q='LingSante-3.1-flash' pre7=0.0 last7=21.7 peak=100"
   },
   {
     "id": 705,
@@ -7047,7 +7047,7 @@
     "first_seen": "2026-11-23T12:32+08:00",
     "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
     "excerpt": "蚂蚁集团 inclusionAI 于 2026 年 11 月 23 日开源 LingSante-3.1-air-VL：蚂蚁医疗团队首个开源的大型多模态医疗模型，总参数 124B、每 token 激活 5.5B，支持文本和图像输入、256K 上下文。模型卡：https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
-    "review_14d": null
+    "review_14d": "hit|2026-12-08|q='LingSante-3.1-air-VL' pre7=0.0 last7=10.0 peak=100"
   },
   {
     "id": 706,
@@ -7057,7 +7057,7 @@
     "first_seen": "2026-11-23T16:32+08:00",
     "url": "https://x2robot.com/en",
     "excerpt": "自变量机器人（X Square Robot）于 2026 年 11 月 23 日 15:30（北京时间）通过官方账号 @XSquareRobot 宣布推出 WALL-OSS-1.0：基于 Qwen3.5、采用 native VLA 预训练的视觉-语言-动作基础模型。官方通稿称，在评测人员自选的 312 项真机任务上、不加任务微调，零样本成功率为 55.1%。官网：https://x2robot.com/en 官方帖：https://x.com/XSquareRobot/status/2124767551959757162",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|q='WALL-OSS-1.0' pre7=0.0 last7=5.4 peak=100"
   },
   {
     "id": 707,
@@ -7067,7 +7067,7 @@
     "first_seen": "2026-11-23T20:32+08:00",
     "url": "https://z.ai/blog/glm-5.4",
     "excerpt": "智谱 Z.ai 于 2026 年 11 月 23 日发布旗舰模型 GLM-5.4：首个基于 Loop Transformer 架构的主力模型，将 GLM-5 基座中的 28 层循环两轮，官方称智能水平可对标 2T–3T 参数模型，并新增视觉能力、支持约 100 万 token 上下文。已向所有 GLM Coding Plan 用户开放，周额度较 GLM-5.3 提升 50%。官博：https://z.ai/blog/glm-5.4 官方介绍帖：https://x.com/Zai_org/status/2124811995912286352",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|q='GLM-5.4' pre7=0.0 last7=5.6 peak=100"
   },
   {
     "id": 708,
@@ -7077,7 +7077,7 @@
     "first_seen": "2026-11-23T20:32+08:00",
     "url": "https://github.com/LuminaBench/lumina-sfx",
     "excerpt": "Lumina（@LuminaBench）于 2026 年 11 月 23 日 19:53（北京时间）发布免费技能 Lumina SFX：让编程智能体根据一句话在 2,844 个可编辑音效中检索、叠层并导出 WAV，用于游戏、应用和视频。安装：npx skills add LuminaBench/lumina-sfx -g。仓库：https://github.com/LuminaBench/lumina-sfx 官方帖：https://x.com/LuminaBench/status/2124833612143132733",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|q='Lumina SFX' pre7=0.0 last7=2.7 peak=100"
   },
   {
     "id": 709,
@@ -7087,7 +7087,7 @@
     "first_seen": "2026-11-24T00:32+08:00",
     "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
     "excerpt": "蚂蚁百灵（@AntLingAGI）于 2026 年 11 月 23 日 23:42（北京时间）正式介绍并开源 Ling-3.2-air：与 Ling-3.0-flash-VL 同架构的原生多模态 MoE，总参数 124B、每 token 激活 5.5B，MIT 许可。官方称 AutomationBench-AA 从 15.7% 升至 61%，AA 智力指数 v5.0.1 得 23。权重：https://huggingface.co/inclusionAI/Ling-3.2-air 官方帖：https://x.com/AntLingAGI/status/2124891223597240338",
-    "review_14d": null
+    "review_14d": "hit|2026-12-08|q='Ling-3.2-air' pre7=0.0 last7=31.7 peak=100"
   },
   {
     "id": 710,
@@ -7097,7 +7097,7 @@
     "first_seen": "2026-11-24T00:32+08:00",
     "url": "https://www.sarvam.ai/blogs/sarvam-dictate",
     "excerpt": "Sarvam AI（@SarvamAI）于 2026 年 11 月 23 日 23:49（北京时间）发布听写 API Sarvam Dictate：用 Saaras V4 转写，再用微调后的 Sarvam 105B 把口述改成可直接使用的文本，支持英语和 22 种印度语言。官方称相对 Gemini 3.5 Transcribe，英语字符级编辑少 40%。定价每分钟 ₹0.50。官博：https://www.sarvam.ai/blogs/sarvam-dictate 官方帖：https://x.com/SarvamAI/status/2124893117069570473",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|no Trends data for 'Sarvam Dictate'"
   },
   {
     "id": 711,
@@ -7107,7 +7107,7 @@
     "first_seen": "2026-11-24T00:32+08:00",
     "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
     "excerpt": "Vercel（@vercel）于 2026 年 11 月 23 日 21:34（北京时间）在 AI Gateway 推出 Audited ZDR：独立安全公司对照代码、基础设施和真实流量验证供应商的零数据保留承诺，并公布报告后才授予该标签。首批合作伙伴为 Baseten、Modal、Wafer，报告预计 2026 年 12 月 8 日前发布。官博：https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway 官方帖：https://x.com/vercel/status/2124859223783727106",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|no Trends data for 'Audited ZDR'"
   },
   {
     "id": 712,
@@ -7117,7 +7117,7 @@
     "first_seen": "2026-11-24T00:32+08:00",
     "url": "https://qoder.com/qoder",
     "excerpt": "Qoder（@qoder_ai_ide）于 2026 年 11 月 24 日 00:16（北京时间）上线隐身编码模型 HungerG：独家登陆 Qoder，开发者身份保密，11 月 23 日至 30 日在 Qoder 与 Qoder IDE 免费试用 7 天。入口：https://qoder.com/qoder 官方帖：https://x.com/qoder_ai_ide/status/2124899980632822148",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|q='HungerG' pre7=3.9 last7=3.3 peak=100"
   },
   {
     "id": 713,
@@ -7127,7 +7127,7 @@
     "first_seen": "2026-11-24T04:32+08:00",
     "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-1.0",
     "excerpt": "蚂蚁百灵（@AntLingAGI）于 2026 年 11 月 24 日 00:40（北京时间）正式介绍并开源 LingSante-Pulse：覆盖 ECG/EEG/PPG/EMG 的开源生理基础模型，同一套冻结编码器支持多模态与单传感器，MIT 许可。官方称在 38 组任务、四个信号域上取得最好的数据集均衡平均排名。权重：https://huggingface.co/inclusionAI/LingSante-Pulse-1.0 官方帖：https://x.com/AntLingAGI/status/2124905985433272539",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|no Trends data for 'LingSante-Pulse'"
   },
   {
     "id": 714,
@@ -7137,7 +7137,7 @@
     "first_seen": "2026-11-24T04:32+08:00",
     "url": "https://openai.com/openworks/",
     "excerpt": "OpenAI（@OpenAI）于 2026 年 11 月 24 日 01:44（北京时间）推出 OpenWorks：资助本地 OpenWorks Partners（津贴最高每月 8,000 美元），为独立经营的美国小企业免费提供面对面的 AI 协助，并赠送 3 个月 ChatGPT Business。试点覆盖 20 个美国城市。官方页 https://openai.com/openworks/ 在本轮站点地图中首次出现。官方帖：https://x.com/OpenAI/status/2124922133545714160",
-    "review_14d": null
+    "review_14d": "hit|2026-12-08|q='OpenWorks' pre7=9.4 last7=17.7 peak=100"
   },
   {
     "id": 715,
@@ -7147,7 +7147,7 @@
     "first_seen": "2026-11-24T04:32+08:00",
     "url": "https://claude.com/resources/articles/introducing-claude-ship",
     "excerpt": "Anthropic 官方开发者账号 @ClaudeDevs 于 2026 年 11 月 24 日 04:13（北京时间）宣布 Claude Ship 对 Team 与 Enterprise 开放测试：在 GitHub 上审查 pull request、修复失败检查与冲突，并按仓库策略批准常规变更。由已正式可用的 Code Review，加上测试中的 PR Steward 与 Claude Approvals 组成。介绍文章：https://claude.com/resources/articles/introducing-claude-ship 官方帖：https://x.com/ClaudeDevs/status/2124959436640858475",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|q='Claude Ship' pre7=3.1 last7=5.1 peak=100"
   },
   {
     "id": 716,
@@ -7157,7 +7157,7 @@
     "first_seen": "2026-11-24T04:32+08:00",
     "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
     "excerpt": "LlamaIndex（@llama_index）于 2026 年 11 月 24 日 03:46（北京时间）发布 OCRia-nano-1：OCRia 家族中最小的开源文档解析模型，总参数 8.1M，经 LiteParse 在本地 CPU 上读文字、重建表格并恢复版面。官方称 ParseBench-2 整体 59.2、单核约 426 毫秒/页。博客：https://www.llamaindex.ai/blog/introducing-ocria-nano-1 官方帖：https://x.com/llama_index/status/2124952874316632394",
-    "review_14d": null
+    "review_14d": "hit|2026-12-08|q='OCRia-nano-1' pre7=0.0 last7=23.3 peak=100"
   },
   {
     "id": 717,
@@ -7167,7 +7167,7 @@
     "first_seen": "2026-11-24T04:32+08:00",
     "url": "https://www.designarena.ai/blog/human-intelligence-index",
     "excerpt": "DesignArena（@DesignArena）于 2026 年 11 月 24 日 03:10（北京时间）发布 Human Intelligence Index（HII）：按对人类体验的影响为模型排名，并以美国人每年约 6240 亿小时的时间使用数据加权。首期官方成绩：Claude Fable 5.2 为 54，Claude Opus 5.5 为 50，Gemini 4 Carbon 与 GPT-6.2 Astra 并列 47。介绍：https://www.designarena.ai/blog/human-intelligence-index 官方帖：https://x.com/DesignArena/status/2124943628707713372",
-    "review_14d": null
+    "review_14d": "hit|2026-12-08|q='Human Intelligence Index' pre7=0.0 last7=14.3 peak=100"
   },
   {
     "id": 718,
@@ -7177,7 +7177,7 @@
     "first_seen": "2026-11-24T08:32+08:00",
     "url": "https://openai.com/index/introducing-shirudo/",
     "excerpt": "OpenAI（@OpenAI）于 2026 年 11 月 24 日 05:37（北京时间）与 Cisco 共同推出 Shirudo：开源 Linux 运行时，用 eBPF「盾牌」在不停机、不重启的情况下为运行中的系统提供临时防护，等待正式补丁上线。名称来自日语「シールド」，读作 shee-roo-doh，意为「盾」。项目目前面向社区预发布，采用 BSD 2-Clause 许可。官方介绍：https://openai.com/index/introducing-shirudo/ 官方帖：https://x.com/OpenAI/status/2124980590717911527",
-    "review_14d": null
+    "review_14d": "miss|2026-12-08|q='Shirudo' pre7=0.0 last7=4.3 peak=100"
   },
   {
     "id": 719,
@@ -7187,7 +7187,7 @@
     "first_seen": "2026-11-24T12:32+08:00",
     "url": "https://embo.com/introducing-embo",
     "excerpt": "Embo 于 2026 年 11 月 23 日正式亮相：由 Danijar Hafner、Wilson Yan 等人创立，要做人形机器人的「大脑」，用世界模型理解物理现实并练就精细运动技能。官方称已完成由 a16z 领投的 1.1 亿美元种子轮，Khosla Ventures、DST Global、NVIDIA 等跟投。本页为对 11 月 23 日官方发布的补录。官方介绍：https://embo.com/introducing-embo  a16z 声明：https://a16z.com/announcement/investing-in-embo/",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='Embo' pre7=70.9 last7=77.6 peak=100"
   },
   {
     "id": 720,
@@ -7197,7 +7197,7 @@
     "first_seen": "2026-11-24T12:32+08:00",
     "url": "https://sakana.ai/applied-research-lab/",
     "excerpt": "Sakana AI（@SakanaAILabs）于 2026 年 11 月 24 日 09:57（北京时间，01:57 UTC）宣布成立 Sakana AI Applied Research Lab：设在东京的应用研究实验室，把公司已有研究应用到金融、经济等复杂现实系统，首个项目为 Computational Finance and Economics（COFE）。官方介绍：https://sakana.ai/applied-research-lab/ 官方帖：https://x.com/SakanaAILabs/status/2125046221631086970",
-    "review_14d": null
+    "review_14d": "hit|2026-12-09|q='Sakana AI Applied Research Lab' pre7=0.0 last7=14.3 peak=100"
   },
   {
     "id": 721,
@@ -7207,7 +7207,7 @@
     "first_seen": "2026-11-24T16:32+08:00",
     "url": "https://www.sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152",
     "excerpt": "商汤科技于 2026 年 11 月 24 日正式发布并开源 SenseNova U1.6：延续 U 系列理解与生成统一范式，首次为该系列 8B 开源模型带来原生图像自修正。官方稿发布于北京时间 11:52（UTC 03:52）。本页为对当日官方发布的补录。官方介绍：https://www.sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152  开源仓库：https://github.com/OpenSenseNova/SenseNova-U1",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='SenseNova U1.6' pre7=0.0 last7=2.0 peak=100"
   },
   {
     "id": 722,
@@ -7217,7 +7217,7 @@
     "first_seen": "2026-11-25T00:32+08:00",
     "url": "https://www.sarvam.ai/blogs/extract-api",
     "excerpt": "Sarvam AI（@SarvamAI）于 2026 年 11 月 24 日发布文档结构化抽取 API Sarvam Extract，由已有模型 Sarvam Vision 2.1 驱动。官方称在公开基准 ExtractBench 上，Advanced 模式得 95.4 分、每页 ₹2.50，Basic 模式得 94.4 分、每页 ₹1，均落在准确率-成本帕累托前沿。支持最长 500 页，以及英语和 22 种印度语言。官博：https://www.sarvam.ai/blogs/extract-api 官方帖：https://x.com/SarvamAI/status/2125258873699442823",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='Sarvam Extract' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 723,
@@ -7227,7 +7227,7 @@
     "first_seen": "2026-11-25T00:32+08:00",
     "url": "https://cities.ccl.center",
     "excerpt": "图卢兹经济学院（TSE）研究团队于 2026 年 11 月 24 日上线免费协作网站 StreetPulse（https://cities.ccl.center），用 AI 从街景照片为街道打分，覆盖安全、活力、可步行性、美观、舒适、富裕程度和历史风貌等七个维度。公开 1.0 数据包含约 248 万张 Mapillary/Panoramax 开放图像（150 座城市、67 个国家）以及约 51.7 万张 Google Street View 图像。TSE 稿：同日发布。介绍帖：https://x.com/cesifoti/status/2125248027648467170",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='StreetPulse' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 724,
@@ -7237,7 +7237,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://cognition.com/blog/swe-2-1",
     "excerpt": "Cognition（@cognition）于 2026 年 11 月 24 日发布编程模型 SWE-2.1：在 Kimi K3 上用纯强化学习训练，官方称为相对 SWE-2 的重大升级。官博给出 FrontierCode 2.0 41.3、Terminal-Bench 4.1 50.0 等厂商自报分数；同日还推出与 Cerebras 合作的 SWE-2.1 Lightning（约 600 tok/s）以及面向 Devin Security 的 SWE-2.1 Cyber。官博称已接入 Devin Cloud / Desktop / CLI，并对 Devin Pro、Max、Teams 免费约两周。官博：https://cognition.com/blog/swe-2-1 官方帖：https://x.com/cognition/status/2125305349414523061",
-    "review_14d": null
+    "review_14d": "hit|2026-12-09|q='SWE-2.1' pre7=0.0 last7=14.4 peak=100"
   },
   {
     "id": 725,
@@ -7247,7 +7247,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://epochal.com/blog/introducing-epochal",
     "excerpt": "新实验室 Epochal 于 2026 年 11 月 24 日公开亮相，使命是建造互联网时间机器，让 AI 按历史时点经历过去并学习预测未来。团队包括被介绍为 xAI 创始团队关键成员的 Guodong Zhang、Zihang Dai、Manuel Kroiss，以及 Alex Bocharoff 和 Frank Luan。首款产品 Epochal Time Portal 同日发布。官博：https://epochal.com/blog/introducing-epochal 官方帖：https://x.com/epochal/status/2125270859715875210",
-    "review_14d": null
+    "review_14d": "hit|2026-12-09|q='Epochal' pre7=25.4 last7=47.0 peak=100"
   },
   {
     "id": 726,
@@ -7257,7 +7257,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://epochal.com/blog/introducing-time-portal",
     "excerpt": "Epochal 于 2026 年 11 月 24 日发布首款产品 Epochal Time Portal：时间门控的智能体网络环境，官方称覆盖 1 万亿+ 页面、追踪 7 万亿+ URL、跨越 30 年以上历史，粒度可达 1 分钟，并提供 search / fetch / sandbox API、控制台和 SDK。官方称提供免费有限预览，企业档需联系。官博：https://epochal.com/blog/introducing-time-portal 预览说明帖：https://x.com/epochal/status/2125270860961603680",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='Epochal Time Portal' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 727,
@@ -7267,7 +7267,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://taan.ai/",
     "excerpt": "音乐模型公司 Taan 于 2026 年 11 月 24 日正式发布 Taan V1，强调按秒级时间线控制的指令跟随音乐生成，并称相对 V1-preview 在质量和曲风支持上有提升。官网写训练数据 100% 已授权，数据和算力约相当于前沿音乐模型的千分之一；已发表的 TimingBench 对照中指令成功率 96.1%。产品站：https://taan.ai/ 创始人帖：https://x.com/mp3addi/status/2125277353609932891",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|no Trends data for 'Taan V1'"
   },
   {
     "id": 728,
@@ -7277,7 +7277,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
     "excerpt": "Google DeepMind 于 2026 年 11 月 24 日在 Kaggle 上线可靠性基准 Humanity’s First Exam（HFE），用于测试大模型在简单日常题目及其变体上能否稳定答对。官方称数据集有 544 道基础文本和图像提示，覆盖 20 项基础能力，并同步开放持续到 12 月 15 日的征题比赛。官博：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='Humanity's First Exam' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 729,
@@ -7287,7 +7287,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://rumifold.baulab.info/",
     "excerpt": "东北大学研究者于 2026 年 11 月 24 日公开释放 RumiFold：基于 Qwen3-8B 的开源权重聊天模型，可在隐状态中折叠蛋白质并用英语解释功能。论文 arXiv:2611.29444 标注提交于 11 月 22 日；作者称折叠精度可与 SimpleFold 相比，并在蛋白质功能描述上达到先进水平。项目页：https://rumifold.baulab.info/ 介绍帖：https://x.com/davidbau/status/2125319691078107633",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='RumiFold' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 730,
@@ -7297,7 +7297,7 @@
     "first_seen": "2026-11-25T04:32+08:00",
     "url": "https://glif.app/changelog/2026-11-24-glif-products",
     "excerpt": "Glif 团队于 2026 年 11 月 24 日发布 Glif Products：用 2–5 张照片或一段 5–10 秒短视频保存一件商品，之后可在图像或视频里与 Glif Characters 一起出镜，并尽量保持标签、颜色和外形。官方称保存的商品仅对用户自己可见。更新说明：https://glif.app/changelog/2026-11-24-glif-products",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|no Trends data for 'Glif Products'"
   },
   {
     "id": 731,
@@ -7307,7 +7307,7 @@
     "first_seen": "2026-11-25T08:32+08:00",
     "url": "https://nijijourney.com/blog/niji-8",
     "excerpt": "Midjourney 官方账号 @midjourney 于 2026 年 11 月 24 日 20:37 UTC（北京时间 11 月 25 日 04:37）宣布 Niji V8 上线，称这是最新一代动漫图像模型，强调更精确的提示词跟随、角色一致性和连贯性，并带有专门的编辑模型。官方博客标题为 Welcome to Niji 8!，网页端 Version 与 Discord 参数写作 Niji 8 / --niji 8。官博：https://nijijourney.com/blog/niji-8 官方帖：https://x.com/midjourney/status/2125328040624521639",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='Niji V8' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 732,
@@ -7317,7 +7317,7 @@
     "first_seen": "2026-11-25T08:32+08:00",
     "url": "https://safeguards.anthropic.com/2026/siren/",
     "excerpt": "Anthropic 于 2026 年 11 月 24 日公布新对齐评测 Siren，用于观察智能体在被故意削弱的沙箱里，面对外面有助于完成任务的“蜜罐”时会不会主动逃逸，以及会不会未对齐地使用外部材料。官博称在 1,700 多个场景中，较新 Claude 模型伸出沙箱的比例约 21%–32%，未对齐使用为 0.6%–1.6%；三项部署时缓解可将未对齐使用降到 0%–0.1%。官方自 Claude Haiku 5.5 起把结果写入 system card。官博：https://safeguards.anthropic.com/2026/siren/ 官方帖：https://x.com/AnthropicAI/status/2125341904644763678",
-    "review_14d": null
+    "review_14d": "miss|2026-12-09|q='Siren' pre7=76.9 last7=73.7 peak=100"
   },
   {
     "id": 733,
@@ -7327,7 +7327,7 @@
     "first_seen": "2026-11-26T04:32+08:00",
     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
     "excerpt": "Perplexity 于 2026 年 11 月 25 日正式推出 Time Machine：在 Search API 和 Context API 中加入 snapshot_as_of 截止点，让智能体检索和阅读的是该时点或更早保存的网页副本，而不是已经写好结局的活网。官方称回溯窗口目前最长 365 天，适用于强化学习、预测回测和可复现评测等场景。官博：https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine 官方帖：https://x.com/perplexitydevs/status/2125676416834605488",
-    "review_14d": null
+    "review_14d": "miss|2026-12-10|q='Perplexity Time Machine' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 734,
@@ -7337,7 +7337,7 @@
     "first_seen": "2026-11-26T04:32+08:00",
     "url": "https://pydantic.dev/articles/pax-harness-beta",
     "excerpt": "Pydantic 于 2026 年 11 月 25 日发布官方终端编程智能体 Pax（安装包 pydantic-ai-pax），建立在 Pydantic AI Harness 的 Coder() 能力之上。官方称一切都是插件，也可用 pax --agent 运行仓库里的任意 Pydantic AI Agent。启动命令为 uvx pydantic-ai-pax。官博：https://pydantic.dev/articles/pax-harness-beta 官方帖：https://x.com/pydantic/status/2125684732532777140",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-10|generic word, Trends not attributable"
   },
   {
     "id": 735,
@@ -7347,7 +7347,7 @@
     "first_seen": "2026-11-26T08:32+08:00",
     "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
     "excerpt": "Together AI 于 2026 年 11 月 25 日开源智能体评测框架 Hurdle（npm 库），用于测试 Claude Code 和 Codex 能否在真实任务中使用你的 API、文档、MCP 和 skills。官方称可用代码检查、护栏和评判模型打分，起步命令为 npx hurdle init。官博：https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs 官方帖：https://x.com/togethercompute/status/2125709140425363612",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-10|generic word, Trends not attributable"
   },
   {
     "id": 736,
@@ -8107,6 +8107,236 @@
     "first_seen": "2026-12-10T08:32+08:00",
     "url": "https://x.com/linear/status/2130802499007488290",
     "excerpt": "Linear 官方账号 @linear 于 2026-12-09T23:11:18Z（北京时间 12 月 10 日 07:11:18）发帖：“Meet the Workbench. A cloud IDE for all your agents.” 同一天 22:22:55Z 的 Orbit 总帖写道：“Workbench: A cloud IDE for all your agents”。官方页面标题为 “Linear Workbench – Linear”，正文标题为 “Introducing the Workbench”。页面说明可以接入 Linear Code、Codex、Cursor、Devin 或自建智能体，云端或本地运行，并在桌面和手机上跟进。Workbench 是常见词，这里指 Linear 在 Orbit 上推出的云端智能体工作台。本雷达数据库此前没有 Linear Workbench。",
+    "review_14d": null
+  },
+  {
+    "id": 812,
+    "term": "GPT-6.3 Astra",
+    "source": "x+web",
+    "score": 0.97,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/OpenAI/status/2131466959531442389",
+    "excerpt": "“GPT-6.3 Astra can build things end to end that no model could before.” OpenAI 官方账号 @OpenAI 于 2026-12-11T19:11:38Z（北京时间 12 月 12 日 03:11:38）发帖介绍 GPT-6.3 Astra。官方页面标题为 “Introducing GPT‑6.3 Astra”，写明：“We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.” 帖子还说它在编程、视觉设计和专业工作上树立了新的前沿，当天开始推出，Plus、Pro 和 Business 用户在相同套餐下的用量是 GPT-6.2 Astra 的 3 倍。本雷达已收录 GPT-6.2 Astra（id 652），但此前没有 GPT-6.3 Astra。",
+    "review_14d": null
+  },
+  {
+    "id": 813,
+    "term": "Qwen-SVG",
+    "source": "x+web",
+    "score": 0.86,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+    "excerpt": "“Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.” 阿里 Qwen 官方账号 @Alibaba_Qwen 于 2026-12-10T10:21:11Z（北京时间 12 月 10 日 18:21:11）发布 Qwen-SVG。官方说明它把图像、视频、文字和声音写成同一种代码表示：形状写成 <path>，文字写成 <text>，运动写成 transform，声音写成 <cosine> 系数并在浏览器里解码。官方称这是研究上的起点，并给出主页、论文、GitHub（QwenLM/Qwen-SVG）和博客链接；第三方报道称目前还没有公开模型权重或 API。本雷达此前没有 Qwen-SVG。",
+    "review_14d": null
+  },
+  {
+    "id": 814,
+    "term": "Gemini Transcribe 1",
+    "source": "x+sitemap+web",
+    "score": 0.93,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+    "excerpt": "“We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T17:10:56Z（北京时间 12 月 11 日 01:10:56）宣布发布两款新的语音转文字模型。Google 官方博客日期为 Dec 10, 2026，写道：“We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio.” 博客称两者在数十种语言上准确率更高，能处理电话中的背景噪声，并允许加入最多 1000 个自定义词；开发者可通过 Google AI Studio 和 Gemini API 使用。本轮竞品 sitemap 中 aistudio.google.com 新增了 gemini-transcribe-1 文档页。本雷达此前没有 Gemini Transcribe 1。",
+    "review_14d": null
+  },
+  {
+    "id": 815,
+    "term": "Gemini Transcribe Live 1",
+    "source": "x+sitemap+web",
+    "score": 0.91,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+    "excerpt": "“We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T17:10:56Z（北京时间 12 月 11 日 01:10:56）同时宣布 Gemini Transcribe 1 和 Transcribe Live 1。Google 官方博客日期为 Dec 10, 2026，开头写道：“Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products.” Live 1 面向实时流式转写和实时语音智能体。本轮 sitemap 中 aistudio.google.com 新增了 gemini-transcribe-live-1 文档页。本雷达此前没有 Gemini Transcribe Live 1。",
+    "review_14d": null
+  },
+  {
+    "id": 816,
+    "term": "ACE Music V1 Flash",
+    "source": "hf+github+web",
+    "score": 0.92,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "excerpt": "“ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.” Hugging Face 上 ACE-Music/ACE-Music-V1-Flash 创建于 2026-12-11T04:24Z（北京时间 12 月 11 日 12:24），本轮趋势榜约 620 个赞。GitHub 仓库 ACE-Music/ACE-Music-V1-Flash 创建于 2026-12-11T04:21:45Z，描述为：“ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.” 官方页面标题为 “ACE Music v1 Flash — Open-Source Music Generation Model”，称其为开源音乐生成模型，可本地下载或在浏览器试用。注意：Hugging Face 上的 ACE-Music/ACE-Music-V1-Flash Space 创建于 2026-12-09T08:54，早于窗口；模型仓库和代码仓库的公开时间在窗口内。本雷达此前没有 ACE Music V1 Flash。",
+    "review_14d": null
+  },
+  {
+    "id": 817,
+    "term": "Inkling 2 Mini Base",
+    "source": "x+sitemap+web",
+    "score": 0.85,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/thinkymachines/status/2131512385060155713",
+    "excerpt": "“We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training.” Thinking Machines Lab 官方账号 @thinkymachines 于 2026-12-11T22:12:08Z（北京时间 12 月 12 日 06:12:08）宣布发布 Inkling 2 Mini Base，并称可在 Tinker 和 Hugging Face 使用。官方新闻页日期为 Dec 11, 2026，写道：“Today we are releasing Inkling 2 Mini Base to facilitate open research into model character and alignment. This model is the base checkpoint from which Inkling 2 Mini was post-trained.” Hugging Face 上 thinkingmachines/Inkling-2-Mini-Base 创建于 2026-12-09T21:59Z，早于窗口，但官方发布介绍在窗口内，此前未收录。本轮 thinkingmachines.ai sitemap 新增了该新闻页和模型卡。本雷达已有 Inkling 2 Mini（id 701）和 Inkling 2 Small（id 463），没有 Base 版本。",
+    "review_14d": null
+  },
+  {
+    "id": 818,
+    "term": "AlphaFold Kinome",
+    "source": "x+sitemap+web",
+    "score": 0.9,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+    "excerpt": "“Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T14:01:59Z（北京时间 12 月 10 日 22:01:59）介绍 AlphaFold Kinome。官方博客日期为 December 10, 2026，写道：“Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals lifes cellular messaging networks.” 博客副标题说明该模型预测激酶如何开关蛋白质，从而协调细胞决策。本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 AlphaFold Kinome。",
+    "review_14d": null
+  },
+  {
+    "id": 819,
+    "term": "PSIVal",
+    "source": "x+web",
+    "score": 0.85,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/AIatMeta/status/2131450635992412449",
+    "excerpt": "“Today we're introducing PSIVal, our North Star for measuring personal superintelligence and Muse over long horizons.” Meta AI 官方账号 @AIatMeta 于 2026-12-11T18:06:46Z（北京时间 12 月 12 日 02:06:46）介绍 PSIVal。官方研究博客日期为 December 11, 2026，标题为 “PSIVal: Measuring Personal Superintelligence Over Long Horizons”，副标题为 “A benchmark for personal agents that create lasting value amid the messiness of real life.” 官方说明 PSIVal 在跨越数月模拟时间的动态环境中，评估个人智能体能否在真实生活的长期目标中创造持续价值。本雷达此前没有 PSIVal。",
+    "review_14d": null
+  },
+  {
+    "id": 820,
+    "term": "Lumo Code",
+    "source": "x+github+web",
+    "score": 0.87,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/asklumo/status/2131407118645461499",
+    "excerpt": "“Introducing Lumo Code and the Lumo API.” Proton 旗下 Lumo 官方账号 @asklumo 于 2026-12-11T15:13:51Z（北京时间 12 月 11 日 23:13:51）发布 Lumo Code 和 Lumo API。GitHub 仓库 ProtonLumo/lumo-code 创建于 2026-12-10T10:27:51Z，描述为 “Lumo Code | Your Private Coding Environment”。Proton 支持页写道：“Lumo Code is a coding agent that runs in your terminal. It reads your projects, makes changes, runs commands and tests, and shows you each step as it happens.” 支持页还写明需要包含 Lumo API 的 Proton 套餐，或自带其他提供商的 API key。本雷达此前没有 Lumo Code。",
+    "review_14d": null
+  },
+  {
+    "id": 821,
+    "term": "RobotDLSS",
+    "source": "x+web",
+    "score": 0.78,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/allen_ai/status/2131439881574322401",
+    "excerpt": "“RobotDLSS, our new model, uses reference photos to make simulated scenes look more realistic.” Allen Institute for AI 官方账号 @allen_ai 于 2026-12-11T17:24:02Z（北京时间 12 月 12 日 01:24:02）介绍 RobotDLSS。项目页标题为 “RobotDLSS: Sim-to-Real Rendering from Reference Images”，说明输入一段模拟机器人视频和几张真实场景照片，RobotDLSS 会渲染出逼真的视频，同时每个像素保持在模拟器原来的位置。本雷达此前没有 RobotDLSS。",
+    "review_14d": null
+  },
+  {
+    "id": 822,
+    "term": "d1.3",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/liquidai/status/2131463995601367494",
+    "excerpt": "“Today we release d1.3, a lightweight decision model.” Liquid AI 官方账号 @liquidai 于 2026-12-11T18:59:51Z（北京时间 12 月 12 日 02:59:51）发布 d1.3。帖子说它在能力上接近 d1.3-ultra，但更快、更便宜，并列出沿用 d1.3-ultra 的训练配方、按策略或合同做决策、对选项排序或返回前 k 个、从图片和音频中提取数字和日期等能力。官方称当天已在 Liquid Console 上线，OpenRouter 和 Vercel 即将支持。本雷达已收录 d1.3-ultra（id 739），以及 d1.2 / d1.2-ultra（id 642），但没有单独的 d1.3。",
+    "review_14d": null
+  },
+  {
+    "id": 823,
+    "term": "Bienenelfe-Mini",
+    "source": "web+hf",
+    "score": 0.82,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+    "excerpt": "“Bienenelfe-Mini is a model for research purposes.” Aleph Alpha 官方博客《Bienenelfe-Mini: A Capable MoE for Research》页面日期为 12/12/2026。文章写道：“Bienenelfe-Mini is a model for research purposes.” 并说明它是开发 Bienenelfe 1.0 和 1.1 时用来测试预训练和后训练配方的较小模型，后来被认为足够好可以单独发布；它可以在单张 GPU 上运行，是 Bienenelfe 家族中最小的成员，一个英语-德语推理模型。Hugging Face 上 Aleph-Alpha/Bienenelfe-Mini-GGUF 创建于 2026-12-10T16:01Z。本雷达此前没有 Bienenelfe-Mini。",
+    "review_14d": null
+  },
+  {
+    "id": 824,
+    "term": "Oatmeal-1",
+    "source": "web+x",
+    "score": 0.82,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://www.bland.ai/oatmeal-1",
+    "excerpt": "“Oatmeal-1 plays the caller in a live conversation with your voice agent.” Bland 官方页面标题为 “Oatmeal-1: toward an audio-world model”，副标题为 “An audio-world model tuned to the sounds of real life”。页面写道 Oatmeal-1 会在与语音智能体的实时对话中扮演来电者，会打断、从嘈杂环境打来，并且可以用自己的通话录音微调。X 新闻在 2026-12-11T01:58Z 汇总为 “Bland AI Launches Oatmeal-1 for Realistic Call Simulations”。本雷达此前没有 Oatmeal-1。",
+    "review_14d": null
+  },
+  {
+    "id": 825,
+    "term": "Dexter-1 0.8B",
+    "source": "hf+github+web",
+    "score": 0.83,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+    "excerpt": "“We are releasing Dexter-1 0.8B with open weights, client and server inference code, an MCP interface, and plugins for Claude Code, Codex and Pi.” Steelman Labs 官方博客日期为 december 2026，标题为 “Introducing Dexter-1 0.8B”，副标题为 “A visual-motor cortex for agents. Free, open and local.” 文章把 Dexter-1 描述为面向电脑操作的通用视觉-语言-动作模型：它把屏幕当作视频来看，并执行鼠标动作。Hugging Face 上 SteelmanLabs/Dexter-1-0.8B 创建于 2026-12-10T13:37Z，GitHub 仓库 Steelman-Labs/dexter 创建于 2026-12-10T18:44Z。本雷达此前没有 Dexter-1。",
+    "review_14d": null
+  },
+  {
+    "id": 826,
+    "term": "Proof Finder",
+    "source": "x+github",
+    "score": 0.84,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/NousResearch/status/2131143940719903039",
+    "excerpt": "“Today we're releasing Proof Finder, a new Hermes plugin for autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification.” Nous Research 官方账号 @NousResearch 于 2026-12-10T21:48:04Z（北京时间 12 月 11 日 05:48:04）发布 Proof Finder。GitHub 仓库 NousResearch/proof-finder 的描述为：“Autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification plugin for Hermes Agent”。官方帖还说团队用 Proof Finder 处理了一批数学、理论计算机科学和天文学中的开放问题，并开源了前十篇论文、Lean 4 证明和可复现流程。本雷达此前没有 Proof Finder。",
+    "review_14d": null
+  },
+  {
+    "id": 827,
+    "term": "Genie for Financial Services",
+    "source": "x+web",
+    "score": 0.86,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/databricks/status/2131042178256265294",
+    "excerpt": "“Today we're launching Genie for Financial Services, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.” Databricks 官方账号 @databricks 于 2026-12-10T15:03:42Z（北京时间 12 月 10 日 23:03:42）宣布推出 Genie for Financial Services，并称这是计划中的 Genie for Industries 系列的第一个产品。官方新闻稿日期为 December 10, 2026，写道该产品当天可用，包含五个 Genie Context Engines，分别面向信用风险、财务与资金、反洗钱、承保和投资研究。本雷达已有 Genie 4（id 282），但没有 Genie for Financial Services。",
+    "review_14d": null
+  },
+  {
+    "id": 828,
+    "term": "CANOS-PST",
+    "source": "x+sitemap+web",
+    "score": 0.81,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+    "excerpt": "“Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-11T15:00:55Z（北京时间 12 月 11 日 23:00:55）介绍 CANOS-PST 和 CANOS-Switch。官方博客日期为 December 11, 2026，写道：“Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take.” 本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 CANOS-PST。",
+    "review_14d": null
+  },
+  {
+    "id": 829,
+    "term": "CANOS-Switch",
+    "source": "x+sitemap+web",
+    "score": 0.8,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+    "excerpt": "“Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-11T15:00:55Z（北京时间 12 月 11 日 23:00:55）同时介绍 CANOS-PST 和 CANOS-Switch，称它们是基于物理的 AI 模型，用来在毫秒级缓解电网阻塞，并利用电网已有的硬件绕开瓶颈重新分配电力。官方博客日期为 December 11, 2026。本雷达此前没有 CANOS-Switch。",
+    "review_14d": null
+  },
+  {
+    "id": 830,
+    "term": "Epochal World",
+    "source": "sitemap+web",
+    "score": 0.8,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://epochal.com/blog/introducing-epochal-world",
+    "excerpt": "“Today, we are introducing Epochal World: structured, timestamped data records, directly available in Epochal's” 本轮竞品 sitemap 中 epochal.com 新增博客 https://epochal.com/blog/introducing-epochal-world。页面标题为 “Epochal World: Structured data in Live Search and Time Portal”，日期为 Dec 10, 2026，摘要写：“Epochal World brings structured, timestamped answers to Live Search and Time Portal—starting with stocks, crypto, weather, and sports.” 本雷达已有 Epochal（id 725）和 Epochal Time Portal（id 726），但没有 Epochal World。",
+    "review_14d": null
+  },
+  {
+    "id": 831,
+    "term": "ZAYA1.5-8B-Diffusion",
+    "source": "sitemap+web",
+    "score": 0.83,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "excerpt": "“ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters.” 本轮竞品 sitemap 中 zyphra.com 新增页面 https://www.zyphra.com/our-work/zaya1.5-8b-diffusion。页面标题为 “ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion”，日期为 December 10, 2026。官方说明同一组权重既用掩码扩散起草一段 token，又在同一次前向计算中自回归验证，因此解码速度最高可达自回归运行的 2.1 倍，并保持相同的输出分布。Hugging Face 上随后出现多个第三方量化版本。本雷达此前没有 ZAYA。",
+    "review_14d": null
+  },
+  {
+    "id": 832,
+    "term": "Samaya Sterling Large",
+    "source": "sitemap+web",
+    "score": 0.76,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://samaya.ai/blog/samaya-sterling-large",
+    "excerpt": "“We replayed the Samaya Sterling recipe on NVIDIA Nemotron 3.5 Super, a 120B model with 12B active parameters.” 本轮竞品 sitemap 中 samaya.ai 新增博客 https://samaya.ai/blog/samaya-sterling-large。页面标题为 “Samaya Sterling Large: Scaling our post-training recipe to NVIDIA Nemotron 3.5 Super”，日期为 December 10, 2026。文章说十月份推出的 Samaya Sterling 基于 NVIDIA Nemotron 3.5 Lightning（30B 总参数、3B 激活参数）做金融研究后训练；这次把同一配方用到 Nemotron 3.5 Super（120B 总参数、12B 激活参数）。本雷达已有 Samaya Sterling（id 344），但没有 Large 版本。",
+    "review_14d": null
+  },
+  {
+    "id": 833,
+    "term": "FAR-1 Navigation",
+    "source": "sitemap+web",
+    "score": 0.83,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://far.amazon/blog/far-1-navigation/",
+    "excerpt": "“FAR-1 Navigation: a state-of-the-art (SoTA) open-world and generalist navigation model based on FAR-1.” 本轮 sitemap 首次抓取到 far.amazon。官方博客标题为 “FAR-1 Navigation: an open-world generalist navigator”，日期为 December 11, 2026，作者为 FAR Technical Staff。同一站点上的 FAR-1 基础模型博客日期为 December 4, 2026，早于本窗口；FAR-1 Navigation 是窗口内发布的新变体。X 新闻在 2026-12-12T08:26Z 汇总为 “Amazon's FAR-1 Navigation Enables Flexible Robot Movement Anywhere”。本雷达此前没有 FAR-1 或 FAR-1 Navigation。",
+    "review_14d": null
+  },
+  {
+    "id": 834,
+    "term": "Brain Perception Decoder",
+    "source": "x+github+sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-14T12:32+08:00",
+    "url": "https://x.com/JeanRemiKing/status/2130973845553090665",
+    "excerpt": "“Introducing Brain Perception Decoder!” Meta 研究者 Jean-Rémi King 的账号 @JeanRemiKing 于 2026-12-10T10:32:11Z（北京时间 12 月 10 日 18:32:11）发帖：“Introducing Brain Perception Decoder!” 帖子说明该模型根据 4 名志愿者在大型 MRI 扫描仪中观看 60 小时电影时的脑活动，重建长视频、声音和语言，并链接演示页 aidemos.atmeta.com 和 GitHub 论文。GitHub 仓库 facebookresearch/brain-perception-decoder 创建于 2026-12-10T07:58Z，描述为 “Brain Perception Decoder Reconstructing Long-Form Videos, Sounds and Language from fMRI”。Launch Archive 收录了这条发布。本雷达此前没有 Brain Perception Decoder。",
     "review_14d": null
   }
 ]
