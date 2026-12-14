@@ -8338,5 +8338,45 @@
     "url": "https://x.com/JeanRemiKing/status/2130973845553090665",
     "excerpt": "“Introducing Brain Perception Decoder!” Meta 研究者 Jean-Rémi King 的账号 @JeanRemiKing 于 2026-12-10T10:32:11Z（北京时间 12 月 10 日 18:32:11）发帖：“Introducing Brain Perception Decoder!” 帖子说明该模型根据 4 名志愿者在大型 MRI 扫描仪中观看 60 小时电影时的脑活动，重建长视频、声音和语言，并链接演示页 aidemos.atmeta.com 和 GitHub 论文。GitHub 仓库 facebookresearch/brain-perception-decoder 创建于 2026-12-10T07:58Z，描述为 “Brain Perception Decoder Reconstructing Long-Form Videos, Sounds and Language from fMRI”。Launch Archive 收录了这条发布。本雷达此前没有 Brain Perception Decoder。",
     "review_14d": null
+  },
+  {
+    "id": 835,
+    "term": "TransEditBench",
+    "source": "hf+github",
+    "score": 0.74,
+    "first_seen": "2026-12-14T16:32+08:00",
+    "url": "https://huggingface.co/datasets/Qwen/TransEditBench",
+    "excerpt": "“TransEditBench is a benchmark for instruction guided transparent image editing.” Hugging Face 上 Qwen 官方组织的数据集 Qwen/TransEditBench 创建于 2026-12-14T06:54:29Z（北京时间 12 月 14 日 14:54:29）。数据集说明写道它包含 556 张源图，每张配一条英文和一条中文编辑指令，两种语言分别评测；评测代码在 GitHub 仓库 QwenLM/Qwen-Image-Layered 中，该仓库 README 的 News 写着：“2026.12.14: We released TransEditBench, a benchmark designed for instruction-guided transparent image editing, on Huggingface datasets”。评测指标为 SC（指令遵循）、PQ（自然度与伪影）和 TC（透明区域保持），默认评审模型为 Qwen/Qwen3-VL-32B-Instruct，许可 Apache-2.0。本雷达此前没有 TransEditBench。",
+    "review_14d": null
+  },
+  {
+    "id": 836,
+    "term": "InSpatio-R2S2R",
+    "source": "github+hf+web",
+    "score": 0.7,
+    "first_seen": "2026-12-14T16:32+08:00",
+    "url": "https://github.com/inspatio/InSpatio-R2S2R",
+    "excerpt": "“An open-source system that turns a real scene into simulation, trains robot policies with zero real task demonstrations, and deploys them to the physical robot.” GitHub 组织 inspatio 的仓库 inspatio/InSpatio-R2S2R 创建于 2026-12-14T05:29:02Z（北京时间 12 月 14 日 13:29:02），首个提交说明为 “Initial release of InSpatio-R2S2R V1.0”，描述为 “An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.”，许可 Apache-2.0。项目页 r2s2r.inspatio.com 标题为 “InSpatio-R2S2R · Open-source Real-to-Sim-to-Real robot learning”。配套数据集 inspatio/R2S2R 在 Hugging Face 上创建于 2026-12-12T08:51:45Z。本雷达此前没有 InSpatio-R2S2R。",
+    "review_14d": null
+  },
+  {
+    "id": 837,
+    "term": "AIROB",
+    "source": "x+web",
+    "score": 0.66,
+    "first_seen": "2026-12-14T16:32+08:00",
+    "url": "https://x.com/DefiQ7/status/2132389496943497363",
+    "excerpt": "“赛力斯今天发布物理 AI 品牌 AIROB，名字由 AI 和 ROBOT 缩合而成。” X 账号 @DefiQ7 于 2026-12-14T08:17:28Z（北京时间 12 月 14 日 16:17:28）发帖。IT之家 2026/12/14 15:18 报道：“赛力斯今日发布物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。” 报道称赛力斯要把经过整车验证的工程能力迁移到更多机器人形态上，12 月 17 日 AIROB 将发布首款消费级四足机器人，目前 AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。新京报报道（2026年12月14日 12:57）称 AIROB 未来将围绕工业、服务、消费三个方向展开探索。本雷达此前没有 AIROB。",
+    "review_14d": null
+  },
+  {
+    "id": 838,
+    "term": "X-Head 1 全身版",
+    "source": "x+web",
+    "score": 0.62,
+    "first_seen": "2026-12-14T16:32+08:00",
+    "url": "https://x.com/my0x4c/status/2132371904333848623",
+    "excerpt": "“今天，松延动力正式发布了仿生机器人 X-Head 1 全身版，同时推出了一个名叫「默渊」的男性仿生机器人形象。” X 账号 @my0x4c 于 2026-12-14T07:07:34Z（北京时间 12 月 14 日 15:07:34）发帖。证券时报（来源：人民财讯）2026-12-14 13:27 报道：“12月14日，松延动力推出全新仿生机器人产品X-Head 1全身版，并发布基于该产品打造的IP形象‘默渊’。” 报道称 X-Head 1 全身版能理解用户意图与语义信息，并借助仿生交互大模型实现语音、口型、面部表情、眼神及头部动作的协调。2026 年 4 月松延动力发布的是小型仿生人头 X-Head 1（小月）。本雷达此前没有 X-Head 1 全身版。",
+    "review_14d": null
   }
 ]
