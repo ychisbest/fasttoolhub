@@ -8398,5 +8398,15 @@
     "url": "https://x.com/leo114119/status/2132391563078848550",
     "excerpt": "“12月14日，豆包工作宣布上线全新模型Seed 2.2 Preview。” 凤凰网科技 12 月 14 日报道。报道援引官方介绍：“相较于上一代模型，Seed 2.2 Preview新增音频输入，多模态理解能力进一步增强；在面向专业工作的Agent能力表现上突出，游戏开发、Code to Video和3D建模能力进步显著，模型性能进一步提升。”，并称在豆包工作内使用 Seed 2.2 Preview 可享受限时优惠，按 0.05x 倍率消耗豆包订阅额度；稍早前“豆包2.2 Preview”出现在模型服务页面的可选列表中。X 上最早的相关帖子之一是 @chasen_liao 于 2026-12-14T07:11:16Z（北京时间 12 月 14 日 15:11:16）发布的：“豆包 2.2 Preview 这次也不算有太惊艳的提升吧”；@leo114119 于 08:25:41Z 发帖称豆包 2.2 Preview 已经出现在豆包工作以及豆包客户端中。BlockBeats 2026-12-14 19:06 快讯称字节跳动当天在「豆包工作」和豆包客户端上线 Seed 2.2 Preview。该名字在上一轮 1632 扫描的窗口内已经出现，但上一轮未收录，也没有审阅记录，本轮作为新名字收录。本雷达此前没有 Seed 2.2 Preview。",
     "review_14d": null
+  },
+  {
+    "id": 841,
+    "term": "SenseNova 6.9 Flash",
+    "source": "x+web",
+    "score": 0.88,
+    "first_seen": "2026-12-15T00:32+08:00",
+    "url": "https://x.com/SenseTime_AI/status/2132476772667343016",
+    "excerpt": "“SenseNova 6.9 Flash is here! Powerful 3D creation. Flash-sized. Flagship-level productivity.” “SenseNova 6.9 Flash is here! Powerful 3D creation. Flash-sized. Flagship-level productivity.” 商汤官方账号 @SenseTime_AI 于 2026-12-14T14:04:16Z（北京时间 12 月 14 日 22:04:16）发布这条帖子，说明模型基于理解与生成统一架构以及空间智能方面的进展，可构建建筑模型、可编辑的 Blender 场景和具身智能仿真环境，并通过 Code2Video 生成带动态镜头和场景转场的连贯视觉叙事；帖子写明可通过 SenseNova Token Plan 免费试用，Model ID 为 SenseNova 6.9 Flash。商汤官网新闻“SenseNova 6.9 Flash 正式发布：让创作走向立体，让智能迈向现实”（datePublished 2026-12-14T10:50:58Z，即北京时间 18:50:58）写道：“今天，我们正式发布商汤日日新 SenseNova 6.9 Flash。”“此次发布的日日新 SenseNova 6.9，以理解生成统一架构重塑三维与动态视觉创作，以 Flash 级体量交付比肩旗舰模型的生产力。”官方页面称模型在 Flash 级模型中保持全面领先，在数据分析、办公、复杂工作流处理等方面比肩 3T 参数旗舰模型；Seko、商汤城市方舟巡飞智控平台、商汤小浣熊教育版等已接入；API 定价为每百万 Token 输入 1 元、输出 4 元，缓存命中的输入价格为 0.1 元。中文 X 用户 @xiaoanlab 于 15:30:00Z 写道：“商汤今天发布日日新SenseNova 6.9 Flash，理解与生成统一架构：从生成一张图升级到构建三维空间，还能用代码生成视频，Blender场景可直接编辑。”官网发布时间为北京时间 18:50，属于上一轮 2032 扫描窗口（16:30 至 20:32），但上一轮未收录，也没有审阅记录；官方 X 帖 22:04 在本轮窗口内。按上一轮收录 Seed 2.2 Preview 时沿用的先例，把上一轮窗口内出现但未记录、未审阅的名字作为新名字收录。本雷达此前已收录 SenseNova 6.8 Flash（id 409）等日日新名字，但没有 SenseNova 6.9 Flash。",
+    "review_14d": null
   }
 ]
