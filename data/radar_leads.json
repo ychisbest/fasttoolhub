@@ -7357,7 +7357,7 @@
     "first_seen": "2026-11-26T16:32+08:00",
     "url": "https://popagent.ai/",
     "excerpt": "图拉鼎（@tualatrix）于 2026 年 11 月 26 日正式发布面向 Apple 平台的 Agent 工具 PopAgent，当日先推出 macOS 版，并称 iOS 版将随后到来。官网称它是原生 Mac 应用，可自行完成读写文件、联网调研和文档编写，也可调用 Claude Code、Codex 与 Antigravity；会话与凭据留在本机，模型请求直达用户自选的服务商。官网：https://popagent.ai/ 发布帖：https://x.com/tualatrix/status/2125836921549340977",
-    "review_14d": null
+    "review_14d": "hit|2026-12-15|q='PopAgent' pre7=0.0 last7=27.9 peak=100"
   },
   {
     "id": 737,
@@ -7367,7 +7367,7 @@
     "first_seen": "2026-11-27T04:32+08:00",
     "url": "https://giga.chat/blog/posts/gigachat-4",
     "excerpt": "俄罗斯联邦储蓄银行 Sber 于 2026 年 11 月 26 日在莫斯科 AI Journey 2026 大会正式发布 GigaChat 4：含 708B（激活 41B）旗舰与 37B 轻量两款模型，均支持约 100 万 token 原生上下文、instant/reasoning 双模式，并可在 Claude Code、Codex、OpenHands 等智能体环境中多步工作。官方博文：https://giga.chat/blog/posts/gigachat-4  权重：https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='GigaChat 4' pre7=14.3 last7=4.7 peak=100"
   },
   {
     "id": 738,
@@ -7377,7 +7377,7 @@
     "first_seen": "2026-11-27T04:32+08:00",
     "url": "https://technology.robbyant.com/lingbot-navi",
     "excerpt": "蚂蚁集团具身智能公司 Robbyant 于 2026 年 11 月 26 日首次公开发布开源导航模型 LingBot-Navi：用可复用的三维空间记忆连接历史场景、当前画面与自然语言，支持目标定位、图像定位、空间问答和三维路径预测。产品页：https://technology.robbyant.com/lingbot-navi  发布帖：https://x.com/robbyant_brain/status/2126020732610302086",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='LingBot-Navi' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 739,
@@ -7387,7 +7387,7 @@
     "first_seen": "2026-11-28T12:32+08:00",
     "url": "https://x.com/liquidai/status/2126374995399975380",
     "excerpt": "Liquid AI 官方账号 @liquidai 于 2026-11-27T17:57:59Z（北京时间 11 月 28 日 01:57:59）发帖：“Today we release d1.3-ultra, our most powerful decision model, recursively improved from d1-ultra.” 官方称其在 Artificial Analysis Decision Index v2.1 上得到 76.4 分、位列第一，并已在 Liquid console 上线；OpenRouter 与 Vercel 仍写 soon。官方帖：https://x.com/liquidai/status/2126374995399975380  控制台：https://console.liquid.ai",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='d1.3-ultra' pre7=0.0 last7=5.9 peak=100"
   },
   {
     "id": 740,
@@ -7397,7 +7397,7 @@
     "first_seen": "2026-11-29T16:32+08:00",
     "url": "https://www.gelonghui.com/live/2784576",
     "excerpt": "优必选于 2026 年 11 月 29 日正式发布新一代工业人形机器人 Walker S3。格隆汇当日快讯称，产品融合 VLA 大模型、Thinker-RSI 自进化机制与 Co-Agent 群脑网络 3.0，并搭配面向工业人形机器人的纯视觉空间智能方案。IT之家、快科技等报道转述的官方规格包括：身高 174 cm、重 59.3 kg、全身 51 自由度、行走速度 2 m/s、端侧算力 2070 TOPS，单次作业约 8 小时、双电池 30 秒热插拔。格隆汇：https://www.gelonghui.com/live/2784576  第一财经：https://www.yicai.com/news/103458842.html",
-    "review_14d": null
+    "review_14d": "hit|2026-12-15|q='Walker S3' pre7=0.0 last7=46.0 peak=100"
   },
   {
     "id": 741,
@@ -7407,7 +7407,7 @@
     "first_seen": "2026-11-30T12:32+08:00",
     "url": "https://chatterfly.tencent.com/",
     "excerpt": "腾讯于 2026 年 11 月 30 日 10:00（北京时间）正式发布 AI 原生语音助手 Chatterfly，口号为“能动口绝不动手”。官网 https://chatterfly.tencent.com/ 已上线。IT之家同日 11:08 报道称，产品不仅把语音转成文字，还能理解上下文、识别意图与场景并执行任务；Windows、macOS、Android、iOS 可下载，鸿蒙版即将发布。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='Chatterfly' pre7=0.0 last7=5.7 peak=100"
   },
   {
     "id": 742,
@@ -7417,7 +7417,7 @@
     "first_seen": "2026-11-30T16:32+08:00",
     "url": "https://dreamina.capcut.com/ai-model/seedaudio-1-5",
     "excerpt": "火山引擎于 2026 年 11 月 30 日正式推出音频创作模型 Seed Audio 1.5，官方称首次支持视频参考。Dreamina 官方账号 @dreamina_ai 于当日 15:23（北京时间）发帖宣布 “Dreamina Seed Audio 1.5 is LIVE!”。第一财经、凤凰网同日报道称，单次生成时长从约 2 分钟提升至 6 分钟，最多支持 6 个声音参考，并新增人声、音乐、音效分轨；模型已登陆即梦、剪映等平台，API 将于本周上线火山方舟。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-15|q='Seed Audio 1.5' pre7=0.0 last7=13.3 peak=100"
   },
   {
     "id": 743,
@@ -7427,7 +7427,7 @@
     "first_seen": "2026-11-30T20:32+08:00",
     "url": "https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
     "excerpt": "通义千问官方账号 @Alibaba_Qwen 于 2026 年 11 月 30 日 17:35（北京时间）发帖宣布 Qwen-Audio-3.1-Live：面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事，并可接入自定义后台模型或业务 Agent。第一财经、IT之家同日以“正式发布”报道。体验与 API 入口在千问云 / 千问 AI 平台；阿里云百炼的上架记录为 11 月 23 日，本窗口按官方账号与主流媒体的公开发布收录。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='Qwen-Audio-3.1-Live' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 744,
@@ -7437,7 +7437,7 @@
     "first_seen": "2026-11-30T20:32+08:00",
     "url": "https://3d.hunyuan.tencent.com/",
     "excerpt": "腾讯混元官方账号 @TencentHunyuan 于 2026 年 11 月 30 日 20:00（北京时间）发帖宣布 “We've released Hy3D 3.6”，称这是面向专业创作的原生 3D 模型，高模更干净、细节更细、PBR 材质更适合生产，并已通过腾讯云 Token Hub API 以及 Miora、LAP、WorkRally 提供。腾讯官网同日刊发中文发布稿。11 月 27–29 日已有第三方报道，当时因缺少官方首发帖未收录；本窗口按混元官方账号与腾讯官网的公开发布立条。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-15|q='Hy3D 3.6' pre7=0.0 last7=23.0 peak=100"
   },
   {
     "id": 745,
@@ -7447,7 +7447,7 @@
     "first_seen": "2026-12-01T00:32+08:00",
     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
     "excerpt": "Mistral 官方账号 @MistralAI 于 2026 年 11 月 30 日 22:11（北京时间）发帖宣布 Mistral Multimodal Embed（又名 Clipstral）：约 1.2B 参数的开源权重多模态嵌入模型，把图像、视频和多语种文本映射到同一向量空间。官方博客同日发布，权重与推理代码以 Apache 2.0 许可放在 Hugging Face。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='Clipstral' pre7=0.0 last7=6.7 peak=100"
   },
   {
     "id": 746,
@@ -7457,7 +7457,7 @@
     "first_seen": "2026-12-01T04:32+08:00",
     "url": "https://platform.stepfun.com/docs/zh/guides/models/step-5",
     "excerpt": "阶跃星辰官方账号 @StepFun_ai 于 2026 年 11 月 30 日先后发帖，称最新旗舰模型 Step 5 已在 Command Code 和 Qoder 上线；并写明若你在 Qoder 里试用过 HungerG，看到的就是 Step 5 的早期版本。官方平台文档同步列出模型 ID step-5，上下文 1M tokens，支持文本、图片和视频输入。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-15|generic word, Trends not attributable (auto: miss|2026-12-15|q='Step 5' pre7=71.7 last7=70.1 peak=100)"
   },
   {
     "id": 747,
@@ -7467,7 +7467,7 @@
     "first_seen": "2026-12-01T04:32+08:00",
     "url": "https://www.capcut.com/mcp/chatgpt",
     "excerpt": "CapCut 官方账号 @capcutapp 于 2026 年 11 月 30 日 18:12 UTC（北京时间 12 月 1 日 02:12）发帖宣布 “The CapCut plugin is now available in ChatGPT”：可在对话里生成和编辑视频，并调用 CapCut 的模板与素材库。官网提供 ChatGPT 中的 CapCut 插件页面和安装说明，当前说明面向美国地区。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='CapCut ChatGPT Plugin' pre7=14.3 last7=16.0 peak=100"
   },
   {
     "id": 748,
@@ -7477,7 +7477,7 @@
     "first_seen": "2026-12-01T04:32+08:00",
     "url": "https://truffle.net/",
     "excerpt": "Truffle 官方账号 @itsalltruffles 于 2026 年 11 月 30 日 18:00 UTC（北京时间 12 月 1 日 02:00）发帖宣布 Truffle¹：一台“由你塑造”的个人电脑，连接你日常使用的应用，并在每晚根据当天使用情况训练自己的模型。官网开放订购，标价 1,999 美元或 12 期每月 180.43 美元。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-15|superscript query returned no Trends data; plain 'Truffle' is a generic word (auto: miss|2026-12-15|q='Truffle¹' pre7=0.0 last7=0.0 peak=100)"
   },
   {
     "id": 749,
@@ -7487,7 +7487,7 @@
     "first_seen": "2026-12-01T08:32+08:00",
     "url": "https://allenai.org/blog/olmicro",
     "excerpt": "Allen Institute for AI（Ai2）官方账号 @allen_ai 于 2026 年 11 月 30 日 16:31 UTC（北京时间 12 月 1 日 00:31）发帖宣布 Olmicro：五款完全开放的小型基础语言模型，参数量从 275M 到 2.7B，并公开训练全程的 1,707 个中间检查点以及训练数据、代码和评测结果。官方博客同日发布。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-15|q='Olmicro' pre7=0.0 last7=5.6 peak=100"
   },
   {
     "id": 750,
@@ -7497,7 +7497,7 @@
     "first_seen": "2026-12-01T08:32+08:00",
     "url": "https://alike.dev/",
     "excerpt": "AlikeLabs 创始人兼 CEO @AddiHD02 于 2026 年 11 月 30 日 16:58 UTC（北京时间 12 月 1 日 00:58）发帖，宣布 agent 协作实验室 @AlikeLabs 带着 550 万美元 pre-seed 融资公开亮相。产品名是 Alike：一层共享环境，让 Claude Code、Codex、Cursor 等已有编码智能体通过留下的痕迹间接协作。官网 alike.dev 已开放候补和测试申请。",
-    "review_14d": null
+    "review_14d": "n/a|2026-12-15|generic word, Trends not attributable (auto: miss|2026-12-15|q='Alike' pre7=82.0 last7=85.9 peak=100)"
   },
   {
     "id": 751,
@@ -8437,6 +8437,36 @@
     "first_seen": "2026-12-15T04:32+08:00",
     "url": "https://x.com/VikParuchuri/status/2132562312385146973",
     "excerpt": "“Introducing Lumen Extract Flash, our newest model. It's fast, reliable, and 10x cheaper than any other extraction API we tested.” Datalab 创始人 @VikParuchuri 于 2026-12-14T19:44:11Z（北京时间 12 月 15 日 03:44:11）发帖：“Deterministic extraction, matches agentic Opus 5.5 on most docs, $1.50/1k pages. Introducing Lumen Extract Flash, our newest model.” Datalab 官方博客“Introducing Lumen Extract Flash”（署名 Vik Paruchuri，日期 2026 年 12 月 14 日，Last-Modified 为 19:19:38Z）写道：“Today we're introducing Lumen Extract Flash, our newest model: deterministic extraction that's close to agentic Opus 5.5 on most documents, at $1.50 per 1,000 pages.” 官方称它已在 /api/v1/extract 和 playground 上线，设置 extraction_mode=\"fast\" 即可使用；在 OmniExtractBench 中 1 至 10 页的 270 份文档上得分 95.1%，中位耗时每份文档 9.8 秒。该博客页面在本轮 sitemap 对比中新出现。本雷达此前已收录 Lumen Extract（id 780）和 Lumen Parse Flash（id 777），但没有收录 Lumen Extract Flash；Lumen Parse Flash 同样是作为独立的 Flash 模型名收录的。",
+    "review_14d": null
+  },
+  {
+    "id": 845,
+    "term": "Sakana Code",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-15T12:32+08:00",
+    "url": "https://x.com/SakanaAILabs/status/2132652765755359386",
+    "excerpt": "“Introducing Sakana Code & Fugu Max v2: Toward Co-Evolving Harnesses and Models. We're releasing Sakana Code, our open-source (Apache 2.0) coding agent, with Fugu Max v2 to redefine the cost-performance frontier.” Sakana AI 官方账号 @SakanaAILabs 于 2026-12-15T01:43:36Z（北京时间 12 月 15 日 09:43:36）发布这条帖子。同一线程中官方说明：Sakana Code 是 Sakana AI 内部每天使用的可扩展编程智能体，现以 macOS 桌面应用和 macOS/Linux CLI 形式在 GitHub 以 Apache 2.0 开源；它围绕 Sakana Fugu 定制调优，也能提升其他模型的表现；控制循环、工具、界面都可替换，可编写 WebAssembly 中间件，并可在设置中直接修改系统提示词模板；除代码外，还能把文档、电子表格和单独选中的 Google Drive 文件整理成带引用的报告和图表。官方博客“Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents”（日期 2026 年 12 月 15 日）写道：“Today, Sakana AI is excited to introduce Sakana Code, a high-performance, extensible open-source coding agent, alongside Fugu Max v2, our next-generation orchestration model.” 博客称 Sakana Code 的核心引擎和 CLI 在 GitHub 以 Apache 2.0 发布，默认模型为 Fugu Max v2；官方称 Sakana Code + Fugu Max v2 在其 5 项基准的 harness 套件上平均解决率最高（75.4%）。开始使用需登录或注册 Sakana AI 账号，官方限时提供 10 美元额度，截至 2027 年 1 月 31 日（送完即止）；Windows 版尚未提供。GitHub 仓库 SakanaAI/SakanaCode 创建于 2026-12-10T03:59:47Z，但官方公开发布在本轮窗口内。本雷达此前没有收录 Sakana Code。与它同时发布的 Fugu Max v2 是 Sakana 已有 Fugu Max 系列（第三方模型目录 respan.ai 标注 Fugu Max 发布于 2026 年 9 月 11 日）的升级版，属于版本更新，未单独收录。",
+    "review_14d": null
+  },
+  {
+    "id": 846,
+    "term": "PixVerse V7",
+    "source": "x+sitemap",
+    "score": 0.91,
+    "first_seen": "2026-12-15T12:32+08:00",
+    "url": "https://x.com/PixVerse/status/2132648926906097676",
+    "excerpt": "“PixVerse V7 is now live. • One prompt. Up to 60 seconds. No stitching needed. • Time every camera move, cut, and dialogue down to 0.1s precision. • Up to 2K. Native audio.” PixVerse 官方账号 @PixVerse 于 2026-12-15T01:28:21Z（北京时间 12 月 15 日 09:28:21）发布这条帖子。此前 @PixVerse 在 12 月 14 日多次预告“PixVerse V7 launches December 15”，并称排行榜上的神秘模型“Kung Fu Santa”出自 PixVerse；上一轮 0032_dec15 决策日志记录“PixVerse V7: 预告 12 月 15 日上线, 尚未发布”，本轮出现官方正式上线的新证据。PixVerse 官方新闻稿“PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost”（日期 2026 年 12 月 15 日）写道：“PixVerse, a global AI video generation platform, today launched PixVerse V7, its next-generation flagship model”。新闻稿称：V7 的测试模式可单次生成最长 60 秒带原生音频的连续视频，单次最多 40 个镜头，最高直接输出 2K；支持 0.1 秒精度的时间戳指令；可组合文字、图像、音频和视频参考，单次最多 50 张图像、5 段视频和 5 段音频；截至 2026 年 12 月 15 日在 Artificial Analysis 文生视频排名第一、图生视频并列第一；核心是统一生成骨干 PixVerse OmniCore。V7 已在 PixVerse 网页版和移动应用、PixVerse API 平台及部分第三方 AI 视频平台上线。第三方模型目录 respan.ai 的 /models/pixverse-v7 页面在本轮 sitemap 对比中新增，页面标注 Released Dec 15, 2026。本雷达此前没有收录 PixVerse V7。",
+    "review_14d": null
+  },
+  {
+    "id": 847,
+    "term": "Mochi 2",
+    "source": "x+web",
+    "score": 0.88,
+    "first_seen": "2026-12-15T12:32+08:00",
+    "url": "https://x.com/genmoai/status/2132540176895533116",
+    "excerpt": "“Introducing Mochi 2: Our 45B generalist world model for robot simulation and control.” Genmo 官方账号 @genmoai 于 2026-12-14T18:16:13Z（北京时间 12 月 15 日 02:16:13）发布这条帖子，属于 0432_dec15 轮的窗口（约 16:28Z–20:30Z），但此前各轮决策日志和数据库都没有审阅或收录记录；本轮窗口内大量第三方账号转述“Genmo 今天发布了 Mochi 2”。按补录先例（上一轮/更早窗口出现但未记录、未审阅的官方正式发布）作为新名字收录。官方线程说明：仿真和控制共享对物理世界的认识，Genmo 在 70 多种本体上扩展纯粹的下一帧预测，学到一个通用基础模型；Mochi 2 让机器人能够思考、想象和行动（零样本），无需针对任务训练即可控制双臂机械臂和人形机器人，并在其 WorldJudge 盲评中排名第一。官方博客“Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence”（2026 年 12 月）称 Mochi 2 是 450 亿参数的稀疏混合专家模型，训练视频覆盖 70 多种人类和机器人本体；在 WorldJudge 上于九个前沿视频模型中排名第一；在 MolmoSpaces 基准上零样本成功率 59.6%；在双臂 YAM 和 Unitree G1 机器人上零样本完成 70 多个实体任务。博客未说明开放权重或 API 访问方式，有第三方帖子称“No weights yet”。本雷达此前没有收录 Mochi 2。",
     "review_14d": null
   }
 ]
