@@ -8468,5 +8468,15 @@
     "url": "https://x.com/genmoai/status/2132540176895533116",
     "excerpt": "“Introducing Mochi 2: Our 45B generalist world model for robot simulation and control.” Genmo 官方账号 @genmoai 于 2026-12-14T18:16:13Z（北京时间 12 月 15 日 02:16:13）发布这条帖子，属于 0432_dec15 轮的窗口（约 16:28Z–20:30Z），但此前各轮决策日志和数据库都没有审阅或收录记录；本轮窗口内大量第三方账号转述“Genmo 今天发布了 Mochi 2”。按补录先例（上一轮/更早窗口出现但未记录、未审阅的官方正式发布）作为新名字收录。官方线程说明：仿真和控制共享对物理世界的认识，Genmo 在 70 多种本体上扩展纯粹的下一帧预测，学到一个通用基础模型；Mochi 2 让机器人能够思考、想象和行动（零样本），无需针对任务训练即可控制双臂机械臂和人形机器人，并在其 WorldJudge 盲评中排名第一。官方博客“Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence”（2026 年 12 月）称 Mochi 2 是 450 亿参数的稀疏混合专家模型，训练视频覆盖 70 多种人类和机器人本体；在 WorldJudge 上于九个前沿视频模型中排名第一；在 MolmoSpaces 基准上零样本成功率 59.6%；在双臂 YAM 和 Unitree G1 机器人上零样本完成 70 多个实体任务。博客未说明开放权重或 API 访问方式，有第三方帖子称“No weights yet”。本雷达此前没有收录 Mochi 2。",
     "review_14d": null
+  },
+  {
+    "id": 848,
+    "term": "Soniox Omnio",
+    "source": "x+web",
+    "score": 0.9,
+    "first_seen": "2026-12-15T20:32+08:00",
+    "url": "https://x.com/soniox_ai/status/2132814546972663924",
+    "excerpt": "“Today we’re launching Soniox Omnio, a real-time interaction model for building applications that understand people and interact with them naturally.” Soniox 官方账号 @soniox_ai 于 2026-12-15T12:26:28Z（北京时间 12 月 15 日 20:26:28）发布这条帖子，在本轮窗口内。官方博客“Introducing Soniox Omnio, a real-time interaction model”（December 15, 2026，https://soniox.com/blog/introducing-soniox-omnio）称 Omnio 引入了一类新的 AI 模型——交互模型（interaction models）：它把语音、文本、屏幕上下文、应用状态和事件整合进一个连续的交互过程，能够以对话方式回应、在界面中展示信息，或通过工具执行操作。主要能力包括：全双工对话（边说边听，能区分“嗯”这类附和与真正的打断）；多模态理解（语音、文本、屏幕内容、应用状态与事件）；通过客户端工具和结构化输出在应用界面中展示信息；端到端支持 60 多种语言，可在交互中切换或混用语言；时间感知；异步并行工具调用，并可把较长任务交给开发者指定的外部 LLM；用单一系统提示词约束行为、业务规则与确认流程。官方提供电话客服、网站助手、游戏角色、自助终端等交互演示应用。产品页 https://soniox.com/omnio 标注为“Omnio v1”。本雷达此前收录过 Soniox STT v6（id 419），但没有收录 Omnio。",
+    "review_14d": null
   }
 ]
