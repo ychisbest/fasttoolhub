@@ -8918,5 +8918,125 @@
     "url": "https://huggingface.co/papers/2612.30946",
     "excerpt": "Hugging Face Daily Papers 热门新论文 CoTWatch（arXiv:2612.30946）：提出将激活预言机（Activation Oracles）作为思维链（Chain-of-Thought）监控器，用于在模型内部表征层面检测推理异常与不忠实思维链。",
     "review_14d": null
+  },
+  {
+    "id": 893,
+    "term": "Claude Opus 5.6",
+    "source": "x",
+    "score": 0.96,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://x.com/jshai0/status/2135107485543645277",
+    "excerpt": "Anthropic 正式发布新一代旗舰模型 Claude Opus 5.6，维持 $4/$20 API 定价，带来编程、视觉、3D Builds、代码生成解说视频与数小时级自主任务能力的全面升级。",
+    "review_14d": null
+  },
+  {
+    "id": 894,
+    "term": "Claude Sonnet 5.6",
+    "source": "x",
+    "score": 0.95,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://x.com/youngjoon0122/status/2135106512305455174",
+    "excerpt": "Anthropic 同步发布 Claude Sonnet 5.6，维持 $2/$10 API 定价并成为免费版默认模型，在代理式编程基准（如 FrontierCode 2.0）表现突出。",
+    "review_14d": null
+  },
+  {
+    "id": 895,
+    "term": "Voxtral 3.1",
+    "source": "x",
+    "score": 0.94,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://x.com/CalatheaAI/status/2135112069230039124",
+    "excerpt": "Mistral AI 发布新一代多语言转录与语音模型系列 Voxtral 3.1，支持约 200ms 实时延迟，主打欧洲、美国或私有服务器本地部署的数据主权。",
+    "review_14d": null
+  },
+  {
+    "id": 896,
+    "term": "Muse Network",
+    "source": "x",
+    "score": 0.93,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://x.com/ExpectedThrill/status/2135112099701371188",
+    "excerpt": "Meta 首席 AI 官 Alexandr Wang 宣布上线 Muse Network 与 Shared Spaces，让个人 AI 代理 Muse 能与好友的 Muse 直接沟通协商日程（如约饭），且无需暴露完整日历。",
+    "review_14d": null
+  },
+  {
+    "id": 897,
+    "term": "Keenable",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://x.com/ClassmateFang/status/2135110050104660120",
+    "excerpt": "X 中文开发者圈热传的新搜索与正文抓取 API 服务 Keenable：邮箱注册免绑卡提供每月 $400 免费额度（约 10 万次调用），支持按发布时间过滤全网搜索与干净正文提取。",
+    "review_14d": null
+  },
+  {
+    "id": 898,
+    "term": "Chotu-TTS",
+    "source": "hf+gh",
+    "score": 0.91,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+    "excerpt": "同时登上 Hugging Face Trending Spaces（KingNish/Chotu-TTS）与 GitHub 48 小时爆发榜（★171）的超轻量流式语音合成引擎：仅 1 MB 体积，单核 CPU 离线推理可达约 100 倍实时速度。",
+    "review_14d": null
+  },
+  {
+    "id": 899,
+    "term": "skyphone",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://github.com/qybaihe/skyphone",
+    "excerpt": "GitHub 48 小时斩获 335+ Stars 的 Rust 单文件 CLI 工具 skyphone：将 Android 手机屏幕实时推流至 ChatGPT 的 Skydive 实时计算机操控接口，实现语音/对话控制手机。",
+    "review_14d": null
+  },
+  {
+    "id": 900,
+    "term": "zerochrome",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://github.com/codejunkie99/zerochrome",
+    "excerpt": "GitHub 48 小时获 297+ Stars 的无浏览器程序化视频渲染引擎 zerochrome：仅 337 KB ELF 二进制，纯引擎渲染速度达 150.65 fps（相比 Remotion 快 30.6 倍）。",
+    "review_14d": null
+  },
+  {
+    "id": 901,
+    "term": "NemesIIS-Mitigation",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+    "excerpt": "GitHub 48 小时飙升至 395+ Stars 的安全防护项目 NemesIIS-Mitigation：针对 NemesIIS 威胁，为 Microsoft IIS 与 ASP.NET 服务器提供自动化缓解、加固与修复工具。",
+    "review_14d": null
+  },
+  {
+    "id": 902,
+    "term": "HachiMic",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://github.com/Hajimi0721owo/HachiMic",
+    "excerpt": "GitHub 48 小时获 152+ Stars 的开源本地声音工作室 HachiMic（哈基麦）：面向 AI Agent，支持音色复刻、逐句配音与实时语音对话，兼容 Mac MLX 与 Windows CUDA。",
+    "review_14d": null
+  },
+  {
+    "id": 903,
+    "term": "Delta3R",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://huggingface.co/papers/2612.31363",
+    "excerpt": "Hugging Face Daily Papers 热门论文 Delta3R（arXiv:2612.31363，81 赞）：提出帧级 Delta 注意力（FDA），用固定大小的循环状态实现低显存、低漂移的流式在线 3D 重建。",
+    "review_14d": null
+  },
+  {
+    "id": 904,
+    "term": "PrimePCB",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-22T04:32+08:00",
+    "url": "https://huggingface.co/papers/2612.31262",
+    "excerpt": "Hugging Face Daily Papers 热门论文 PrimePCB（arXiv:2612.31262，31 赞）：首个面向真实多物理约束下自主 AI Agent 实现印刷电路板（PCB）端到端物理设计收敛的基准与研究。",
+    "review_14d": null
   }
 ]
