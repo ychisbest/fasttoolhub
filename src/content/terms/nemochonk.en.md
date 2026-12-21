@@ -1,0 +1,13 @@
+---
+slug: "nemochonk"
+term: "NemoChonk"
+date: "2026-12-21T12:32+08:00"
+source: "hf+web"
+score: 0.94
+url: "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+locale: "en"
+excerpt: "Mistral AI released preview open weights for the NemoChonk family on Hugging Face — NemoChonk-Nano-95B-A7B-Preview (95.2B total / 6.7B active parameters, servable on a single H100/H200) and NemoChonk-Flash-422B-A24B-Preview (422B total / 24B active) — featuring a 1M-token context window and multimodal text+image input, trending near the top of Hugging Face."
+intro: "**NemoChonk** is **Mistral AI**'s open-weight Mixture-of-Experts (MoE) model family released as the **Mistral 5 Nano / Flash Preview** lineup on Hugging Face, featuring `NemoChonk-Nano-95B-A7B-Preview` and `NemoChonk-Flash-422B-A24B-Preview`.\n\nThe family targets frontier-class intelligence at low active inference cost: NemoChonk-Nano packs 95.2B total parameters with only 6.7B active per token—small enough to serve on a single H100 or H200 GPU—while offering a **1M-token context window** and multimodal text-and-image input."
+explain: "## What problem it solves\n\nLong-context document processing and extended agentic sessions quickly become expensive with dense frontier models. NemoChonk pairs sparse MoE routing with a 1M-token window so teams can self-host high-throughput, frontier-grade models on modest GPU footprints.\n\n## Key capabilities\n\n- **Two MoE tiers**: `NemoChonk-Nano-95B-A7B-Preview` (95.2B total / 6.7B active) runs on a single H100 or H200; `NemoChonk-Flash-422B-A24B-Preview` (422B total / 24B active) scales up capacity for heavier reasoning workloads.\n- **1M-token context window**: built for full-repository analysis, long documents, and extended agent loops.\n- **Multimodal input**: accepts text and image inputs with text output.\n- **Rapid quantization support**: community GGUF builds (such as Unsloth's) make local and workstation evaluation accessible quickly."
+usage: "## Who it is for\n\nEngineering teams and researchers looking to self-host long-context multimodal LLMs or cost-efficient high-volume agent backends.\n\n## Getting started\n\n1. Review the official model cards on Hugging Face: [NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) and [NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview).\n2. Serve the Nano preview on a single H100/H200 via vLLM or SGLang, or test community GGUF quants on local hardware.\n3. Benchmark against your own long-context, multimodal, and tool-calling tasks."
+---

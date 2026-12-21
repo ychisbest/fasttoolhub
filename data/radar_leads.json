@@ -8478,5 +8478,85 @@
     "url": "https://x.com/soniox_ai/status/2132814546972663924",
     "excerpt": "“Today we’re launching Soniox Omnio, a real-time interaction model for building applications that understand people and interact with them naturally.” Soniox 官方账号 @soniox_ai 于 2026-12-15T12:26:28Z（北京时间 12 月 15 日 20:26:28）发布这条帖子，在本轮窗口内。官方博客“Introducing Soniox Omnio, a real-time interaction model”（December 15, 2026，https://soniox.com/blog/introducing-soniox-omnio）称 Omnio 引入了一类新的 AI 模型——交互模型（interaction models）：它把语音、文本、屏幕上下文、应用状态和事件整合进一个连续的交互过程，能够以对话方式回应、在界面中展示信息，或通过工具执行操作。主要能力包括：全双工对话（边说边听，能区分“嗯”这类附和与真正的打断）；多模态理解（语音、文本、屏幕内容、应用状态与事件）；通过客户端工具和结构化输出在应用界面中展示信息；端到端支持 60 多种语言，可在交互中切换或混用语言；时间感知；异步并行工具调用，并可把较长任务交给开发者指定的外部 LLM；用单一系统提示词约束行为、业务规则与确认流程。官方提供电话客服、网站助手、游戏角色、自助终端等交互演示应用。产品页 https://soniox.com/omnio 标注为“Omnio v1”。本雷达此前收录过 Soniox STT v6（id 419），但没有收录 Omnio。",
     "review_14d": null
+  },
+  {
+    "id": 849,
+    "term": "NemoChonk",
+    "source": "hf+web",
+    "score": 0.94,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "excerpt": "Mistral AI 在 Hugging Face 上发布 NemoChonk 家族预览权重，包含 NemoChonk-Nano-95B-A7B-Preview（总参 95.2B、激活 6.7B，单张 H100/H200 可部署）与 NemoChonk-Flash-422B-A24B-Preview（总参 422B、激活 24B），均支持 1M token 上下文与文本+图像多模态输入，登顶 HF 趋势榜前列（Nano 2030 likes、Flash 757 likes）。",
+    "review_14d": null
+  },
+  {
+    "id": 850,
+    "term": "Muse Glimmer 1.5",
+    "source": "x+hf",
+    "score": 0.94,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "excerpt": "Meta Superintelligence Labs 于 2026 年 12 月 18 日以 Apache 2.0 协议开源 Muse Glimmer 1.5（meta-models/Muse-Glimmer-1.5-30B）：约 29.6B 稠密多模态模型（含视觉编码器），支持文本+图像+视频输入与 1M+ 上下文，同时提供 BF16/INT4/NVFP4 权重，在 HF 趋势榜与 X 上引发广泛本地部署讨论。",
+    "review_14d": null
+  },
+  {
+    "id": 851,
+    "term": "Nemotron Cascade 3",
+    "source": "x+hf",
+    "score": 0.92,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "excerpt": "NVIDIA 于 2026 年 12 月 18 日开源 Nemotron-Labs-Cascade-3-30B-A3B：30B 混合专家模型，每 token 仅激活 3B 参数，支持 1M 上下文窗口，面向本地与云端 Agentic 编程任务，在 SWE-bench Verified 达到 75.7、Terminal Bench 2.1 达到 85.3。",
+    "review_14d": null
+  },
+  {
+    "id": 852,
+    "term": "Clef 2",
+    "source": "x+web",
+    "score": 0.89,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "excerpt": "Cloudflare 发布第二代开源权重决策模型 Clef 2（@cf/cloudflare/clef-2，Apache 2.0 权重同步上线 Hugging Face）：基于 Qwen4 MoE 底座，单次推理可读取文本、JSON 与最多 32 张图片并一次性回答多项判断问题，典型延迟约 100ms、长输入提速达 2.7 倍，在 X 上引发对其 HLE 60.1 分与托管成本的深度讨论。",
+    "review_14d": null
+  },
+  {
+    "id": 853,
+    "term": "SpannerCG",
+    "source": "x+web",
+    "score": 0.88,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "excerpt": "Google Cloud 于 2026 年 12 月 18 日开源 Spanner code graph（SpannerCG）：基于 Cloud Spanner 构建代码仓库的符号、调用与依赖图谱，并通过 Model Context Protocol（MCP）原生接入 AI 编程 Agent。官方大型多文件仓库基准显示可减少最高 50% token 消耗与 65% 工具调用。",
+    "review_14d": null
+  },
+  {
+    "id": 854,
+    "term": "FLiTo",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://huggingface.co/apple/FLiTo",
+    "excerpt": "Apple AI/ML Research 在 Hugging Face（apple/FLiTo）与 GitHub（apple-aiml-research/ml-flito）开源 FLiTo（Fast High-Fidelity 3D Generation via Image Supervision）：基于 LiTo（ICLR 2026）表面光场分词器蒸馏出的单步图生 3D 模型，在 B200 上仅需 0.2 秒、M5 Max MacBook 上 3.2 秒即可生成高保真 3D 模型，在 HF 趋势榜名列前茅（654 likes）。",
+    "review_14d": null
+  },
+  {
+    "id": 855,
+    "term": "Tern 1.0",
+    "source": "x+gh",
+    "score": 0.87,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://github.com/stencil-hq/tern",
+    "excerpt": "Stencil Labs 于 2026 年 12 月 20 日以 MIT 协议开源 Tern 1.0（github.com/stencil-hq/tern）：不依赖 Electron 的原生终端工作台，内置 Agent、终端与浏览器面板，支持关窗后后台任务持续运行，并采用自研 UI 工具包直接渲染代码 diff、图表与网页内容。",
+    "review_14d": null
+  },
+  {
+    "id": 856,
+    "term": "MITNC",
+    "source": "gh+x",
+    "score": 0.86,
+    "first_seen": "2026-12-21T12:32+08:00",
+    "url": "https://github.com/the-shop/mitnc",
+    "excerpt": "the-shop/mitnc（MIT + NO CLAUDE License，MITNC-1.0）于 2026 年 12 月 19 日在 GitHub 发布，条款基本等同于 MIT 宽松许可，但明确将 Anthropic, PBC 排除在授权范围之外。作为开源社区对 Anthropic 限制 Claude 协助预训练研究的强烈回应，该仓库在 48 小时内飙升至 14,280+ Stars。",
+    "review_14d": null
   }
 ]
