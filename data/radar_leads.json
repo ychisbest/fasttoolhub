@@ -8678,5 +8678,125 @@
     "url": "https://github.com/3merillon/mote",
     "excerpt": "GitHub 爆火图形引擎 3merillon/mote（mote.gs，2 天 299 Stars）：纯 TypeScript 与手写 WGSL 实现的 WebGPU 高斯溅射（Gaussian Splatting）世界引擎，无需神经网络训练、无需地形三角形网格、无需排序，直接从密度场实时渲染从行星轨道到地面鹅卵石的完整世界。",
     "review_14d": null
+  },
+  {
+    "id": 869,
+    "term": "NoModem",
+    "source": "gh",
+    "score": 0.94,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "excerpt": "GitHub 爆火硬件/无线电开源项目 jonathanmuller/NoModem（4 天 8,639 Stars）：在 5 美元的 ESP32-S3 芯片上无需蜂窝基带芯片、无需实体 SIM 卡，直接利用 Wi-Fi 射频以软件定义无线电与 SoftSIM 接入真实 LTE 移动网络并传输数据（基于 ESP-IDF 6.1.1，AGPL-3.0）。",
+    "review_14d": null
+  },
+  {
+    "id": 870,
+    "term": "Amazon-FAR Ora",
+    "source": "hf",
+    "score": 0.92,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://huggingface.co/Amazon-FAR/Ora-BF16",
+    "excerpt": "Amazon FAR 在 Hugging Face 开源 9B 视觉-语言-动作（VLA）具身智能模型 Ora（Apache-2.0，基于 Qwen3.5-9B 微调）：支持自然语言推理并以 30 Hz 频率协同控制双机械臂，同步发布 BF16/FP8/NVFP4/DFlash2 权重与在线演示 Space。",
+    "review_14d": null
+  },
+  {
+    "id": 871,
+    "term": "Swarmholler",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/emberian/swarmholler",
+    "excerpt": "GitHub 爆火开源工具 emberian/swarmholler（5 天 2,188 Stars）：面向图书与学术论文的本地离线搜索引擎，基于 Anna's Archive 等目录构建 SQLite FTS5 索引，支持通过 BitTorrent 按需拉取单个文件并校验哈希，也可通过 OpenAlex 按 DOI 获取开放获取 PDF。",
+    "review_14d": null
+  },
+  {
+    "id": 872,
+    "term": "Blender-Anything",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "excerpt": "GitHub 爆火 3D 代理技能 TiElixir/blender-anything（5 天 1,765 Stars）：用手机拍一段真实空间视频，即可按真实物理尺寸还原到 Blender 5 中；先测量再建模，并为每个物体标注尺寸与置信区间。",
+    "review_14d": null
+  },
+  {
+    "id": 873,
+    "term": "pretrain-index",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "excerpt": "GitHub 2 天 1,443 Stars 的大模型预训练知识图谱 Sudhendra/pretrain-index：Markdown 优先、面向 Agent 优化的预训练技术索引，涵盖 354 份技术规范、1,450 条关联边、24 家前沿实验室集群、8 大支柱 9 种模态，提供远程 MCP 与 HF 数据集。",
+    "review_14d": null
+  },
+  {
+    "id": 874,
+    "term": "Dive Makeup",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/web-casa/divemakeup",
+    "excerpt": "GitHub 爆火桌面 AI 伴侣 web-casa/divemakeup（4 天 1,251 Stars，dive.makeup）：纯 Go + MyGo Native GPU 打造的 ~30 MB 跨平台 OpenAI Skydive 开源替代品，支持 macOS 14+、Windows 与 Linux（Wayland/X11），提供实时语音、穿透式屏幕标注与可控 AI Computer Use。",
+    "review_14d": null
+  },
+  {
+    "id": 875,
+    "term": "PaperDraw",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "excerpt": "GitHub 爆火科研绘图代理框架 xzx34/PaperDraw（5 天 1,033 Stars，Apache-2.0）：专为 Claude Code、Codex 等编码 Agent 设计的学术论文图表绘制 Harness，自动化生成发表级科研插图与数据表格。",
+    "review_14d": null
+  },
+  {
+    "id": 876,
+    "term": "Treg Smart Router",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://x.com/treg_ai/status/2134967586010054736",
+    "excerpt": "Treg 在 X 发布 Treg Smart Router（263 赞，treg.to/smart-router）：基于实时基准评测的智能数据与 Agent 工具路由层，日均处理 1,200 万次调用、覆盖 4,400 个供应商与工具，分 Pro（最高准确率）与 Flash（无结果 $0 收费）两档，电话查询质量较 Clay 高 41%、成本低 93%。",
+    "review_14d": null
+  },
+  {
+    "id": 877,
+    "term": "Basalt",
+    "source": "hf",
+    "score": 0.87,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://github.com/jesdga95/basalt",
+    "excerpt": "Hugging Face 热门趋势模型 jesdga/Mistral-5-Nano-Basalt 带火的本地推理引擎 Basalt（basaltllm.com）：专为 NVIDIA Blackwell GPU（sm_120）打造的本地 LLM 推理引擎，提供 OpenAI 与 Anthropic 兼容 API，单文件即可支持 95B-A7B MoE 文本/视觉/工具调用、MTP 草稿解码及 64 路并发。",
+    "review_14d": null
+  },
+  {
+    "id": 878,
+    "term": "BackOfficeBench",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://huggingface.co/datasets/llamaindex/BackOfficeBench",
+    "excerpt": "LlamaIndex 在 Hugging Face 发布的企业后台长程代理评测基准与 Harbor RL 环境 BackOfficeBench（backofficebench.ai）：构建 20 家仿真公司及其真实运营历史、制度与记录，检验 AI Agent 能否在单次连续会话中胜任 3 至 6 个工作日的真实后台岗位工作。",
+    "review_14d": null
+  },
+  {
+    "id": 879,
+    "term": "Atom Outbound",
+    "source": "x",
+    "score": 0.85,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://www.atom.com/blog/atom-outbound-live/",
+    "excerpt": "域名交易平台 Atom 正式面向所有用户开放 AI 外呼寻客产品 Atom Outbound：输入你持有的 .com/.ai 域名，AI Agent 自动挖掘使用长域名或弱后缀的潜在企业买家、评估其付费能力、按成交潜力排序并给出关键联系人（开放免费报告试用）。",
+    "review_14d": null
+  },
+  {
+    "id": 880,
+    "term": "Diffusers.js",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-21T20:32+08:00",
+    "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+    "excerpt": "Hugging Face Spaces 热门前端生成式 AI 项目 webgpu-kernels/diffusers.js：基于 WebGPU 内核直接在浏览器本地运行图像、视频与音乐生成模型，支持 1-bit/2-bit 极低比特量化模型（如 Bonsai-Image-4B、Qwen-Image-2.1-GGUF），无需云端 GPU 推理。",
+    "review_14d": null
   }
 ]
