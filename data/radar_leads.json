@@ -8558,5 +8558,125 @@
     "url": "https://github.com/the-shop/mitnc",
     "excerpt": "the-shop/mitnc（MIT + NO CLAUDE License，MITNC-1.0）于 2026 年 12 月 19 日在 GitHub 发布，条款基本等同于 MIT 宽松许可，但明确将 Anthropic, PBC 排除在授权范围之外。作为开源社区对 Anthropic 限制 Claude 协助预训练研究的强烈回应，该仓库在 48 小时内飙升至 14,280+ Stars。",
     "review_14d": null
+  },
+  {
+    "id": 857,
+    "term": "Gemini Helium",
+    "source": "x+web",
+    "score": 0.95,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "excerpt": "Google DeepMind 发布高效模型 Gemini Helium（取消版本号命名，直接替代 Gemini 4 Hydrogen），面向高吞吐任务与并行子代理，支持可配置思考深度，定价维持每百万输入 $1.50 / 输出 $7.50，在 Terminal-Bench 4.1 达到 60.0%，在 Bug Hunt Bench 上以不到 1/5 成本超越 Claude Opus 5.5。",
+    "review_14d": null
+  },
+  {
+    "id": 858,
+    "term": "Rattle",
+    "source": "x+gh",
+    "score": 0.93,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://github.com/anthropics/rattle",
+    "excerpt": "Anthropic 在 GitHub 公开研究预览版编程语言 Rattle（github.com/anthropics/rattle）：一种类 Rust、支持依赖类型（dependently-typed）的编程语言，目标是实现从源码到目标处理器可执行字节码的端到端形式化验证，并追求比 Rust 快 10 倍的 Debug 编译速度。",
+    "review_14d": null
+  },
+  {
+    "id": 859,
+    "term": "Loyal 6GB",
+    "source": "hf",
+    "score": 0.91,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "excerpt": "Loyal AI 在 Hugging Face 开源 27B 三值权重（-1/0/+1）本地大模型 Loyal 6GB（基于 Qwen3.8-27B，Apache-2.0），将完整模型、分词器与对话模板压缩至单个 6.16 GB GGUF 文件，支持 262K 上下文、思考推理与工具调用，登上 HF 趋势榜第 2（658 likes、26.5 万+ 下载）。",
+    "review_14d": null
+  },
+  {
+    "id": 860,
+    "term": "Bob",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://github.com/Bndrwe/bob",
+    "excerpt": "GitHub 爆火新项目 Bndrwe/bob（3 天 2,581 Stars）：专为 AI Agent 打造的 3D 建模、灯光与路径追踪渲染引擎，整个程序仅为一个 1.15 MB 无依赖静态二进制文件，支持 Agent 写简短脚本、读取引擎自检反馈并自动纠错输出 3D 模型、图片或视频。",
+    "review_14d": null
+  },
+  {
+    "id": 861,
+    "term": "ATIF v2.0",
+    "source": "x+web",
+    "score": 0.89,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+    "excerpt": "Google 与 Harbor 联合发布开源 AI Agent 轨迹交换格式标准 ATIF v2.0（Agent Trajectory Interchange Format），统一各 Agent 框架对提示词、工具调用、缓存 token 与错误的日志记录结构，已在 Google Agents CLI 2.0、Agent Command Center、Raindrop SDK 及 30+ Harbor 框架中落地。",
+    "review_14d": null
+  },
+  {
+    "id": 862,
+    "term": "Caramel-2",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://huggingface.co/naklecha/caramel-2",
+    "excerpt": "Hugging Face 热门开源语音合成模型 naklecha/caramel-2（377 likes）：1.1B 参数高拟人 TTS 模型，能够自然呈现笑声、停顿犹豫与口吃等人类说话细节，提供一男一女两个英文音色，完全开源并可在 Apple Silicon Mac 上离线流畅运行。",
+    "review_14d": null
+  },
+  {
+    "id": 863,
+    "term": "Relic-Y2K",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+    "excerpt": "General Reasoning 开源 20B 时间胶囊大语言模型 Relic-Y2K-20B-Chat（Apache-2.0，HF 338 likes）：严格仅使用 2000 年 1 月 1 日之前（知识截止 1999-12-31）的文本进行预训练，让研究者可以用 21 世纪已发生的历史事实来客观检验大模型的科学预测与时间推演能力。",
+    "review_14d": null
+  },
+  {
+    "id": 864,
+    "term": "SmolSwarm",
+    "source": "hf",
+    "score": 0.87,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+    "excerpt": "Hugging Face 开源多智能体蜂群模型与套件 SmolSwarm（HuggingFaceSwarms/SmolSwarm-9B，基于 Qwen3.5-9B，Apache-2.0，286 likes），同步公开 smol-swarm、Legion、pi-swarm 代码仓及 FineSwarms-Math 数据集，面向轻量级多 Agent 协作推理。",
+    "review_14d": null
+  },
+  {
+    "id": 865,
+    "term": "OpenTick",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://github.com/RitOnchain/opentick",
+    "excerpt": "GitHub 爆火开源项目 RitOnchain/opentick（2 天 1,107 Stars）：使用 Anthropic 新发布的 Rattle 语言编写的轻量级自托管开源 TradingView 替代品，单个原生二进制文件、0 依赖，界面仅 130 KB，4 个市场 30 天实时数据仅占约 8 MB 内存，内置 8 种指标、11 种画线工具与模拟盘。",
+    "review_14d": null
+  },
+  {
+    "id": 866,
+    "term": "3uFPSync",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "excerpt": "GitHub 多仓库共用爆发新词 3uFPSync（主仓 khanhduytran0/3uFPSync 2 天 1,803 Stars + 移植仓 soci-art/3uFPSync-iOS 755 Stars）：通过复用 3uTools 的设备注册与 AirFair/FairPlay 同步服务，无需逆向 afsync.rq 即可在 iOS 设备上永久签名安装已下架应用（如 LocalDevVPN）。",
+    "review_14d": null
+  },
+  {
+    "id": 867,
+    "term": "chonk.cpp",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "excerpt": "GitHub 飙升项目 V3sr/chonk.cpp（3 天 301 Stars）：面向 llama.cpp 的稀疏 MoE 大模型 CUDA 扩展，通过显存热点专家缓存、PCIe 传输与计算重叠以及 MTP-2 投机解码，让单张 24 GB RTX 3090 也能以 108–119 tokens/s 高速解码 95B 级的 NemoChonk-Nano-95B-A7B。",
+    "review_14d": null
+  },
+  {
+    "id": 868,
+    "term": "mote.gs",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-21T16:32+08:00",
+    "url": "https://github.com/3merillon/mote",
+    "excerpt": "GitHub 爆火图形引擎 3merillon/mote（mote.gs，2 天 299 Stars）：纯 TypeScript 与手写 WGSL 实现的 WebGPU 高斯溅射（Gaussian Splatting）世界引擎，无需神经网络训练、无需地形三角形网格、无需排序，直接从密度场实时渲染从行星轨道到地面鹅卵石的完整世界。",
+    "review_14d": null
   }
 ]

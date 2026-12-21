@@ -1,0 +1,13 @@
+---
+slug: "gemini-helium"
+term: "Gemini Helium"
+date: "2026-12-21T16:32+08:00"
+source: "x+web"
+score: 0.95
+url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+locale: "en"
+excerpt: "Google DeepMind rolled out Gemini Helium (dropping version numbers to replace Gemini 4 Hydrogen), a fast, cost-efficient model for high-volume workloads and parallel subagents with configurable thinking levels at $1.50/M input and $7.50/M output, hitting 60.0% on Terminal-Bench 4.1 and beating Claude Opus 5.5 on Bug Hunt Bench at over 5x lower cost."
+intro: "**Gemini Helium** is **Google DeepMind**'s new fast, high-efficiency AI model that drops traditional numeric versioning and directly replaces the month-old Gemini 4 Hydrogen.\n\nEngineered for high-volume production workloads, parallel subagents, and complex everyday tasks, Gemini Helium keeps lightweight pricing at `$1.50` per million input tokens and `$7.50` per million output tokens while introducing configurable thinking levels and using fewer output tokens."
+explain: "## What Problem It Solves\n\nRunning fleets of parallel coding agents or high-volume API pipelines on flagship models quickly becomes prohibitively expensive and slow. Gemini Helium brings near-frontier agentic coding and debugging performance into a lightweight cost tier.\n\n## Key Features\n\n- **Direct Upgrade Over Gemini 4 Hydrogen**: Adapted from Hydrogen to deliver stronger intelligence with fewer wasted output tokens and strengthened safety safeguards.\n- **Standout Coding Cost-Efficiency**: Scores `60.0%` on Terminal-Bench 4.1 and outperformed Claude Opus 5.5 on Bug Hunt Bench (45 bugs for `$10.76` vs. 41.7 bugs for `$58.53`, over 5x cheaper).\n- **Configurable Thinking Levels**: Lets teams dial reasoning effort up or down per request for predictable latency and spend.\n- **Broad Availability**: Rolling out simultaneously across developer APIs, Google Cloud enterprise surfaces, and consumer apps."
+usage: "## Who It's For\n\nEngineering teams and builders operating parallel AI subagents, high-throughput automation pipelines, or cost-sensitive coding and debugging workflows.\n\n## Getting Started\n\n1. Review the announcement on the [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) and technical specs in the [DeepMind Model Card](https://deepmind.google/models/model-cards/gemini-helium/).\n2. Swap existing Gemini 4 Hydrogen endpoints in the Gemini API or Google Cloud Vertex AI over to Gemini Helium.\n3. Tune thinking levels per workload and benchmark token spend against your current flagship coding model."
+---
