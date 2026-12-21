@@ -8798,5 +8798,125 @@
     "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
     "excerpt": "Hugging Face Spaces 热门前端生成式 AI 项目 webgpu-kernels/diffusers.js：基于 WebGPU 内核直接在浏览器本地运行图像、视频与音乐生成模型，支持 1-bit/2-bit 极低比特量化模型（如 Bonsai-Image-4B、Qwen-Image-2.1-GGUF），无需云端 GPU 推理。",
     "review_14d": null
+  },
+  {
+    "id": 881,
+    "term": "GPT-Ada",
+    "source": "x",
+    "score": 0.98,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://openai.com/index/voyager",
+    "excerpt": "OpenAI 正式发布前沿模型 GPT-Ada（OpenAI Voyager 计划首个模型，以 Ada Lovelace 命名）：在芯片设计、内核优化、软件工程、动画游戏开发、物理工程、量化预测、宇宙学与粒子物理等领域实现突破，官方演示视频全程由单次提示生成。",
+    "review_14d": null
+  },
+  {
+    "id": 882,
+    "term": "OpenAI Voyager",
+    "source": "x",
+    "score": 0.95,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://openai.com/index/voyager",
+    "excerpt": "OpenAI 推出的全新前沿合作计划 OpenAI Voyager：向企业与研究机构开放实验室之外的下一代 AI 跃迁能力，首发搭载 GPT-Ada，通过联合攻关将前沿研究成果加速转化为通用能力。",
+    "review_14d": null
+  },
+  {
+    "id": 883,
+    "term": "ChipCell",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://github.com/whstudio123/ChipCell",
+    "excerpt": "GitHub 首日爆火嵌入式无线电项目 whstudio123/ChipCell（发布当天 384 Stars）：在单颗 ESP32-S31 微控制器上塞进整套 LTE 基站，一颗芯片即可发射 LTE 信号、认证测试 SIM 卡并让真实手机加载网页。",
+    "review_14d": null
+  },
+  {
+    "id": 884,
+    "term": "NeuralSplice",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://github.com/joshuaswarren/neuralsplice",
+    "excerpt": "开源自适应跨引擎本地大模型推理运行时 joshuaswarren/neuralsplice（221 Stars，今日 X 热议）：内置 Neural Reflex 与 Neural Conductor，支持 20+ 推理引擎与 Windows/Mac/Linux，本地推理最高提速 2.28 倍、长上下文缓存复用最高提速 83 倍，并可调用苹果闲置 NPU。",
+    "review_14d": null
+  },
+  {
+    "id": 885,
+    "term": "Openpipe",
+    "source": "x",
+    "score": 0.89,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://openpipe.health",
+    "excerpt": "X 首发上线的开放医疗数据层 Openpipe（openpipe.health）：将 1.069 亿条公开医疗记录整合进单一数据库，面向人类与 AI Agent 免费开放，支持检索医院、医疗服务提供方、理赔与 EHR 数据，数据管道开源。",
+    "review_14d": null
+  },
+  {
+    "id": 886,
+    "term": "OpenJobs",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://openjobs.sh",
+    "excerpt": "X 新发布开源求职投递 Agent OpenJobs（OpenJobs.sh）：可接入 Claude / ChatGPT，自动匹配合适岗位、针对每个职位改写定制简历并自动完成网申（支持 Workday 等复杂招聘系统）。",
+    "review_14d": null
+  },
+  {
+    "id": 887,
+    "term": "Sheet",
+    "source": "x",
+    "score": 0.87,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://x.com/dipxsyy/status/2135035062349660358",
+    "excerpt": "X 热帖开源原生设计画布 Sheet：采用 Rust + Rune 编写（无 Electron、无 WebView），基于真实 HTML/CSS 构建设计画布，支持编码 Agent 通过 MCP 实时协同设计并导出为 React 或 HTML，跨 Mac/Windows/Linux 免费开源。",
+    "review_14d": null
+  },
+  {
+    "id": 888,
+    "term": "couch",
+    "source": "x",
+    "score": 0.85,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://x.com/mohsinxyz/status/2135039468335993252",
+    "excerpt": "X 创意开源项目 couch：把客厅闲置的智能电视变成最便宜的 AI Agent 沙箱算力，免费开源，支持在已 root 的 LG webOS 电视上直接运行 Agent 沙箱。",
+    "review_14d": null
+  },
+  {
+    "id": 889,
+    "term": "Songpress Studio",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://huggingface.co/spaces/webml-community/songpress-studio",
+    "excerpt": "Hugging Face 热门新 Space webml-community/songpress-studio（Apache-2.0）：基于 ACE-Music/acestep-v15-xl-turbo-diffusers，100% 在浏览器本地免费生成音乐，无需云端 GPU 排队。",
+    "review_14d": null
+  },
+  {
+    "id": 890,
+    "term": "GroundInstruct",
+    "source": "hf",
+    "score": 0.85,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://huggingface.co/datasets/TinyNX/GroundInstruct",
+    "excerpt": "Hugging Face 新上线数据集 TinyNX/GroundInstruct（12 月 20 日发布，CC-BY-SA-4.0）：包含横跨 20 个主题的 17,451 条训练样本，专门训练小语言模型（SLM）学会调用网页搜索与计算器工具以输出有据可依的回答。",
+    "review_14d": null
+  },
+  {
+    "id": 891,
+    "term": "ObviousQA",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://huggingface.co/datasets/Heronetic/ObviousQA",
+    "excerpt": "Hugging Face 新上线评测基准 Heronetic/ObviousQA（12 月 19 日发布，Apache-2.0）：包含 800 道测试题与 2,476 道训练题，覆盖 8 个子集与 15 个主题，专测那些对人类显而易见却频频难倒小语言模型的常识题。",
+    "review_14d": null
+  },
+  {
+    "id": 892,
+    "term": "CoTWatch",
+    "source": "hf",
+    "score": 0.83,
+    "first_seen": "2026-12-22T00:32+08:00",
+    "url": "https://huggingface.co/papers/2612.30946",
+    "excerpt": "Hugging Face Daily Papers 热门新论文 CoTWatch（arXiv:2612.30946）：提出将激活预言机（Activation Oracles）作为思维链（Chain-of-Thought）监控器，用于在模型内部表征层面检测推理异常与不忠实思维链。",
+    "review_14d": null
   }
 ]
