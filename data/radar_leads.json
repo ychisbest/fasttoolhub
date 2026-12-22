@@ -9408,5 +9408,125 @@
     "url": "https://github.com/Fierceman26/PhyHarness",
     "excerpt": "GitHub 2026-12-22 爆发新仓 PhyHarness（Fierceman26/PhyHarness，21 stars）：面向无线通信与多物理场硬件工程的求解器无关、确定性多智能体编排框架（Deterministic Multi-Agent Harness）。",
     "review_14d": null
+  },
+  {
+    "id": 942,
+    "term": "Laser Expose",
+    "source": "sitemap",
+    "score": 0.93,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://developers.reflection.ai/laser-expose-overview",
+    "excerpt": "Reflection AI 开发者文档 2026-12-22 新增项目 Laser Expose：基于终端编程智能体 Mirror 与 Beam 模型的实验性授权渗透测试框架，提供共享证据账本、监督评审与独立任务 Worker。",
+    "review_14d": null
+  },
+  {
+    "id": 943,
+    "term": "Laser Investigate",
+    "source": "sitemap",
+    "score": 0.92,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://developers.reflection.ai/laser-investigate-overview",
+    "excerpt": "Reflection AI 开发者文档 2026-12-22 新增项目 Laser Investigate：实验性数字取证调查工具，可接收证据集与问题清单，由一个或多个 AI 调查员给出带逐条证据引用的结论。",
+    "review_14d": null
+  },
+  {
+    "id": 944,
+    "term": "FormFoundry",
+    "source": "gh",
+    "score": 0.92,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://github.com/mjie159357-svg/FormFoundry",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 FormFoundry 形造台（mjie159357-svg/FormFoundry，首日 101 stars）：把一句产品需求变成 12 套可编辑、可导出的三维方案，本地运行的三维设计提案工作台。",
+    "review_14d": null
+  },
+  {
+    "id": 945,
+    "term": "ProgramBench Pro",
+    "source": "hf+gh",
+    "score": 0.91,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.33947",
+    "excerpt": "Hugging Face 热门论文与开源评测基准 ProgramBench Pro（Einsia，13 upvotes）：检验编程智能体能否从零独立重建真实世界完整 GUI 应用的综合基准。",
+    "review_14d": null
+  },
+  {
+    "id": 946,
+    "term": "Riemann-8K",
+    "source": "hf+gh",
+    "score": 0.91,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.32252",
+    "excerpt": "Hugging Face 热门论文与开源数据集 Riemann-8K（上海交大 SJTU，11 upvotes）：从 1700 万行黎曼猜想 Lean 形式化证明库中挖掘出的 8K 高质量可验证数学训练数据。",
+    "review_14d": null
+  },
+  {
+    "id": 947,
+    "term": "RealQ-Bench",
+    "source": "hf",
+    "score": 0.9,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.34082",
+    "excerpt": "Hugging Face 热门论文 RealQ-Bench（14 upvotes）：面向自主量子实验室核心任务的 AI 智能体评测基准，覆盖量子电路设计、硬件约束适配与噪声测量下的迭代决策。",
+    "review_14d": null
+  },
+  {
+    "id": 948,
+    "term": "Datum-4B",
+    "source": "hf+gh",
+    "score": 0.9,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.35146",
+    "excerpt": "Hugging Face 热门论文与开源模型基线 Datum-4B（香港大学 HKU，12 upvotes）：面向原生机器人使用智能体（Native Robot-Use Agents）的简洁高效 4B 开源视觉语言模型基线。",
+    "review_14d": null
+  },
+  {
+    "id": 949,
+    "term": "SyncStream",
+    "source": "hf+gh",
+    "score": 0.89,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.35477",
+    "excerpt": "Hugging Face 热门论文 SyncStream（KAIST AI，8 upvotes）：隐式少步同步双视角视频流生成模型，每块仅需 4 步去噪即可联合生成同一动态场景的双视角视频，约 1 秒出首帧。",
+    "review_14d": null
+  },
+  {
+    "id": 950,
+    "term": "Unitary Agent",
+    "source": "x",
+    "score": 0.89,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://x.com/UnitaryCompute/status/2135297288876507486",
+    "excerpt": "X 2026-12-22 发布新工具 Unitary Agent（UnitaryCompute，unitary.cloud）：终端里的算力调度 AI 智能体，输入一句话需求即可自动寻找 GPU、完成租用与环境配置。",
+    "review_14d": null
+  },
+  {
+    "id": 951,
+    "term": "unrefuse",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 unrefuse（day50-dev/unrefuse，首日 33 stars）：面向 Pi、Claude Code 与 OpenCode 的插件，在遇到模型拒答（Refusal）时自动切换备选模型并支持可选确认。",
+    "review_14d": null
+  },
+  {
+    "id": 952,
+    "term": "inboxctl",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://github.com/exlee/inboxctl",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 inboxctl（exlee/inboxctl，上线两小时 20 stars）：面向 macOS 的纯键盘驱动高速邮件客户端。",
+    "review_14d": null
+  },
+  {
+    "id": 953,
+    "term": "Sonleaf",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-22T20:32+08:00",
+    "url": "https://github.com/OwenLi725/sonleaf",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 Sonleaf 聲箋（OwenLi725/sonleaf，首日 14 stars）：开源、本地优先、支持 BYOK 的 macOS 与 iPhone 原生会议录音与 AI 纪要工作空间。",
+    "review_14d": null
   }
 ]
