@@ -9038,5 +9038,135 @@
     "url": "https://huggingface.co/papers/2612.31262",
     "excerpt": "Hugging Face Daily Papers 热门论文 PrimePCB（arXiv:2612.31262，31 赞）：首个面向真实多物理约束下自主 AI Agent 实现印刷电路板（PCB）端到端物理设计收敛的基准与研究。",
     "review_14d": null
+  },
+  {
+    "id": 905,
+    "term": "CSplash",
+    "source": "x",
+    "score": 0.93,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://x.com/Celeris_ai/status/2135156645227635180",
+    "excerpt": "Celeris AI 正式发布面向 Kimi K3.1 Pro 的推理加速器 CSplash，在 SemiAnalysis InferenceX 基准测试中于 B200 达到 382 tok/s（单用户）、B300 达到 375 tok/s。",
+    "review_14d": null
+  },
+  {
+    "id": 906,
+    "term": "Passki",
+    "source": "x",
+    "score": 0.89,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://x.com/suiwire/status/2135156091613028618",
+    "excerpt": "开发者 @brando_sui 的开源 Passki 技术栈在 Sui 主网完成实盘演示：通过 Sui Agent Payments beta 以 $0.058 USDC 支付 DeepSeek V4 Pro API 调用，具备 ML-DSA-65 抗量子签名与 $0.06 硬性支出上限。",
+    "review_14d": null
+  },
+  {
+    "id": 907,
+    "term": "Singularity Index",
+    "source": "x",
+    "score": 0.91,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://singularity-index.org",
+    "excerpt": "前 OpenAI 研究员 Will Depue 上线 singularity-index.org，汇总 359 张实时数据图表，系统追踪 AI 基准突破、芯片销量、研发投入、arXiv 论文、机器人装机量及就业与司法趋势。",
+    "review_14d": null
+  },
+  {
+    "id": 908,
+    "term": "jina-embeddings-v5.1-omni",
+    "source": "hf",
+    "score": 0.94,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://huggingface.co/papers/2612.31221",
+    "excerpt": "Hugging Face Daily Papers 论文 jina-embeddings-v5.1-omni（arXiv:2612.31221）：推出 0.95B nano 与 1.56B small 两款全模态嵌入模型，覆盖文本、图像、文档、视频与音频五大模态。",
+    "review_14d": null
+  },
+  {
+    "id": 909,
+    "term": "WorldMirror 3",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://huggingface.co/papers/2612.30758",
+    "excerpt": "Hugging Face Daily Papers 热门论文 WorldMirror 3（arXiv:2612.30758，21 赞）：通过几何感知稀疏注意力机制，将前馈 3D 重建从中小场景平滑扩展到数千视角的大规模场景。",
+    "review_14d": null
+  },
+  {
+    "id": 910,
+    "term": "Native-RUA",
+    "source": "hf",
+    "score": 0.87,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://huggingface.co/papers/2612.28879",
+    "excerpt": "Hugging Face Daily Papers 热门论文 Native-RUA（arXiv:2612.28879，21 赞）：提出原生机器人使用智能体范式，在视觉语言模型基础上统一精细操作、多轮规划与场景变化后的实时纠错。",
+    "review_14d": null
+  },
+  {
+    "id": 911,
+    "term": "UiUi",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/ktiays/UiUi",
+    "excerpt": "GitHub 新晋热门仓库 ktiays/UiUi（138 stars）：采用 C++20 编写的 UIKit 风格跨平台 UI 框架，提供完整视图体系、控件、导航栈、手势识别、弹簧物理动画与玻璃拟态材质。",
+    "review_14d": null
+  },
+  {
+    "id": 912,
+    "term": "Iron5G",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/miolini/iron5g",
+    "excerpt": "GitHub 热门仓库 miolini/iron5g（152 stars）：基于 Rust 的 5G NR UE、gNodeB 与核心网仿真框架，原生支持 no_std + alloc 嵌入式环境。",
+    "review_14d": null
+  },
+  {
+    "id": 913,
+    "term": "Echo Vision 1",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/deegolol/echo",
+    "excerpt": "GitHub 热门仓库 deegolol/echo（125 stars）：面向 Windows PC 的开源语音桌面 Agent，内置自有本地视觉模型 Echo Vision 1，可直接看懂屏幕并执行操作。",
+    "review_14d": null
+  },
+  {
+    "id": 914,
+    "term": "Papero Engine",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/joshpuckett/papero-engine",
+    "excerpt": "GitHub 新晋热门仓库 joshpuckett/papero-engine（68 stars）：TypeScript 编写的浏览器端文档扫描修复引擎，支持页面拉直、透视矫正、柔化阴影和纸张底色匹配。",
+    "review_14d": null
+  },
+  {
+    "id": 915,
+    "term": "RingScope",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/adhikary97/RingScope",
+    "excerpt": "GitHub 新晋热门仓库 adhikary97/RingScope（68 stars）：采用 Swift 编写的本地优先 iOS 应用，直接通过蓝牙连接 Oura Ring 4 并展示健康与睡眠仪表盘。",
+    "review_14d": null
+  },
+  {
+    "id": 916,
+    "term": "Kyrone",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/kyronelabs/kyrone",
+    "excerpt": "GitHub 新晋热门仓库 kyronelabs/kyrone（52 stars）：号称 AI 模型的“试金石（touchstone）”，用来验证你调用的 AI API 背后是否真的运行着你所付费的目标模型，防止中转站偷梁换柱或量化降级。",
+    "review_14d": null
+  },
+  {
+    "id": 917,
+    "term": "Cadenca",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-22T08:32+08:00",
+    "url": "https://github.com/Daniel-Ve/cadenca",
+    "excerpt": "GitHub 新晋热门仓库 Daniel-Ve/cadenca（52 stars）：基于 TypeScript 构建的团队与 AI Agent 项目工作空间，集成 MCP 引擎、交互控制台与内置 Claude 助手。",
+    "review_14d": null
   }
 ]
