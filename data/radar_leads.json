@@ -9288,5 +9288,125 @@
     "url": "https://github.com/bizbox-asia/box-adb",
     "excerpt": "GitHub 爆发项目 box-adb（94 stars）：用 Rust 重写的超高速 ADB（Android Debug Bridge），号称最高提速 823 倍，支持热会话、结构化 UI 树、UTF-8 直接输入、高速截屏与文件传输。",
     "review_14d": null
+  },
+  {
+    "id": 930,
+    "term": "Kimi K3.2 Flash",
+    "source": "x+sitemap",
+    "score": 0.96,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "excerpt": "月之暗面（Moonshot AI）发布首款轻量高速 Flash 模型 Kimi K3.2 Flash：支持 1M 上下文与图像/视频输入，API 定价 $0.30/M 输入（缓存 $0.006/M）、$1.20/M 输出，约为 K3.1 Pro 输出价格的八分之一，主打日常高频任务与子代理并行执行。",
+    "review_14d": null
+  },
+  {
+    "id": 931,
+    "term": "Microsoft FreeHand",
+    "source": "x+gh",
+    "score": 0.95,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://github.com/microsoft/FreeHand",
+    "excerpt": "微软开源极简 Bash-only Agent 框架 Microsoft FreeHand：将“苦涩的教训”应用于 Agent Harness，移除预设工作流，仅保留单一 Bash 工具、约 200 词提示词、模型自管理上下文以及上下文/成本/时间计量器。",
+    "review_14d": null
+  },
+  {
+    "id": 932,
+    "term": "NVIDIA NOCA",
+    "source": "x+gh",
+    "score": 0.94,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "excerpt": "NVIDIA 开源计算机操作智能体 NVIDIA NOCA（NVIDIA Open Computer Agent）：面向隔离目标主机的 Computer-Use Agent 与 CLI，可执行桌面应用、浏览器及终端工作流。",
+    "review_14d": null
+  },
+  {
+    "id": 933,
+    "term": "Pascal Editor",
+    "source": "x+gh",
+    "score": 0.92,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://github.com/pascalorg/editor",
+    "excerpt": "X 与 GitHub 热门开源项目 Pascal Editor（pascalorg/editor）：面向 AECO 与 Scan-to-BIM 的浏览器端 3D 建筑编辑器，主打 Agent 友好，内置 MCP 与 CLI 支持，可直连 Claude Code、Cursor 与 Codex。",
+    "review_14d": null
+  },
+  {
+    "id": 934,
+    "term": "AnyDive",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://github.com/jd-opensource/AnyDive",
+    "excerpt": "GitHub 爆发开源项目 AnyDive（jd-opensource/AnyDive，706 stars）：京东开源与 Joy Future Academy 推出的统一 Anything-Use Agent（AUA）框架，支持通过实时、可打断的语音控制电脑、手机与机器人。",
+    "review_14d": null
+  },
+  {
+    "id": 935,
+    "term": "SparkDiffusion",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+    "excerpt": "阿里巴巴研究团队开源视频与流式音视频生成加速框架 SparkDiffusion（419 stars）：融合 RoLA、CrossDistill 与 FP8 量化技术，在 Wan 视频模型上实现最高 265× 生成加速。",
+    "review_14d": null
+  },
+  {
+    "id": 936,
+    "term": "SwiftWAM",
+    "source": "hf",
+    "score": 0.9,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://huggingface.co/papers/2612.29342",
+    "excerpt": "Hugging Face 热门论文 SwiftWAM（DAGroup-PKU，30 upvotes）：从零训练的滚动多视界隐空间世界-动作模型（Rolling Multi-Horizon Latent World-Action Model），无需数十亿参数预训练视频/VLM 底座即可实现实时机器人操作。",
+    "review_14d": null
+  },
+  {
+    "id": 937,
+    "term": "CoSiT",
+    "source": "hf",
+    "score": 0.89,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://huggingface.co/papers/2612.34071",
+    "excerpt": "Hugging Face 热门论文 CoSiT（南洋理工大学，28 upvotes）：面向真实机器人操作的 Real-to-Sim-to-Real 框架（Construct, Simulate, and Transfer），让策略在多样化仿真试错中演化并将试错经验迁移回真实世界执行。",
+    "review_14d": null
+  },
+  {
+    "id": 938,
+    "term": "Ichnia",
+    "source": "hf",
+    "score": 0.89,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://huggingface.co/papers/2612.34550",
+    "excerpt": "Hugging Face 热门论文 Ichnia（AQ-MedAI，25 upvotes）：将通用 Deep Research Agent 推向医学深度研究，重点评估临床证据强度与适用性，并判断新研究何时足以修正既有医学结论。",
+    "review_14d": null
+  },
+  {
+    "id": 939,
+    "term": "MiaodaBench",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://huggingface.co/papers/2612.32326",
+    "excerpt": "百度在 Hugging Face 推出端到端应用构建评测基准 MiaodaBench（13 upvotes）：超越单函数合成、Issue 修复或单页生成，直接评估 Coding Agent 从自然语言需求交付完整可运行应用的能力。",
+    "review_14d": null
+  },
+  {
+    "id": 940,
+    "term": "LLScenes",
+    "source": "hf",
+    "score": 0.87,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://huggingface.co/papers/2612.34577",
+    "excerpt": "Hugging Face 热门论文与数据集 LLScenes（lllab，11 upvotes）：通过智能体从真实世界扫描图像建模的高保真可编辑 3D 场景数据集，首批发布 1,000 个源自 DL3DV 的室外场景，可直接用于物理仿真。",
+    "review_14d": null
+  },
+  {
+    "id": 941,
+    "term": "PhyHarness",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-22T16:32+08:00",
+    "url": "https://github.com/Fierceman26/PhyHarness",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 PhyHarness（Fierceman26/PhyHarness，21 stars）：面向无线通信与多物理场硬件工程的求解器无关、确定性多智能体编排框架（Deterministic Multi-Agent Harness）。",
+    "review_14d": null
   }
 ]
