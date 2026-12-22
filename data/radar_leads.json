@@ -9638,5 +9638,125 @@
     "url": "https://github.com/HoarderSam/ChiplessLRS",
     "excerpt": "GitHub 2026-12-22 爆发新仓 ChiplessLRS（HoarderSam/ChiplessLRS，首日 27 stars）：无需专用射频芯片的 ExpressLRS 接收机，直接用 Seeed Studio XIAO ESP32-S3 自带 Wi-Fi 射频接收 ELRS 2.4 GHz 数据包并驱动 6 路 PWM 舵机输出。",
     "review_14d": null
+  },
+  {
+    "id": 965,
+    "term": "Intellect-4",
+    "source": "hf",
+    "score": 0.94,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "excerpt": "Hugging Face Daily Papers 热门论文 Intellect-4（PrimeIntellect，22 upvotes）：基于 DeepSeek-V4-Flash-Base 后训练的 284B 参数开源 MoE 智能体模型，配套开源 prime-rl、verifiers 与 prime-agent 完整强化学习栈。",
+    "review_14d": null
+  },
+  {
+    "id": 966,
+    "term": "Sculta",
+    "source": "x+gh",
+    "score": 0.92,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "excerpt": "X 与 GitHub 热门开源项目 Sculta（wrong-nebula/sculta，35.9k stars）：专为 AI Agent 打造的纯 Rust 轻量级无头 3D 建模引擎（约 1.7 MB 原生 / 0.8 MB WASM），提供 CLI、WASM 与 MCP Server，替代笨重的无头 Blender。",
+    "review_14d": null
+  },
+  {
+    "id": 967,
+    "term": "webxtract",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/taehnkim/webxtract",
+    "excerpt": "GitHub 2026-12-21 爆发新仓 webxtract（taehnkim/webxtract，383 stars）：仅 98KB 的零依赖纯 JavaScript 机器学习 HTML 正文提取器，4.6 毫秒内从原始 HTML 提取标题、作者、发布时间与干净正文，无需 jsdom 或 LLM。",
+    "review_14d": null
+  },
+  {
+    "id": 968,
+    "term": "GemJam",
+    "source": "x+gh",
+    "score": 0.89,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/googlecreativelab/agent-skills",
+    "excerpt": "Google Creative Lab 在 X 官宣开源的音乐推理 Agent 技能包 GemJam（googlecreativelab/agent-skills，原帖 325+ likes）：为 AI Agent 提供乐理、乐谱、MIDI 处理与 Web Audio 等可复用技能（SKILL.md）与辅助脚本。",
+    "review_14d": null
+  },
+  {
+    "id": 969,
+    "term": "Tables",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/taylorotwell/tables",
+    "excerpt": "Laravel 创始人 Taylor Otwell 于 2026-12-22 开源的 macOS 原生极简电子表格应用 Tables（taylorotwell/tables，首日 71 stars）：用 Rust + Rune 编写，号称“Excel 版的 Apple Notes”，内置 100+ 公式与 MCP Server。",
+    "review_14d": null
+  },
+  {
+    "id": 970,
+    "term": "Walk-In Skill",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/Motionsites-AI/walk-in-skill",
+    "excerpt": "GitHub 2026-12-21 爆发新仓 Walk-In Skill（Motionsites-AI/walk-in-skill，174 stars）：由 MotionSites 开源的免费 Agent Skill，适配 Claude Code、Codex 与 Cursor，让 AI 编程助手直接构建沉浸式“可步入” 3D 交互网站。",
+    "review_14d": null
+  },
+  {
+    "id": 971,
+    "term": "MonetSU",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/monetcarlos2026/MonetSU",
+    "excerpt": "GitHub 2026-12-21 爆发新仓 MonetSU（monetcarlos2026/MonetSU，102 stars）：基于 Kotlin 开发的开源 Android ADB / Root 授权管理器，支持 KernelSU 并采用“超级莫奈液态玻璃（Liquid Glass）”视觉控件。",
+    "review_14d": null
+  },
+  {
+    "id": 972,
+    "term": "RallyBench",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/matthewthedude/rallybench",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 RallyBench（matthewthedude/rallybench，首日 47 stars）：无需任何游戏引擎的纯浏览器 WebGPU 拉力赛段基准与演示，自研渲染器与物理引擎，由 Matthew Abides 指导 Claude Opus 构建。",
+    "review_14d": null
+  },
+  {
+    "id": 973,
+    "term": "RustyRelay",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/Sujalx77/RustyRelay",
+    "excerpt": "GitHub 2026-12-21 爆发新仓 RustyRelay（Sujalx77/RustyRelay，90 stars）：用 Rust 编写的轻量级、净室实现低延迟音频串流工具，可将 Windows PC 音频实时推流至 Android 手机或任意浏览器。",
+    "review_14d": null
+  },
+  {
+    "id": 974,
+    "term": "Skylight Local",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://github.com/ttufts/skylight-local",
+    "excerpt": "GitHub 2026-12-22 爆发新仓 Skylight Local（ttufts/skylight-local，首日 44 stars）：开源本地自托管服务（Python，MIT），让 Skylight Calendar 电子日历相框脱离云端账号运行，本地管理日程、家务、清单、餐谱、奖励与相册。",
+    "review_14d": null
+  },
+  {
+    "id": 975,
+    "term": "OmegaLoop",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://huggingface.co/papers/2612.35519",
+    "excerpt": "百度团队在 Hugging Face Daily Papers 发布的论文 OmegaLoop（2612.35519）：面向循环 Transformer（Looped Transformers）的可扩展深度循环统一框架，突破循环深度收益递减与解码延迟线性膨胀瓶颈。",
+    "review_14d": null
+  },
+  {
+    "id": 976,
+    "term": "NusaStack",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-23T04:32+08:00",
+    "url": "https://huggingface.co/papers/2612.31735",
+    "excerpt": "Hugging Face Daily Papers 收录的开源主权 AI 套件 NusaStack（2612.31735）：零 PyTorch 依赖的 15 模型印尼主权 AI 套件（v2.4）与零泄漏评测基准 NusaBench 1.0，面向印尼数据保护法合规、12 类多模态文档 OCR 与方言混用场景。",
+    "review_14d": null
   }
 ]
