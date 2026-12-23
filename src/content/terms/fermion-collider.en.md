@@ -1,0 +1,13 @@
+---
+slug: "fermion-collider"
+term: "Fermion Collider"
+date: "2026-12-24T04:32+08:00"
+source: "x"
+score: 0.7
+url: "https://x.com/yoitsmanan/status/2135778845945192712"
+locale: "en"
+excerpt: "Fermion Collider is an open-source local agent CLI released by Fermion Research alongside Neutrino-2, licensed Apache-2.0 with zero dependencies and support for custom Python tools and MCP servers."
+intro: "**Fermion Collider** (command `collider`) is a local agent tool from Fermion Research. The launch post says: “We are also open-sourcing Fermion Collider, a lightweight local agent harness for Neutrino-2 to get started in one command, with pluggable tools,” and notes that Fermion-KV is live in Collider.\n\nThe Neutrino-2 research page calls Fermion Collider the open-source (Apache-2.0) agent interface for Neutrino-2, with zero dependencies. The README of the GitHub repository fermionresearch/collider adds that it also works with any OpenAI-compatible local server (`http://127.0.0.1:8000/v1`)."
+explain: "## Features\n\n- The research page says Collider runs 100% on your machine, with no API keys, no telemetry and no subscription\n- The research page says `pip install -U fermion-research` installs collider alongside the Neutrino-2 runtime on Apple silicon Macs and Linux NVIDIA GPUs\n- Defaults are medium reasoning effort and up to 16,384 output tokens, with automatic thinking wrap-up and a built-in thinking-loop circuit breaker\n- Custom Python tools can be added with `--tool-module`, and stdio MCP servers with `--mcp-config`\n- The README says Collider builds on Hermes Agent by Nous Research (MIT License)\n\n## KV cache modes\n\nThe README says the `--kv` options apply on Apple silicon, while the NVIDIA engine always uses a BF16 cache:\n\n- `--kv auto` (default): context-aware, Balanced for 32K/65K and automatically Compact at 131K\n- `--kv compact`: lowest memory at any context length\n- `--kv fp16`: uncompressed FP16 KV cache"
+usage: "## Who it is for\n\nDevelopers who want to run Neutrino-2 or another OpenAI-compatible local model on their own machine and let it use tools.\n\n## Getting started\n\n1. Run `pip install -U fermion-research` to install the runtime and collider.\n2. Run `collider` for an interactive agent session; it starts `fermion serve neutrino-2` for you if no server is running.\n3. Use `collider \"task description\"` for a one-shot task, or `collider doctor` to check the setup.\n4. Define `register_tools(registry)` in a Python file and load it with `--tool-module`, or point `--mcp-config` at an `mcpServers` JSON file.\n5. Source and documentation are at [fermionresearch/collider](https://github.com/fermionresearch/collider)."
+---

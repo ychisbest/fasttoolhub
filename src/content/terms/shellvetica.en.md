@@ -1,0 +1,13 @@
+---
+slug: "shellvetica"
+term: "Shellvetica"
+date: "2026-12-24T04:32+08:00"
+source: "sitemap"
+score: 0.68
+url: "https://runtimewire.com/article/shellvetica-lets-you-run-unix-style-commands-inside-compatible-text-editors"
+locale: "en"
+excerpt: "Shellvetica is a TrueType font released by developer Nolen Royalty that lets you type Unix-style commands such as grep, cut and ed straight into a document when selected in a compatible text editor."
+intro: "**Shellvetica** is a project distributed as a font. RuntimeWire reports that if you select Shellvetica as the font in a compatible text editor, you can type Unix-style commands straight into the document. Developer Nolen Royalty released the project with a video of it running in Apple Pages and a browser demo that he says uses no JavaScript. The entire package is a single downloadable TrueType file.\n\nThe project site is titled “The Shellvetica Font Operating System” and describes Shellvetica as a modern, portable, Unix-like operating system that runs in a font using TrueType shaping."
+explain: "## What it is\n\n- The site says Unix users will feel at home with Shellvetica, and that it is appropriate for basic data processing (cut, grep, etc.) and text editing (using ed, the standard Unix text editor)\n- The site says it respects Unix conventions for file and directory permissions\n- RuntimeWire says Royalty calls Shellvetica a Unix-like operating system: the editor hosts it, and the font supplies the command environment through text shaping\n\n## How to use it\n\nInstructions from the site:\n\n- Run `help` for a full list of available commands\n- Type `$` followed by a command to run it\n- Type a space followed by a backslash for enter; pressing enter directly does not work\n- Limits imposed by your text editor may cause very long Shellvetica sessions (more than 20 lines) to run out of memory; if so, try deleting some commands\n\n## Known issues\n\n- The site says some features may not work on non-Unix host operating systems like Microsoft Windows\n- The site says Apple's Safari browser may struggle with the browser demo\n- Shellvetica uses glyphs from Wei Huang's Fragment Mono"
+usage: "## Who it is for\n\nDevelopers and hobbyists who enjoy unusual programming projects, font technology and Unix commands.\n\n## Getting started\n\n1. Open the project site [eieio.games/shellvetica](https://eieio.games/shellvetica/).\n2. Download the Shellvetica font file and license using the links on the site.\n3. Install the font as you would on your operating system, then open a text editor and select the Shellvetica font.\n4. Type `$` followed by a command, such as `help`, and use a space followed by a backslash instead of enter."
+---

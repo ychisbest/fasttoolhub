@@ -10258,5 +10258,305 @@
     "url": "https://github.com/orhun/batatui",
     "excerpt": "A Blood library for cooking up terminal user interfaces. Batatui is an experimental port of Ratatui from Rust to Blood.",
     "review_14d": null
+  },
+  {
+    "id": 1027,
+    "term": "Botstack",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/sarahfim/status/2135788582413464055",
+    "excerpt": "i reverse engineered Grok Bot, Muse and Instinct, and now i am open-sourcing in a single command you can launch your own always-on agent platform complete with > iMessage, Telegram and Slack Bot support > 2500+ app integrations ... the command is npx create-botstack the repo is open, MIT licensed.",
+    "review_14d": null
+  },
+  {
+    "id": 1028,
+    "term": "Inferrax",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/eraznafre/status/2135770562417025069",
+    "excerpt": "Just open-sourced Inferrax (MIT), currently #2 on Hacker News: a zero-Python Rust + Metal 4.1 LLM engine for Apple Silicon. Reads MLX SafeTensors via mmap and runs a 95B-A7B MoE in 23 GiB RAM (91-160 tok/s, 0 swap) and Qwen4-35B-A3B at 275 tok/s.",
+    "review_14d": null
+  },
+  {
+    "id": 1029,
+    "term": "Good Game Skills Benchmark",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/alxai_/status/2135797704177451182",
+    "excerpt": "Introducing the Good Game Skills Benchmark: Towards verifying AI's ability to build games! • 9 AI models, 2800+ games, 1 hr to build each • 8 genres: racing, roguelike, football, battle royale, tower defense, RTS",
+    "review_14d": null
+  },
+  {
+    "id": 1030,
+    "term": "RSI-Eval",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/dylanma5621/status/2135790040806461908",
+    "excerpt": "Which models lead in recursive self-improvement? Introducing RSI-Eval from @polymath_labs, a benchmark for AI research and ML engineering. We evaluate agents across the stages of AI development: pre-training, post-training, and inference.",
+    "review_14d": null
+  },
+  {
+    "id": 1031,
+    "term": "Promera-2",
+    "source": "x",
+    "score": 0.85,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/bjing2016/status/2135819822365917623",
+    "excerpt": "Today, we're releasing Promera-2, an antibody design model that significantly advances the open-source ecosystem towards the closed-source frontier. ... Promera-2 yields binders against 15 out of 17 targets (88%)",
+    "review_14d": null
+  },
+  {
+    "id": 1032,
+    "term": "fv-agent-harness",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/Intrinsic_HQ/status/2135791499933786470",
+    "excerpt": "Today we're releasing fv-agent-harness, a coding-agent harness on a custom OS kernel with formally verified isolation in @leanprover. We verify the compiled x86 binaries for the kernel and harness so agent code cannot escape its workspace",
+    "review_14d": null
+  },
+  {
+    "id": 1033,
+    "term": "Bones",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/spacemandev/status/2135774750181867588",
+    "excerpt": "Meet Bones: a game engine with no editor. You say what you want, an AI agent writes the game, and the engine renders it, plays it and tests it. ... Free, open source, and written in @blood_lang .",
+    "review_14d": null
+  },
+  {
+    "id": 1034,
+    "term": "Dexterity 1K",
+    "source": "x",
+    "score": 0.85,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/PalatialSim/status/2135815130386710879",
+    "excerpt": "Together with @origami_robo we've made this possible. Today, we're introducing Dexterity 1K, the first sim and real dexterous manipulation dataset.",
+    "review_14d": null
+  },
+  {
+    "id": 1035,
+    "term": "Hover",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/hcompany_ai/status/2135831090426200357",
+    "excerpt": "Meet Hover, an open-source desktop assistant powered by Holo4 27B, our open-weight model. You talk. It sees your screen. It acts. Built in Europe. Free and open.",
+    "review_14d": null
+  },
+  {
+    "id": 1036,
+    "term": "Validation Bench",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/dakshgup/status/2135828435364933912",
+    "excerpt": "We're launching Greptile v6. ... We're also open-sourcing the benchmark behind those results, Validation Bench v0.1. We built it to set the standard for evaluating AI code review",
+    "review_14d": null
+  },
+  {
+    "id": 1037,
+    "term": "Agentic Mail",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/Teamily_AI/status/2135767402633646154",
+    "excerpt": "Meet Agentic Mail: we give your AI agent its own @teamily.email address and watch it reply, build quotes, and route every thread straight to the right teammate in your group chat. No Zapier. No code.",
+    "review_14d": null
+  },
+  {
+    "id": 1038,
+    "term": "Jevlin",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/jevlinai/status/2135803239904031075",
+    "excerpt": "Today we're launching Jevlin for RL & Agent Evals, with historical search in early access. Pin searches and page reads to one cutoff. Set a budget per rollout.",
+    "review_14d": null
+  },
+  {
+    "id": 1039,
+    "term": "Misaligned RSI Bench",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/Ning_Catsnail/status/2135785054236533236",
+    "excerpt": "Today we're releasing Misaligned RSI Bench, a benchmark for measuring cheating and deception as AI ...",
+    "review_14d": null
+  },
+  {
+    "id": 1040,
+    "term": "Ultra OCR",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/sid_mnk/status/2135803815790313638",
+    "excerpt": "Today we're releasing Ultra OCR, the flagship OCR model from @Pulse__AI Labs, and with it our new word-level bounding boxes across the Pulse API. ... Ultra OCR is the state-of-the-art OCR engine trained on handwriting print",
+    "review_14d": null
+  },
+  {
+    "id": 1041,
+    "term": "Alderson",
+    "source": "x+hf",
+    "score": 0.74,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/nickvernij/status/2135815978491531651",
+    "excerpt": "We built an attack detection model that runs on a CPU and ships in a 70 MB container. Meet Alderson. It watches your HTTP traffic, CloudTrail and host logs in real time, looking for human and AI attackers",
+    "review_14d": null
+  },
+  {
+    "id": 1042,
+    "term": "Runway CLI",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/RunwayMLDevs/status/2135781657693032854",
+    "excerpt": "Introducing Runway CLI. Generate media from your terminal, with every model on Runway's API one command away. Try an idea in seconds, or let your scripts and agents make everything your project needs.",
+    "review_14d": null
+  },
+  {
+    "id": 1043,
+    "term": "AerialSim",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/nahidalam/status/2135773646128067006",
+    "excerpt": "Today, we are releasing the AerialSim dataset for training and evaluating vision-language models on autonomous drone missions. • 36 task types • 7,201 training scenes • 3,302 test scenes",
+    "review_14d": null
+  },
+  {
+    "id": 1044,
+    "term": "Fermion Collider",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://x.com/yoitsmanan/status/2135778845945192712",
+    "excerpt": "We are also open-sourcing Fermion Collider, a lightweight local agent harness for Neutrino-2 to get started in one command, with pluggable tools. Fermion-KV is live today in Collider",
+    "review_14d": null
+  },
+  {
+    "id": 1045,
+    "term": "QUARTZ-2B",
+    "source": "hf",
+    "score": 0.66,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://huggingface.co/spacetime9/QUARTZ-2B",
+    "excerpt": "QUARTZ-2B is a 100% Attention-Free (0/24 quadratic attention layers), constant-memory (O(1) KV state), multimodal chat & reasoning language model (~2B parameters) featuring the QUARTZ post-transformer architecture built on the Qwen3.5-2B backbone.",
+    "review_14d": null
+  },
+  {
+    "id": 1046,
+    "term": "ufakzeka-2",
+    "source": "hf",
+    "score": 0.64,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://huggingface.co/ufakai/ufakzeka-2",
+    "excerpt": "ufakzeka-2 is a Turkish-first language model with 1.51 billion parameters, built by ufak AI from Qwen/Qwen3.5-2B-Base. ... continued pretraining on 35 billion tokens, about 70 percent of them Turkish, and then post-trained it for Turkish chat, native tool calling",
+    "review_14d": null
+  },
+  {
+    "id": 1047,
+    "term": "INTACT-Zero",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://github.com/Roboparty/INTACT-Zero",
+    "excerpt": "INTACT-zero · Zero-Shot Sim-to-Real Robot Demonstrations. Zero-shot sim-to-real manipulation with a ~18M policy. Trained purely in simulation on 500–1,000 trajectories per task ... and deployed zero-shot onto physical robots.",
+    "review_14d": null
+  },
+  {
+    "id": 1048,
+    "term": "Firing Order",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://github.com/Meenic/firing-order",
+    "excerpt": "Firing Order. Nineteen engines you can drive from your terminal. Every sound is simulated live in C++, with no audio samples and no third-party libraries.",
+    "review_14d": null
+  },
+  {
+    "id": 1049,
+    "term": "TalktoFit 3D Exercises",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "excerpt": "TalktoFit 3D Exercises. 680 exercises in 3D, on a male and a female body, with players for the web, iPhone and Android.",
+    "review_14d": null
+  },
+  {
+    "id": 1050,
+    "term": "The Party Line",
+    "source": "gh",
+    "score": 0.68,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://github.com/zachurban/The-Party-Line",
+    "excerpt": "The Party Line. A vintage rotary phone that calls Bellweather, a small 1950s American town that doesn't exist. Dial 2 and Mabel picks up at the diner. ... The residents are AI characters with their own voices and opinions.",
+    "review_14d": null
+  },
+  {
+    "id": 1051,
+    "term": "OpenBlocks UI",
+    "source": "gh",
+    "score": 0.66,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://github.com/XiaoDuoYa/openblocks-ui",
+    "excerpt": "OpenBlocks UI. Intelligent UI for everyone. Bring generative UI to the AI you already use. Streaming, sandboxed interactive answers for chat applications. Browser extension and developer SDK.",
+    "review_14d": null
+  },
+  {
+    "id": 1052,
+    "term": "Last Drop",
+    "source": "gh",
+    "score": 0.62,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://github.com/1kleos1/Last-Drop",
+    "excerpt": "Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.",
+    "review_14d": null
+  },
+  {
+    "id": 1053,
+    "term": "Hy World 3",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds/",
+    "excerpt": "Tencent introduced Hy World 3 on Tuesday, a new AI world model that generates explorable and editable 3D environments from text prompts, individual images, multiple reference images or panoramic photographs.",
+    "review_14d": null
+  },
+  {
+    "id": 1054,
+    "term": "NoteStradamus",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://blogs.cisco.com/ai/notestradamus-notes-to-predict-closed-llm-behavior",
+    "excerpt": "NoteStradamus: Notes to Predict Closed LLM Behavior ... Before relying on an LLM's answer, it helps to know whether the input is the kind that model tends to get wrong.",
+    "review_14d": null
+  },
+  {
+    "id": 1055,
+    "term": "Shellvetica",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://runtimewire.com/article/shellvetica-lets-you-run-unix-style-commands-inside-compatible-text-editors",
+    "excerpt": "Select Shellvetica as the font in a compatible text editor and you can type Unix-style commands straight into the document. ... The entire package is a single downloadable TrueType file.",
+    "review_14d": null
+  },
+  {
+    "id": 1056,
+    "term": "Night Heron",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T04:32+08:00",
+    "url": "https://www.rime.ai/labs/night-heron",
+    "excerpt": "Night Heron is Rime's neurosymbolic text normalization system, designed to resolve ambiguous numerical expressions, abbreviations, and codes from sentence context ... Today, we're open-sourcing the English system",
+    "review_14d": null
   }
 ]

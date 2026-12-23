@@ -1,0 +1,13 @@
+---
+slug: "botstack"
+term: "Botstack"
+date: "2026-12-24T04:32+08:00"
+source: "x"
+score: 0.86
+url: "https://x.com/sarahfim/status/2135788582413464055"
+locale: "en"
+excerpt: "Botstack is an MIT-licensed open-source platform for running your own always-on AI bots, deployed with the single command npx create-botstack and able to chat on the web, Slack, Telegram and iMessage."
+intro: "**Botstack** is an open-source app for running your own AI bots. Developer @sarahfim introduced it on X with the line “i reverse engineered Grok Bot, Muse and Instinct, and now i am open-sourcing,” and said a single command can launch an always-on agent platform.\n\nThe README of the GitHub repository ComposioHQ/botstack says Botstack is an open-source app for running your own AI bots. Each person who signs in creates bots that chat on the web, Slack, Telegram and iMessage, use thousands of apps through Composio, and remember across conversations. One command sets it up and deploys it to your Vercel account."
+explain: "## What it is\n\nBotstack packages an always-on agent as an open-source project you deploy yourself. The launch post lists:\n\n- iMessage, Telegram and Slack bot support\n- 2500+ app integrations with triggers to respond to real-time events such as Slack messages and emails\n- Persistent memory\n- Scheduled tasks\n- Sandbox code execution\n- Support for multiple users, and multiple bots per user, out of the box\n\n## Channels\n\nThe README lists each channel and how it connects:\n\n- Web: built in\n- Slack: Composio's Slack bot, nothing to install\n- Telegram: Photon, with a bot you make in Telegram\n- iMessage: Photon, each person adds their phone number\n\n## Published details\n\n- Setup command: `npx create-botstack`\n- Deployment target: Vercel\n- License: MIT\n- The README notes it includes open-bot-avatar by Dominik Scholz (MIT) and started from create-t3-app (MIT)"
+usage: "## Who it is for\n\nDevelopers who want to host their own always-on AI bots and connect them to chat channels and third-party apps.\n\n## Getting started\n\n1. Read the README of [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack).\n2. Prepare Node.js 26.15 or later, the GitHub CLI, a Vercel account and a Composio API key; iMessage or Telegram also need a Photon account.\n3. Run `npx create-botstack`. The CLI asks a few questions (name, model, channels), then creates a private GitHub repository, a Vercel project with Postgres and Redis, and deploys.\n4. Run it again in the same folder to continue or to add a channel.\n5. For local development, the README gives `pnpm install`, copying `.env.example` to `.env`, `./start-database.sh`, `pnpm db:migrate` and `pnpm dev`."
+---
