@@ -1,0 +1,13 @@
+---
+slug: "laser-blue"
+term: "Laser Blue"
+date: "2026-12-24T00:32+08:00"
+source: "sitemap+web"
+score: 0.9
+url: "https://cryptobriefing.com/fortytwo-launches-laser-blue-ai-model/"
+locale: "en"
+excerpt: "Laser Blue is Fortytwo's first general-purpose AI model, launched on 23 December 2026, coordinating several instances of DeepSeek V4.1 Flash with a swarm decoder."
+intro: "**Laser Blue** is the first general-purpose AI model from Fortytwo. A competitor sitemap added the Crypto Briefing article `fortytwo-launches-laser-blue-ai-model` since the previous scan. TokenPost reported that Fortytwo MENA Ltd. launched Laser Blue and said it led rival models on two coding benchmarks.\n\nAn X post says: “Swarm inference startup Fortytwo today launched Laser Blue, its first general-purpose AI model, which it claims can beat frontier models at machine learning research.”"
+explain: "## What it is\n\nLaser Blue is Fortytwo's swarm inference system rather than a newly trained base model. It coordinates several instances of DeepSeek V4.1 Flash while answering.\n\n## Published claims\n\n- Each instance explores next steps in parallel and evaluates the others' proposals.\n- A decoder Fortytwo calls the Swarm Decoder merges their judgments into a single line of reasoning.\n- TokenPost says the base model is DeepSeek V4.1 Flash 1214 and that Laser Blue ran in a setting Fortytwo calls goal mode.\n- Fortytwo says Laser Blue had the top scores in its comparison on KernelBench CUDA and KernelBench Mega.\n- The comparison conditions differ: Laser Blue was judged on its best results after several rounds of code refinement, while rival models were judged on published scores without extra rounds.\n- Fortytwo estimates API costs below $5 per task, about 90% lower than Claude Sonnet 5.5 on KernelBench CUDA and about 90% lower than Gemini 4 Neon on KernelBench Mega.\n- Across more than 100 software development tasks, Fortytwo says Laser Blue used up to 90% fewer tokens per successful task than its base model.\n\nThese are Fortytwo's own comparisons."
+usage: "## Who it is for\n\nDevelopers and researchers following test-time scaling, swarm inference, and the cost of coding agents.\n\n## How to look into it\n\n1. Open the source article [Fortytwo launches Laser Blue](https://cryptobriefing.com/fortytwo-launches-laser-blue-ai-model/).\n2. Read the [TokenPost report](https://www.tokenpost.com/news/technology/81375) and note the different comparison conditions.\n3. If you evaluate its coding or kernel optimization ability, compare under the same number of refinement rounds and test conditions."
+---

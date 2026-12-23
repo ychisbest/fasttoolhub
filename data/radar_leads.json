@@ -10148,5 +10148,115 @@
     "url": "https://x.com/qualiloop/status/2135678742492225590",
     "excerpt": "We just open-sourced Qulight: AI observability in one Rust binary. 15 MiB of RAM. 22,000 spans/s. 43 ms median search over 10M traces. Every LLM call, agent step and tool call, with tokens and cost. npx @qulight/cli serve",
     "review_14d": null
+  },
+  {
+    "id": 1016,
+    "term": "MiniCPM-o 5.5",
+    "source": "x",
+    "score": 0.92,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://x.com/xiaoheidoucom/status/2135727491289411585",
+    "excerpt": "面壁智能今天发布 MiniCPM-o 5.5，官方称它是全球首个原生全双工全模态智能体模型，能边听、边看、边说，同时思考和调用工具。它采用 35B-A3B 的混合专家架构，今天先开放 API。",
+    "review_14d": null
+  },
+  {
+    "id": 1017,
+    "term": "Laser Blue",
+    "source": "sitemap+web",
+    "score": 0.9,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://cryptobriefing.com/fortytwo-launches-laser-blue-ai-model/",
+    "excerpt": "fortytwo-launches-laser-blue-ai-model — Fortytwo launched Laser Blue, its first general-purpose AI model, which coordinates several instances of DeepSeek V4.1 Flash.",
+    "review_14d": null
+  },
+  {
+    "id": 1018,
+    "term": "Firegoat 1.0",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://x.com/tuesday6911/status/2135745845341356446",
+    "excerpt": "NEW: Picsart just launched Firegoat 1.0, its OWN AI video model. 5-15s clips WITH sound, 480p-1080p, 21:9 to 9:16. Two versions: 1.0 for quality, Turbo for faster/cheaper drafts.",
+    "review_14d": null
+  },
+  {
+    "id": 1019,
+    "term": "DreamTamer",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://github.com/robbyant-research/DreamTamer",
+    "excerpt": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models. An RL post-training framework for action-conditioned world models that improves reliability across sampling seeds.",
+    "review_14d": null
+  },
+  {
+    "id": 1020,
+    "term": "SenseNova Decision",
+    "source": "x+sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+    "excerpt": "商汤悄悄开源了 4B 决策模型 SenseNova Decision：不写长作文，直接毫秒出判断——文本 41ms、视觉 125ms。SenseTime has released the weights and inference code for SenseNova-Decision-4B.",
+    "review_14d": null
+  },
+  {
+    "id": 1021,
+    "term": "Neutrino-2",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "excerpt": "Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks.",
+    "review_14d": null
+  },
+  {
+    "id": 1022,
+    "term": "Madison",
+    "source": "x+gh",
+    "score": 0.82,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://x.com/sergigiles/status/2135755843677114762",
+    "excerpt": "Today we're launching Madison, the open-source agent for paid media. If you run Google or Meta Ads, it watches your accounts so you don't have to. Fully open source so you can build whatever you need on top.",
+    "review_14d": null
+  },
+  {
+    "id": 1023,
+    "term": "EthBench",
+    "source": "x+web",
+    "score": 0.8,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://blog.ethereum.org/2026/12/23/ethbench",
+    "excerpt": "12月23日以太坊基金会推出EthBench基准测试，拉来17个主流大模型为Geth、Reth、Prysm等5大核心客户端编写新协议。Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum.",
+    "review_14d": null
+  },
+  {
+    "id": 1024,
+    "term": "TeamCUA",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://x.com/figbrains/status/2135767401954476231",
+    "excerpt": "Introducing TeamCUA, the first dataset of real teams collaborating on this work. Train & eval AI on 1,000+ hours of synced trajectories & 20K+ handoffs across 41 apps.",
+    "review_14d": null
+  },
+  {
+    "id": 1025,
+    "term": "FateDial",
+    "source": "x+gh",
+    "score": 0.74,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://x.com/baibaikei/status/2135758295856202008",
+    "excerpt": "GitHub 昨晚刚上了一个能帮 AI 算命排盘的开源 MCP 项目叫 FateDial，专门解决大模型排八字老算错的问题。Deterministic Chinese calendar MCP server powered by tyme4ts — zero API keys, zero LLM calendar hallucinations.",
+    "review_14d": null
+  },
+  {
+    "id": 1026,
+    "term": "batatui",
+    "source": "gh",
+    "score": 0.68,
+    "first_seen": "2026-12-24T00:32+08:00",
+    "url": "https://github.com/orhun/batatui",
+    "excerpt": "A Blood library for cooking up terminal user interfaces. Batatui is an experimental port of Ratatui from Rust to Blood.",
+    "review_14d": null
   }
 ]
