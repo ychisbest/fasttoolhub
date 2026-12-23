@@ -9948,5 +9948,205 @@
     "url": "https://x.com/Niwatori_2233/status/2135561446906015920",
     "excerpt": "China Telecom's TeleAgent team open-sourced AI-Native Skill Compiler (ASC) — a free Go CLI that compiles natural-language SKILL.md into AI-native pseudocode Skills to cut token overhead and preserve key rules.",
     "review_14d": null
+  },
+  {
+    "id": 996,
+    "term": "UMI-GT",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/Xin200203/UMI-GT",
+    "excerpt": "UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations",
+    "review_14d": null
+  },
+  {
+    "id": 997,
+    "term": "Harmonic Reasoning",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+    "excerpt": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+    "review_14d": null
+  },
+  {
+    "id": 998,
+    "term": "Rehearsal",
+    "source": "gh",
+    "score": 0.66,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/Cirquar-Tech/Rehearsal",
+    "excerpt": "A scalable world model-based reinforcement learning framework for VLA policies",
+    "review_14d": null
+  },
+  {
+    "id": 999,
+    "term": "Saros",
+    "source": "gh",
+    "score": 0.8,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/Cirquar-Tech/Rehearsal",
+    "excerpt": "we develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm.",
+    "review_14d": null
+  },
+  {
+    "id": 1000,
+    "term": "RIMPO",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/Cirquar-Tech/Rehearsal",
+    "excerpt": "RIMPO explores alternative actions in Saros through short rollouts branched from critical decision points and uses task-specific rubrics to assess task progress and execution quality.",
+    "review_14d": null
+  },
+  {
+    "id": 1001,
+    "term": "Slop Sans",
+    "source": "x+gh",
+    "score": 0.9,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/michael_chomsky/status/2135554079753711864",
+    "excerpt": "Introducing Slop Sans. A 697 KB font that detects AI slop and underlines it as you type. Inspired by @shuding, we distilled a 9B parameter model into OpenType positioning tables.",
+    "review_14d": null
+  },
+  {
+    "id": 1002,
+    "term": "Squirrel View",
+    "source": "gh",
+    "score": 0.82,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/Zambrini/squirrel-view-opus-5-6",
+    "excerpt": "Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.",
+    "review_14d": null
+  },
+  {
+    "id": 1003,
+    "term": "SpanPaw",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://github.com/yiguoyi1/SpanPaw",
+    "excerpt": "Local file I/O for AI agents · Rust CLI + MCP server. Search PDF, DOCX, XLSX, PPTX, ZIP and logs together.",
+    "review_14d": null
+  },
+  {
+    "id": 1004,
+    "term": "Loyal Puli 30B",
+    "source": "hf+x",
+    "score": 0.93,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+    "excerpt": "Loyal Puli 30B is a ternary model built on Meta's Muse Glimmer 1.5 30B. Almost every weight is stored as -1, 0 or +1, so the language model, tokenizer and chat template come to 6.9 GB, 8 times smaller than the same model at 16 bits (55.7 GB).",
+    "review_14d": null
+  },
+  {
+    "id": 1005,
+    "term": "INTELLECT-5-mini",
+    "source": "x",
+    "score": 0.92,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/PrimeIntellect/status/2135451840355676312",
+    "excerpt": "Less than two months after forming our team, we're sharing our first results on automating pretraining. INTELLECT-5-mini (3B/87B MoE) + 5.5T tokens in 5.5 days on 1k H100 + ~83× estimated compute multiplier over DeepSeek-V4 Pro on code + Fully autonomous final training run",
+    "review_14d": null
+  },
+  {
+    "id": 1006,
+    "term": "Unison Manila",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/_TK_YM_/status/2135586245585653881",
+    "excerpt": "約1.2秒で返し始める音声モデルUnisonが出た … 銀行や保険や通信や行政向けの作り 自社サーバーや国内データセンターで動かせる 通話データも国内に置ける設計 最初のUnison Manilaはフィリピノ語と英語の混ざる通話に対応",
+    "review_14d": null
+  },
+  {
+    "id": 1007,
+    "term": "AtoAmi",
+    "source": "x+gh",
+    "score": 0.85,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/unkn0wnbit/status/2135640835631018410",
+    "excerpt": "I've released the first alpha of AtoAmi, an open source forensic tool that follows an intruder's trail through disk and memory traces and helps you weave them into a single timeline.",
+    "review_14d": null
+  },
+  {
+    "id": 1008,
+    "term": "SIMON",
+    "source": "hf+x",
+    "score": 0.84,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.35514",
+    "excerpt": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "review_14d": null
+  },
+  {
+    "id": 1009,
+    "term": "WorkX",
+    "source": "hf+x",
+    "score": 0.83,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.36899",
+    "excerpt": "WorkX: A Privacy-first and Cost-efficient AI Assistant — As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs.",
+    "review_14d": null
+  },
+  {
+    "id": 1010,
+    "term": "Pi Roam",
+    "source": "x",
+    "score": 0.9,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/pidotdev/status/2135086931742728508",
+    "excerpt": "What is Pi Roam? Pi Roam is a desktop app for Pi that includes a generative UI. It also installs a server on the same machine that allows you to access Pi as long as that machine is on, from any device with an internet browser. ... Pi Roam is fully open source.",
+    "review_14d": null
+  },
+  {
+    "id": 1011,
+    "term": "Shopify Shell",
+    "source": "x",
+    "score": 0.85,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/Shopify/status/2135028745413304516",
+    "excerpt": "Introducing Shell, an experimental app from Shopify Labs. Bring any idea and a team of agents will build custom software to run it. Digital products, services, memberships, courses, you can Shell it all",
+    "review_14d": null
+  },
+  {
+    "id": 1012,
+    "term": "ytimesy",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/HetPatelx/status/2135583441832026129",
+    "excerpt": "Introducing ytimesy: one open source app for your Mac and the cloud. - One agent manages your threads - Change the app the way you want it. - Use your ChatGPT, Claude or Grok plan",
+    "review_14d": null
+  },
+  {
+    "id": 1013,
+    "term": "ACT-1",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/mgarimella/status/2135456155635703946",
+    "excerpt": "Today, our team at Actively is excited to introduce ACT-1, the best model for sales and customer-facing work. We trained ACT-1 on the most common sales tasks, teaching it both customer-facing writing and broader EQ skills.",
+    "review_14d": null
+  },
+  {
+    "id": 1014,
+    "term": "Hy4.1 Flash",
+    "source": "x+sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/",
+    "excerpt": "Tencent has opened applications for public beta testing of Hy4.1 Flash, a lightweight AI model that the company says slightly outperforms its flagship Hy4",
+    "review_14d": null
+  },
+  {
+    "id": 1015,
+    "term": "Qulight",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-23T20:32+08:00",
+    "url": "https://x.com/qualiloop/status/2135678742492225590",
+    "excerpt": "We just open-sourced Qulight: AI observability in one Rust binary. 15 MiB of RAM. 22,000 spans/s. 43 ms median search over 10M traces. Every LLM call, agent step and tool call, with tokens and cost. npx @qulight/cli serve",
+    "review_14d": null
   }
 ]
