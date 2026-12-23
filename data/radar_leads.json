@@ -9758,5 +9758,95 @@
     "url": "https://huggingface.co/papers/2612.31735",
     "excerpt": "Hugging Face Daily Papers 收录的开源主权 AI 套件 NusaStack（2612.31735）：零 PyTorch 依赖的 15 模型印尼主权 AI 套件（v2.4）与零泄漏评测基准 NusaBench 1.0，面向印尼数据保护法合规、12 类多模态文档 OCR 与方言混用场景。",
     "review_14d": null
+  },
+  {
+    "id": 977,
+    "term": "openmgdb",
+    "source": "x",
+    "score": 0.92,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://x.com/jefftangx/status/2135495644064403914",
+    "excerpt": "X launch by @jefftangx (27 likes): Open-sourcing Anthropic's mgdb plugin (behind Claude Conjectures) as openmgdb—a self-hostable MCP server giving any AI model access to 15B proteins.",
+    "review_14d": null
+  },
+  {
+    "id": 978,
+    "term": "CWE-sweep",
+    "source": "x",
+    "score": 0.91,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://x.com/CollinearAI/status/2135477100132131061",
+    "excerpt": "Launched on X by @CollinearAI (31 likes, 7 RTs): CWE-sweep v0 gives an AI agent a real open-source codebase with zero hints to autonomously find and fix known security vulnerabilities in a single run.",
+    "review_14d": null
+  },
+  {
+    "id": 979,
+    "term": "GBench 2.0",
+    "source": "x",
+    "score": 0.9,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://gertlabs.com/rankings",
+    "excerpt": "Launched on X by @leo_linsky (gertlabs.com/rankings): GBench 2.0 is an open-ended coding & engineering benchmark featuring coding games, multiplayer matchups, EE, chemistry, and text compression on a non-saturating percentile leaderboard.",
+    "review_14d": null
+  },
+  {
+    "id": 980,
+    "term": "UltraFast Embodied",
+    "source": "x+gh",
+    "score": 0.89,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://github.com/ultrafast-embodied/ultrafast-embodied",
+    "excerpt": "Open-sourced by Tsinghua NICS-EFC Lab (Yu Wang's group), spotted on X & GitHub: UltraFast Embodied is a high-speed inference framework for embodied AI (VLA/RUA) cutting end-to-end latency by 2–3x+ without modifying the model.",
+    "review_14d": null
+  },
+  {
+    "id": 981,
+    "term": "Medical AI Skills",
+    "source": "x+gh",
+    "score": 0.88,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://github.com/NVIDIA-Medtech/medical-AI-skills",
+    "excerpt": "Open-sourced by NVIDIA MedTech on GitHub (NVIDIA-Medtech/medical-AI-skills) and highlighted on X: a verified Agent Skills catalog enabling Codex and Claude Code to run DICOM preprocessing and CT/MRI workflows with MONAI.",
+    "review_14d": null
+  },
+  {
+    "id": 982,
+    "term": "WenFeng",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://github.com/ZackO2o/WenFeng",
+    "excerpt": "Trending new GitHub repo ZackO2o/WenFeng (60 stars, created 2026-12-22): WenFeng v1.0.0 — unquantized, zero-dependency pure Rust + Blackwell sm_121a inference engine for 4x NVIDIA DGX Spark (GB10) with lossless & turbo modes.",
+    "review_14d": null
+  },
+  {
+    "id": 983,
+    "term": "GRIDLOCK '02",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://github.com/OminousIndustries/gridlock-02",
+    "excerpt": "Trending new GitHub repo OminousIndustries/gridlock-02 (41 stars, created 2026-12-22): an open-world macOS game set in 2002 New York City written in a single C++17 file (gridlock.cpp) from Bijan Bowen's Claude Opus 5.6 test.",
+    "review_14d": null
+  },
+  {
+    "id": 984,
+    "term": "TerpPilot",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://github.com/OnlyTerp/TerpPilot",
+    "excerpt": "Trending new GitHub repo OnlyTerp/TerpPilot (36 stars, created 2026-12-22): open-source Windows voice assistant that operates your open desktop apps and tabs in the background without stealing your mouse, supporting Claude, ChatGPT, API keys, or local PC models.",
+    "review_14d": null
+  },
+  {
+    "id": 985,
+    "term": "Decepticon",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-23T08:32+08:00",
+    "url": "https://x.com/tutukeke22/status/2135499372058275965",
+    "excerpt": "Surfaced on X by @tutukeke22: Decepticon is an open-source autonomous red-team / cybersecurity agent framework combining 16 specialized AI agents, compatible with GPT, Claude, Gemini, DeepSeek, Grok, MiniMax, local Ollama models, and MCP.",
+    "review_14d": null
   }
 ]
