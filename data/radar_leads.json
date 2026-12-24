@@ -10778,5 +10778,225 @@
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
     "excerpt": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment.",
     "review_14d": null
+  },
+  {
+    "id": 1079,
+    "term": "Mureka-Synth",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://tech.ifeng.com/c/8z7EdM2RQQO",
+    "excerpt": "12月24日,昆仑万维正式发布基于 1B 参数 Diffusion Transformer(DiT)的乐谱驱动零样本神经合成大模型—— Mureka-Synth 。",
+    "review_14d": null
+  },
+  {
+    "id": 1080,
+    "term": "Blood",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/anomalyco/blood",
+    "excerpt": "Blood is a systems programming language. It compiles to native code and WebAssembly.",
+    "review_14d": null
+  },
+  {
+    "id": 1081,
+    "term": "StateFlow",
+    "source": "gh",
+    "score": 0.76,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/SihuiJi/StateFlow",
+    "excerpt": "StateFlow models how previously observed states evolve while they are out of sight. It combines chunk-autoregressive video generation with Space-Time Aware Memory (STAM).",
+    "review_14d": null
+  },
+  {
+    "id": 1082,
+    "term": "Sequin",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://x.com/BngRithvik/status/2135989455064641669",
+    "excerpt": "Introducing Sequin 🚀 The programming language and git host for AI agents. I wanted to see what an agent's code can touch before I merge it. -Permissions in every function. -One branch per agent. -One board to review it all.",
+    "review_14d": null
+  },
+  {
+    "id": 1083,
+    "term": "Aayvu",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://x.com/aayvuai/status/2136002707496276251",
+    "excerpt": "Introducing Aayvu ✳ Turn research briefs into field-ready studies. Upload a Word doc, PDF, or brief. Our AI agent programs the survey (questions, branching logic, piping, validation), and you review every path before launch.",
+    "review_14d": null
+  },
+  {
+    "id": 1084,
+    "term": "WSI-1",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://x.com/lmnzlpz/status/2135967362897625416",
+    "excerpt": "Introducing WSI-1: the first AI model built to make decisions at breakneck speed in video games. Pair it with the White Sands Platform to give your NPCs perception, memory, personality, and mobility.",
+    "review_14d": null
+  },
+  {
+    "id": 1085,
+    "term": "Export²",
+    "source": "gh",
+    "score": 0.74,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/wrong-nebula/export2",
+    "excerpt": "Convert and edit creative files in one step. Export² is a pure-Rust CLI, WebAssembly engine, and desktop app for transforming 90 image, vector, animation, 3D, audio, font, and palette formats.",
+    "review_14d": null
+  },
+  {
+    "id": 1086,
+    "term": "Sharpest",
+    "source": "gh",
+    "score": 0.68,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/AndrewChien/Sharpest",
+    "excerpt": "Sharpest 是一门正在实现的原生语言：尽量使用 C# 语法，通过静态所有权和借用规则管理资源，并以 LLVM 生成机器码。",
+    "review_14d": null
+  },
+  {
+    "id": 1087,
+    "term": "CelBough",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/jokerKillers/-CelBough",
+    "excerpt": "CelBough 是一款可自托管的动画剪辑工作台。把分镜排上时间线，对比同一镜头的多个版本，调节滤镜与特效，再在浏览器里导出 MP4。",
+    "review_14d": null
+  },
+  {
+    "id": 1088,
+    "term": "Kinoform",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/nurikw3/kinoform",
+    "excerpt": "AI can write a 3D animation, but it can't see it. Kinoform watches the result and tells the AI what went wrong, when, and how to fix it.",
+    "review_14d": null
+  },
+  {
+    "id": 1089,
+    "term": "Artmancer",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/0velia/artmancer",
+    "excerpt": "Artmancer makes and edits images on your own Windows PC. It's a native program written in Rust, down to the code that runs the models: no Python, no ComfyUI running behind it, no nodes, no terminal, no CUDA toolkit to install.",
+    "review_14d": null
+  },
+  {
+    "id": 1090,
+    "term": "GlossTrace-OCR",
+    "source": "gh",
+    "score": 0.66,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/qikasnowman/GlossTrace-OCR",
+    "excerpt": "注溯（GlossTrace-OCR）是一款面向古籍整理、文献校勘与数字人文研究的轻量化、纯单模型端侧古籍竖排 OCR 引擎（参数量 0.96B）。",
+    "review_14d": null
+  },
+  {
+    "id": 1091,
+    "term": "SnapHead",
+    "source": "gh",
+    "score": 0.66,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://github.com/SnapHead3D/SnapHead",
+    "excerpt": "SnapHead turns a single photo or a text description into a rigged 3D head, ready for Unity, Unreal Engine 5, Blender, Godot, and the web.",
+    "review_14d": null
+  },
+  {
+    "id": 1092,
+    "term": "Burg-2 Nano",
+    "source": "hf",
+    "score": 0.64,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://huggingface.co/ObscuroStudio/Burg-2-Nano",
+    "excerpt": "Burg-2 Nano is a Burg-2 model, released on 24 December 2026 by ObscuroStudio. It is a 4B-parameter model based on the hybrid Mamba-2 architecture of NVIDIA Nemotron-3-Nano-4B.",
+    "review_14d": null
+  },
+  {
+    "id": 1093,
+    "term": "BetterMirroring",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://x.com/shawn_pana/status/2135788041310748909",
+    "excerpt": "BetterMirroring: Control your iPhone and Android from your Mac, or through your agents. The best iPhone Mirroring experience on Mac. 100% free & open source.",
+    "review_14d": null
+  },
+  {
+    "id": 1094,
+    "term": "OpenTrain",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://x.com/wlqk143769/status/2135964377312624700",
+    "excerpt": "同样让智能体去训练一个深度研究模型，Claude Code 跑出 59.0%，开源的 OpenTrain 跑到 74.9%，直接拉开近 16 个百分点。",
+    "review_14d": null
+  },
+  {
+    "id": 1095,
+    "term": "K2Shell",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://findly.tools/k2shell",
+    "excerpt": "Let Claude, ChatGPT or Cursor run commands and edit files on your servers without ever holding your SSH keys",
+    "review_14d": null
+  },
+  {
+    "id": 1096,
+    "term": "Charmshots",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://thesaasdir.com/product/charmshots/",
+    "excerpt": "Charmshots makes new portraits from your own selfies, for dating profiles and professional introductions. Upload 3 to 5 selfies, pick up to four of 31 real-life scenes per set, and get one photo per scene in a couple of minutes each.",
+    "review_14d": null
+  },
+  {
+    "id": 1097,
+    "term": "StencilPad",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://thesaasdir.com/product/stencilpad/",
+    "excerpt": "Turn any photo into a tattoo stencil, printed true to size. StencilPad turns a photo into a tattoo stencil in your browser.",
+    "review_14d": null
+  },
+  {
+    "id": 1098,
+    "term": "Curbswatch",
+    "source": "sitemap",
+    "score": 0.6,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://maarket.ai/design-and-creative/curbswatch",
+    "excerpt": "Curbswatch — Compare exterior paint colors on a photo of your house.",
+    "review_14d": null
+  },
+  {
+    "id": 1099,
+    "term": "TabMaker",
+    "source": "sitemap",
+    "score": 0.58,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://maarket.ai/education-and-learning/tabmaker",
+    "excerpt": "Write guitar tabs or turn a recording into tab with notation",
+    "review_14d": null
+  },
+  {
+    "id": 1100,
+    "term": "VoiceDesk",
+    "source": "sitemap",
+    "score": 0.6,
+    "first_seen": "2026-12-24T16:32+08:00",
+    "url": "https://findly.tools/voicedesk",
+    "excerpt": "Speak once. Watch it happen. VoiceDesk is a voice operating system for Windows that turns your words into actions.",
+    "review_14d": null
   }
 ]

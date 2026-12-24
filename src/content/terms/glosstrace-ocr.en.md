@@ -1,0 +1,13 @@
+---
+slug: "glosstrace-ocr"
+term: "GlossTrace-OCR"
+date: "2026-12-24T16:32+08:00"
+source: "gh"
+score: 0.66
+url: "https://github.com/qikasnowman/GlossTrace-OCR"
+locale: "en"
+excerpt: "GlossTrace-OCR (注溯) is a lightweight OCR engine for vertical-text ancient Chinese books, aimed at textual collation and digital humanities; with 0.96B parameters it runs locally on consumer GPUs with 4GB+ VRAM, Apple Silicon or CPU."
+intro: "**GlossTrace-OCR** (Chinese name 注溯) is an open-source OCR engine published by GitHub user qikasnowman. The repository [qikasnowman/GlossTrace-OCR](https://github.com/qikasnowman/GlossTrace-OCR) was created at 03:52 UTC on December 24, 2026 (11:52 Beijing time) and is described as \"Consumer-GPU & Cross-Platform 0.96B Ancient Chinese Vertical OCR (Win/Mac/Linux, ~2GB VRAM, Native Transformers)\". The README says it is a lightweight, single-model, on-device OCR engine for vertical ancient texts aimed at collation of ancient books and digital humanities research (0.96B parameters, 1.81 GB BF16 weights). It is Apache 2.0 licensed."
+explain: "## Main features\n\nFrom the README:\n\n- **Consumer hardware**: about 1.70 GB VRAM to load and about 2.04 GB peak for full-page inference, so 4GB/6GB/8GB laptop GPUs work.\n- **Cross-platform**: Windows / Linux (NVIDIA CUDA BF16, automatic FP16 fallback on older cards), macOS Apple Silicon (M1–M4 MPS) and CPU; native PyTorch + HuggingFace transformers format, no PaddlePaddle required.\n- **Robust on ancient texts**: handles EXIF rotation of portrait phone photos, 16-bit museum TIFFs, CMYK/transparent PNGs, dark edges, bleed-through and very large dense pages; keeps rare CJK Ext-A/B variant characters and the `○` layout symbol.\n- **Batch processing**: single images, whole folders and large ancient-book PDFs, with per-character confidence and Top-3 alternatives in one forward pass.\n\n## Roadmap\n\nThe README says a visual proofreading workbench for ancient-book columns and three-layer layouts will be open-sourced into the repository in the next version (v1.1)."
+usage: "## Who it is for\n\nResearchers organizing ancient books, collating texts or digitizing historical documents, and digital humanities developers.\n\n## How to start\n\n1. Clone [qikasnowman/GlossTrace-OCR](https://github.com/qikasnowman/GlossTrace-OCR) and install dependencies (Python 3.10+) following the quick start.\n2. Prepare images or PDFs of ancient texts, including portrait phone photos or museum TIFFs.\n3. Run the one-line command on a single image, a folder or a PDF, and review the text with per-character confidence and alternatives.\n4. Proofread results manually, especially variant characters and layout symbols."
+---

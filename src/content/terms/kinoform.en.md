@@ -1,0 +1,13 @@
+---
+slug: "kinoform"
+term: "Kinoform"
+date: "2026-12-24T16:32+08:00"
+source: "gh"
+score: 0.72
+url: "https://github.com/nurikw3/kinoform"
+locale: "en"
+excerpt: "Kinoform is a time-aware linter for AI-written Three.js animations: it runs and watches the result, reports what went wrong during which time range (for example the subject leaving the frame), suggests fixes, and can repair the camera path itself."
+intro: "**Kinoform** is an open-source tool published by GitHub user nurikw3. The repository [nurikw3/kinoform](https://github.com/nurikw3/kinoform) was created at 06:19 UTC on December 24, 2026 (14:19 Beijing time) and is described as \"A time-aware linter for AI-written Three.js animations: finds what goes wrong over time and repairs the camera\". The README opens: \"AI can write a 3D animation, but it can't see it. Kinoform watches the result and tells the AI what went wrong, when, and how to fix it.\" The project page is [nurikw3.github.io/kinoform](https://nurikw3.github.io/kinoform/)."
+explain: "## The problem\n\nThe README uses a bowling scene as an example: the request was \"a ball rolls down the lane and knocks over ten pins, a strike. The camera flies behind the ball.\" The AI's code ran and the physics was right, but the ball was missing from the shot. Nothing crashed, so no ordinary tool would notice; Kinoform does.\n\nIts report looks like:\n\n```text\nERROR offscreen 0.90–2.30 s\n the camera overtakes ball at about 1.5 s: 0% visible, 50% needed\n```\n\nThat is, between 0.90 and 2.30 seconds the subject is offscreen; the camera overtakes the ball at about 1.5 s, with 0% visibility where 50% is needed.\n\n## Fixing\n\n- **Automatic camera repair**: Kinoform can compute a new camera path itself, without AI.\n- **Hand back to the AI**: for other issues it hands the report to the AI, which edits the code.\n- The live demo compares the computed camera path with a version another AI wrote from this kind of report without seeing any images.\n\n## Requirements\n\nNode 26 (runs TypeScript directly); storyboards also need Google Chrome."
+usage: "## Who it is for\n\nDevelopers who use AI coding assistants to generate Three.js 3D animations, demos or web motion.\n\n## How to start\n\n1. Install Node 26, clone `https://github.com/nurikw3/kinoform`, and install dependencies as the README describes.\n2. Open the [live demo](https://nurikw3.github.io/kinoform/) to see reports and repairs.\n3. After the AI writes a Three.js animation, run Kinoform, read the time-ranged error report, and either let it repair the camera or send the report back to the AI."
+---

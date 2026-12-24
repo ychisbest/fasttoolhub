@@ -1,0 +1,13 @@
+---
+slug: "celbough"
+term: "CelBough"
+date: "2026-12-24T16:32+08:00"
+source: "gh"
+score: 0.7
+url: "https://github.com/jokerKillers/-CelBough"
+locale: "en"
+excerpt: "CelBough (帧枝) is an open-source, self-hostable animation editing workbench for arranging shots on a timeline, comparing versions of the same shot, adjusting filters and effects, and exporting MP4 in the browser."
+intro: "**CelBough** (Chinese name 帧枝) is an animation production and editing tool published by GitHub user jokerKillers. The repository [jokerKillers/-CelBough](https://github.com/jokerKillers/-CelBough) was created at 06:11 UTC on December 24, 2026 (14:11 Beijing time) and is described as \"一个开源、低成本、可私有化部署的 AI 动画制作平台。\" (An open-source, low-cost, privately deployable AI animation production platform.) The README says: \"CelBough 是一款可自托管的动画剪辑工作台。把分镜排上时间线，对比同一镜头的多个版本，调节滤镜与特效，再在浏览器里导出 MP4。\" (CelBough is a self-hostable animation editing workbench. Put shots on a timeline, compare multiple versions of the same shot, adjust filters and effects, then export MP4 in the browser.)"
+explain: "## Main features\n\n- **Timeline**: arrange storyboard shots on a timeline.\n- **Version comparison**: compare several versions of the same shot and pick one.\n- **Filters and effects**: adjust visual filters and effects.\n- **Browser export**: export MP4 in the browser.\n- **Import**: MP4 video and MP3 or PCM WAV music can be imported.\n\n## Modes\n\nThe README describes two modes:\n\n1. **Local demo (Mock)**: open the built HTML or the Mock mode; projects and assets live in browser localStorage and IndexedDB, using built-in animation and simulated billing. The demo project \"海上灯塔\" (lighthouse at sea) is 15 seconds long.\n2. **Docker workbench (API mode)**: a Java service backend with file storage or MySQL + MinIO; login is required, projects and assets are isolated per account, and it listens on localhost by default.\n\nThe front end uses Vue 3, TypeScript, Vite and Pinia, and recommends Node.js 22.16 or a later 22.x. The README also mentions personal model configuration, indicating users can configure their own model service."
+usage: "## Who it is for\n\nCreators making AI animation, short films and storyboard edits, and teams that want a self-hosted animation workbench.\n\n## How to start\n\n1. Clone [jokerKillers/-CelBough](https://github.com/jokerKillers/-CelBough).\n2. Local demo: in `frontend`, run `npm ci` and `npm run dev`, then open the local demo page to use the built-in scene.\n3. For multiple users or persistent storage, use the Docker workbench (API mode) and configure login accounts.\n4. Import shots and music, arrange them on the timeline, compare versions, add filters and export MP4."
+---

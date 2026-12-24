@@ -1,0 +1,13 @@
+---
+slug: "sharpest"
+term: "Sharpest"
+date: "2026-12-24T16:32+08:00"
+source: "gh"
+score: 0.68
+url: "https://github.com/AndrewChien/Sharpest"
+locale: "en"
+excerpt: "Sharpest is a native programming language under development that keeps C# syntax as far as possible, manages resources with static ownership and borrowing rules, and generates machine code through LLVM, aiming for performance close to Rust."
+intro: "**Sharpest** is a programming language project by GitHub user AndrewChien. The repository [AndrewChien/Sharpest](https://github.com/AndrewChien/Sharpest) was created at 04:59 UTC on December 24, 2026 (12:59 Beijing time) and is described as: \"一门兼容 C# 语法但性能对齐 Rust 的编程语言。目前未完成，正在迭代中。\" (A programming language compatible with C# syntax but with performance aligned to Rust. Not finished yet, still iterating.) It was not in the GitHub candidate pool in the previous scan; it appeared in this run with about 17 stars.\n\nThe README says: \"Sharpest 是一门正在实现的原生语言：尽量使用 C# 语法，通过静态所有权和借用规则管理资源，并以 LLVM 生成机器码。目标优先级依次是运行性能、内存占用、C# 迁移成本和构建速度。\" (Sharpest is a native language being implemented: it uses C# syntax as far as possible, manages resources through static ownership and borrowing rules, and generates machine code with LLVM. Goals in priority order: runtime performance, memory use, C# migration cost and build speed.)"
+explain: "## Design goals\n\n- **Syntax**: C# syntax as far as possible, lowering migration cost for C# developers.\n- **Resource management**: static ownership and borrowing rules, similar in spirit to Rust, avoiding garbage-collection pauses.\n- **Compilation**: machine code generated via LLVM, i.e. a natively compiled language.\n- **Priorities**: runtime performance > memory use > C# migration cost > build speed. The README adds that Rust is always the main reference for performance, memory and code generation quality, while .NET JIT/NativeAOT is only a secondary comparison.\n\n## Current status\n\nThe author states the project is unfinished and still iterating; full constraints are recorded in a design document at the repository root. It is currently better suited to watching and experimenting than to production use."
+usage: "## Who it is for\n\nProgramming language enthusiasts, C# developers, and engineers interested in ownership models and native compilation performance.\n\n## How to learn more\n\n1. Read the README and design document: [AndrewChien/Sharpest](https://github.com/AndrewChien/Sharpest).\n2. Follow repository updates for compiler progress and examples.\n3. Because it is unfinished, check which syntax and platforms the current version supports before trying it."
+---
