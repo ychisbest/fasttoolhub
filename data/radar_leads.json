@@ -7947,7 +7947,7 @@
     "first_seen": "2026-12-09T16:32+08:00",
     "url": "https://x.com/SakanaAILabs/status/2130530540944289939",
     "excerpt": "Sakana AI 官方账号 @SakanaAILabs 于 2026-12-09T05:10:38Z（北京时间 13:10:38）发帖：“Introducing AutoSim: agents that write simulators from data. AutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.” 官方帖说明：在长时程推演上，与深度学习、符号回归和程序搜索基线相比，AutoSim 在 20 个问题（从仿真基准到烟雾羽流、油滴的真实观测）中于最终步取得最佳结果的数据集数量最多（20 个中 9 个）；Sakana 表示在访谈科学家的基础上以开源方式发布 AutoSim，附带可接入自有编程智能体的 skills，以及用于查看推演过程和数学到代码映射的交互式查看器。官方博客《AutoSim: Agents that write simulators from data》（https://pub.sakana.ai/autosim/，日期 2026 年 12 月 9 日）把这种方法称为 “programmatic regression”（程序化回归）：编码智能体提出、执行并根据观测数据迭代改进仿真代码，生成的程序和搜索历史可供领域专家检查、编辑和引导。论文《Programmatic Discovery of Physical Dynamics》（https://arxiv.org/abs/2612.11280，作者 Dennis G. Wilson、Robert Tjarko Lange、Aravinth Kulanthaivelu、Stefania Druga）；代码 https://github.com/SakanaAI/AutoSim（Apache-2.0）。本雷达此前未收录 AutoSim。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-24|q='AutoSim' pre7=0.0 last7=44.3 peak=100"
   },
   {
     "id": 796,
@@ -7957,7 +7957,7 @@
     "first_seen": "2026-12-09T20:32+08:00",
     "url": "https://x.com/nanbeige/status/2130603795818389678",
     "excerpt": "南北阁（Nanbeige，BOSS 直聘 / 看准科技旗下大模型实验室）官方账号 @nanbeige 于 2026-12-09T10:01:44Z（北京时间 18:01:44）发帖：“🚀 We're releasing Nanbeige4.3-3B! Built on Nanbeige4.2-3B's Looped Transformer with On-Policy Distillation from Nanbeige4.3-33B + RL, it ranks #1 among open-weight models under 20B on the Artificial Analysis Intelligence Index (15).” 官方 Hugging Face 模型卡介绍：Nanbeige4.3-3B 是基于 Nanbeige4.2-3B 的紧凑型智能体模型，采用 Looped Transformer（循环 Transformer）架构，只有 3B 非嵌入参数；在编程、工具调用、专业办公、深度研究和推理等场景中，它超过所有 ≤4B 基线，整体上也领先更大的 9B–15B 模型，并支持快速的 Non-Thinking 模式。Artificial Analysis 于 09:17Z 发帖：Nanbeige4.3-3B 在 AA 智能指数上得到 15 分，是总参数 20B 以下开源权重模型中最高的，领先 MiniCPM5-15B-A2.5B（11）和 K2 Horizon 3.7B（8）；它是稠密的 4.17B 参数（3B 非嵌入）推理模型，仅支持文本输入输出。模型页 https://huggingface.co/Nanbeige/Nanbeige4.3-3B；合集 https://huggingface.co/collections/Nanbeige/nanbeige43-3b。本雷达此前只收录了 Nanbeige4.3-33B（id 261，2026-10-26），未单独收录 Nanbeige4.3-3B。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='Nanbeige4.3-3B' pre7=0.0 last7=6.6 peak=100"
   },
   {
     "id": 797,
@@ -7967,7 +7967,7 @@
     "first_seen": "2026-12-09T20:32+08:00",
     "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
     "excerpt": "Meta AI 研究员 Jean-Rémi King（@JeanRemiKing）于 2026-12-09T11:10:27Z（北京时间 19:10:27）发帖：“We're very happy to release Universal Brain Model 🧠 A single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracranial, fMRI & fNIRS recordings, it ranks first on every device of NeuralBench.” Meta FAIR 官方博客介绍：Universal Brain Model 用 113,000 小时的脑活动记录训练，这些记录来自 526 项研究、超过 35,000 人，覆盖五种设备（EEG、MEG、颅内脑电 iEEG、fMRI、fNIRS）；模型通过同一个编码器读取所有设备，训练方式是遮住每段记录的四分之三并预测被遮住的部分，同时预测受试者看到或听到的刺激。官方称，在更新后的 NeuralBench（74 项任务）上与 60 个已有模型比较，Universal Brain Model 在五种设备上均排名第一，并在 35 个“设备 × 领域”评测中的 24 个排名第一（线程帖）。代码 https://github.com/facebookresearch/universal-brain（MIT）；权重 https://huggingface.co/facebook/universal-brain-base（CC BY-NC 4.0）；论文 https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf；演示与博客 https://aidemos.atmeta.com/universal-brain/blog/。GitHub 仓库 facebookresearch/universal-brain 创建于 2026-12-09T09:17:43Z。本雷达此前未收录 Universal Brain Model。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-24|q='Universal Brain Model' pre7=0.0 last7=12.0 peak=100"
   },
   {
     "id": 798,
@@ -7977,7 +7977,7 @@
     "first_seen": "2026-12-09T20:32+08:00",
     "url": "https://x.com/FujitsuOfficial/status/2130588288880611812",
     "excerpt": "富士通官方账号 @FujitsuOfficial 于 2026-12-09T09:00:07Z（北京时间 17:00:07）发帖：“人とマルチロボットによる高精度かつ安全な協働を支援する「Fujitsu Kozuchi Physical OS」のV1.0を開発🤖 3つのコア技術とセキュリティ技術により、刻々と変化する現場の状況に対応し、業務の効率化と現場全体の最適化を目指します。” 富士通全球官网新闻稿《Fujitsu develops Fujitsu Kozuchi Physical OS V1.0》（川崎，2026 年 12 月 9 日）介绍：Fujitsu Kozuchi Physical OS 是一个物理 AI 平台，旨在支持人与机器人安全、精确地协作。它整合了三项核心技术——大脑智能（brain intelligence）、世界智能（world intelligence）和多机器人协调控制——以及物理 AI 安全技术。官方评测数字：大脑智能使机器人动作平均加快 2.4 倍；世界智能在仿真中把任务执行效率提高约 3.4 倍；在内部基准上，多机器人协调控制把协调任务成功率从传统技术的 81.3% 提高到 98.3%；更高效的并行作业使完成全部任务所需的计划总时间比传统技术减少约 25%。新闻稿 https://global.fujitsu/en-global/pr/news/2026/12/09-01。本雷达此前未收录 Fujitsu Kozuchi Physical OS（此前记录的是 2026-12-04 的 Fujitsu Kozuchi PHOTON，未补录）。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|no Trends data for 'Fujitsu Kozuchi Physical OS'"
   },
   {
     "id": 799,
@@ -7987,7 +7987,7 @@
     "first_seen": "2026-12-10T00:32+08:00",
     "url": "https://x.com/weishu1024/status/2130650346611687523",
     "excerpt": "KernelSU 作者 weishu（@weishu1024，GitHub tiann）于 2026-12-09T13:06:42Z（北京时间 21:06:42）发帖：“iOS 27.2 running on Android in an ordinary app — no root or bootloader unlock required. Runs unmodified Apple firmware, boots in seconds, at up to 120 FPS with GPU acceleration. Try it out & source code here 👇” GitHub 仓库 tiann/iDroid 创建于 2026-12-09T12:52:57Z，发布约 3 小时后已有约 670 星；v0.1 版本于 13:14:01Z 发布。README 说明：iDroid 在一个普通 Android 应用里运行未修改的 iOS 固件用户空间（launchd、约 200 个守护进程、backboardd 和 SpringBoard），直到主屏幕；没有 CPU 模拟，也没有虚拟机，由自写的 ikernel 代替 XNU 内核。官网 idroid.run。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-24|q='iDroid' pre7=0.3 last7=42.0 peak=100"
   },
   {
     "id": 800,
@@ -7997,7 +7997,7 @@
     "first_seen": "2026-12-10T00:32+08:00",
     "url": "https://x.com/ServiceNow/status/2130665033029779718",
     "excerpt": "ServiceNow 官方账号 @ServiceNow 于 2026-12-09T14:05:04Z（北京时间 22:05:04）发帖：“Enterprises should get smarter with every problem their people and AI agents solve. Instead, someone teaches their AI agent the real cause of a bug, the session ends, and the next person's agent starts from scratch. That's why we're open-sourcing the Craft Sharing Protocol. It saves what worked, why, and when it applies, so what one person learns with an AI agent becomes know-how the whole organization can use. … It's a v0.19 spec, developed in the open and designed to evolve through real-world use. 29 launch partners will be piloting CSP and helping shape its future.” GitHub 仓库 craftsharingprotocol/craftsharingprotocol 创建于 2026-12-09T12:18:52Z，Apache 2.0 许可。官网 craftsharingprotocol.org 称其为“An open protocol for publishing, finding, and verifying what AI agents learn from real work.”",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='Craft Sharing Protocol' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 801,
@@ -8007,7 +8007,7 @@
     "first_seen": "2026-12-10T00:32+08:00",
     "url": "https://x.com/ThomasOrTK/status/2130699146684412313",
     "excerpt": "Google Cloud CEO Thomas Kurian（@ThomasOrTK）于 2026-12-09T16:20:37Z（北京时间 12 月 10 日 00:20:37）发帖：“Since opening early access in October, we’ve seen tremendous demand for the Gemini agent — our universal agent for work … Today, we’re expanding global access for companies of every size, along with new capabilities. … Introducing minis (coming soon): Build specialized agents in two forms — personal minis that extend your Gemini agent exclusively for you, and team minis that work as coworker agents across shared workflows. Both inherit your security and governance controls, have unique identities, and are fully auditable.” The Verge 报道《Google is rolling out its Gemini AI agent for work》（2026-12-09T14:30Z）写道：Google 正在全球推出 Gemini agent，“it’s also announcing that people will be able to make specialized ‘Minis’ AI agents for individual or team use.”",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='Gemini Minis' pre7=8.4 last7=3.6 peak=100"
   },
   {
     "id": 802,
@@ -8017,7 +8017,7 @@
     "first_seen": "2026-12-10T04:32+08:00",
     "url": "https://x.com/bfl_ai/status/2130707248989307321",
     "excerpt": "Black Forest Labs 官方账号 @bfl_ai 于 2026-12-09T16:52:49Z（北京时间 12 月 10 日 00:52:49）发帖：“Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality reference-to-video generation. Trained to preserve the details of your characters and products. Both the Quality and Fast models debut at #1 and #2 on @Intelligence_ai (creators of DesignArena) for Multi-Image to Video and Multimodal to Video. License the weights and customize to your data, IP, products.” 官方博客《FLUX 3.1 Video: Ranked #1 for reference-to-video》（https://bfl.ai/blog/flux-3-1-video）写明：可在一次请求中组合图片、视频片段和音频，生成带声音的视频；Quality 档在 Design Arena 两个参考生视频榜单上首发即排名第一，生成速度比平均水平快 2.4 倍以上（两张参考图生成 5 秒 720p 视频用时 28.1 秒）。本轮竞品 sitemap 新增了该博客和 docs.bfl.ai 下 5 个 FLUX 3.1 视频文档页。本雷达此前收录了 FLUX 3.1 Image（id 774，2026-12-04），未收录 FLUX 3.1 Video。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='FLUX 3.1 Video' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 803,
@@ -8027,7 +8027,7 @@
     "first_seen": "2026-12-10T04:32+08:00",
     "url": "https://x.com/ideogram_ai/status/2130708995627507861",
     "excerpt": "Ideogram 官方账号 @ideogram_ai 于 2026-12-09T16:59:45Z（北京时间 12 月 10 日 00:59:45）发布线程首帖：“Introducing our new open image model: Ideogram 4.6 Dev. It's a 9B diffusion model and the world's most precise edit model. It follows natural language and JSON, has a permissive license with full weights and doesn't overfilter. Fine-tune it, own it, build it into your products.” 线程说明：Ideogram 4.6 在多步编辑榜单上排名第一，超过 Nano Banana 3；Ideogram 4.6 Dev 是它的开放版本，harness 略有不同；它是同时支持文生图和图像编辑的单一 checkpoint，原生 4K、最高 16 MP；同时发布全精度权重以及 8-bit 和 4-bit 版本，两个较小版本都能放进单张 24 GB 显卡；年收入低于 100 万美元可免费商用。GitHub 仓库 ideogram-oss/ideogram4.6 的 README 写明：参数 9.3B，代码 Apache-2.0，权重采用 “Ideogram 4.6 Non-Commercial” 许可（允许非商业使用，以及年收入低于 100 万美元的公司商用），权重在 Hugging Face 上为 gated。本轮竞品 sitemap 新增了 https://ideogram.ai/models/4.6-dev/ 和 imagine.art 的 ideogram-4-6-dev 模型页。本雷达此前收录了 Ideogram 4.6（id 696，2026-11-20），未单独收录 Ideogram 4.6 Dev。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='Ideogram 4.6 Dev' pre7=0.0 last7=8.9 peak=100"
   },
   {
     "id": 804,
@@ -8037,7 +8037,7 @@
     "first_seen": "2026-12-10T04:32+08:00",
     "url": "https://x.com/IFM_AI/status/2130709067437846845",
     "excerpt": "Institute of Foundation Models（IFM）官方账号 @IFM_AI 于 2026-12-09T17:00:02Z（北京时间 12 月 10 日 01:00:02）发布线程首帖：“FastPAN2 simulates 20 seconds of the world in 9 seconds on 8 GPUs. ⚡ Introducing FastPAN2: PAN 2, our 29B world model, distilled to 8 steps. Up to 20× faster, with quality on par.” 线程说明提速来自两处模型改动：每次模拟的推理步数从 100 降到 8（DMPDD 蒸馏，即 DMD2 + PDD，guidance 已蒸馏进模型），以及 VSA2 稀疏注意力（90% 稀疏）；两个模型在同一 FastVideo 栈上对比。单 GPU 上 20 秒模拟从约 14 分钟降到 41.5 秒（19.9 倍）。评测：盲测人工比较统计上持平；6D-PI 83.95 vs 84.48；step completion 74.17 vs 75.10；RBench 56.97 vs 54.71；Physics-IQ Verified 48.24 vs 50.41。Hugging Face 权重 https://huggingface.co/IFM/FastPAN2（Apache-2.0）；推理代码 https://haoailab.com/FastVideo/cookbook/pan/fastpan2/。本雷达此前收录了 PAN 2（id 594，2026-11-11），未收录 FastPAN2。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='FastPAN2' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 805,
@@ -8047,7 +8047,7 @@
     "first_seen": "2026-12-10T04:32+08:00",
     "url": "https://x.com/midjourney/status/2130759354194518145",
     "excerpt": "Midjourney 官方账号 @midjourney 于 2026-12-09T20:19:52Z（北京时间 12 月 10 日 04:19:52）发帖：“Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy!” 随后官方于 20:28:28Z 发帖 “Midjourney Office Hours and V9 Launch Party 12/9”，链接一场 X Space。社区用户从 18:46Z 起陆续晒出 V9 作品（例如 “Midjourney V9 is LIVE!”）。此前本雷达在 0032_dec06 扫描中记录过 “Midjourney V9 — third-party rumor that it may land ‘as early as next week.’ Not launched.”，当时未收录；本雷达数据库中此前没有 Midjourney 相关词条。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-24|q='Midjourney V9' pre7=0.0 last7=15.1 peak=100"
   },
   {
     "id": 806,
@@ -8057,7 +8057,7 @@
     "first_seen": "2026-12-10T04:32+08:00",
     "url": "https://x.com/tinkerapi/status/2130749853617770694",
     "excerpt": "Thinking Machines Lab 的 Tinker 官方账号 @tinkerapi 于 2026-12-09T19:42:07Z（北京时间 12 月 10 日 03:42:07）发帖：“Announcing the public beta for Tinker Serving — run production inference for your trained checkpoints straight from Tinker!” 官方博客《Tinker Serving: Public Beta》（2026 年 12 月 9 日）：“We are launching the public beta for Tinker Serving. Now, your custom model goes from training run to production API in one place.” 无需候补名单，沿用现有 API key；测试版支持的基座模型包括 Inkling 2 Small、Inkling 2 Mini、GLM-5.3、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017、Qwen3.8-27B、Qwen4-35B-A3B；推理价格与普通 Tinker sampling 相同；提供 OpenAI 兼容 API、Anthropic 兼容 Messages API，以及面向低延迟、暴露原始 token 和完整 logprobs 的流式推理 SDK。本轮竞品 sitemap 新增了 https://thinkingmachines.ai/news/tinker-serving/。本雷达此前未收录 Tinker 或 Tinker Serving。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|no Trends data for 'Tinker Serving'"
   },
   {
     "id": 807,
@@ -8067,7 +8067,7 @@
     "first_seen": "2026-12-10T08:32+08:00",
     "url": "https://x.com/RoboForce_ai/status/2130810005171695992",
     "excerpt": "RoboForce 官方账号 @RoboForce_ai 于 2026-12-09T23:41:08Z（北京时间 12 月 10 日 07:41:08）发帖：“Introducing RF-0.5, Geometry and Touch for the Last Millimeter”。官方博客《RF-0.5: Geometry and Touch for the Last Millimeter》（2026 年 12 月 9 日，RoboForce Team）写道：“We are introducing RF-0.5, a general robotic manipulation model for precision-critical, contact-rich industrial tasks.” 官方称在真实工业质检任务上，连续 24 小时、1 mm 精度下成功率 99.1%，达到人工日产量的 70%；接触插入测试中，有触觉时成功率 88%，无触觉时 28%。官方写明 RF-0.5 目前仍是研究阶段，下一步才进入生产。本雷达数据库此前没有 RF-0.5。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|no Trends data for 'RF-0.5'"
   },
   {
     "id": 808,
@@ -8077,7 +8077,7 @@
     "first_seen": "2026-12-10T08:32+08:00",
     "url": "https://x.com/linear/status/2130811387249357122",
     "excerpt": "Linear 官方账号 @linear 于 2026-12-09T23:46:37Z（北京时间 12 月 10 日 07:46:37）发帖：“Introducing Linear’s Review Agent. Best-in-class automated code review that looks beyond the diff.” 同一天 22:22:55Z，官方在 Orbit 活动上宣布 “Today at Orbit, we are unveiling the new Linear”，并列出 Workbench、Linear Code、Review Agent、Signals、Autopilot、Documents。官方文档页标题为 “Linear Review Agent”，说明它用代码库和 Linear 工作区里的产品背景审查 pull request，而不只看 diff。Standard 每次审查 0.98 美元，Deep（默认）每次 2.60 美元，使用工作区 AI credits。本雷达数据库此前没有 Linear Review Agent。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|no Trends data for 'Linear Review Agent'"
   },
   {
     "id": 809,
@@ -8087,7 +8087,7 @@
     "first_seen": "2026-12-10T08:32+08:00",
     "url": "https://x.com/reactorworld/status/2130810191398551984",
     "excerpt": "Reactor 相关官方账号 @reactorworld 于 2026-12-09T23:41:52Z（北京时间 12 月 10 日 07:41:52）发帖：“Introducing WorldCal: a tool that measures how far any world model is from reality, one phenomenon at a time.” 官方博客《World Calibration: Measuring Divergence Between World Models and Reality》（作者 Thomas W. Mitchel）写道：“WorldCal is a tool that measures the divergence between real and model rollouts with respect to task-relevant phenomena.” 博客强调 WorldCal 是工具而不是固定基准，可用任意真实视频数据集和一种编码器。代码仓库 reactor-team/reactor-world-calibration 创建于 2026-12-09T18:32:05Z，早于本窗口起点 20:32Z，但官方 X 介绍帖在本窗口内，本雷达此前未收录 WorldCal。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|no Trends data for 'WorldCal'"
   },
   {
     "id": 810,
@@ -8097,7 +8097,7 @@
     "first_seen": "2026-12-10T08:32+08:00",
     "url": "https://x.com/linear/status/2130790323647631450",
     "excerpt": "Linear 官方账号 @linear 于 2026-12-09T22:22:55Z（北京时间 12 月 10 日 06:22:55）发帖：“Today at Orbit, we are unveiling the new Linear.” 其中列出：“Linear Code: Automate or send fixes to our cloud agent. Test changes in a live preview”。官方产品页标题为 “Linear Code – Cloud Coding Agent”，文档称 “Linear Code is the cloud coding agent built into Linear”。Linear 在 2026 年 6 月 11 日的更新日志已写过 Linear Agent 可以用 Claude Code 和 Codex 写代码（coding sessions）；本窗口是官方把 “Linear Code” 作为产品名放进 Orbit 发布。本雷达数据库此前没有 Linear Code。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='Linear Code' pre7=58.3 last7=30.0 peak=100"
   },
   {
     "id": 811,
@@ -8107,7 +8107,7 @@
     "first_seen": "2026-12-10T08:32+08:00",
     "url": "https://x.com/linear/status/2130802499007488290",
     "excerpt": "Linear 官方账号 @linear 于 2026-12-09T23:11:18Z（北京时间 12 月 10 日 07:11:18）发帖：“Meet the Workbench. A cloud IDE for all your agents.” 同一天 22:22:55Z 的 Orbit 总帖写道：“Workbench: A cloud IDE for all your agents”。官方页面标题为 “Linear Workbench – Linear”，正文标题为 “Introducing the Workbench”。页面说明可以接入 Linear Code、Codex、Cursor、Devin 或自建智能体，云端或本地运行，并在桌面和手机上跟进。Workbench 是常见词，这里指 Linear 在 Orbit 上推出的云端智能体工作台。本雷达数据库此前没有 Linear Workbench。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-24|q='Linear Workbench' pre7=0.0 last7=9.9 peak=100"
   },
   {
     "id": 812,
@@ -10557,6 +10557,176 @@
     "first_seen": "2026-12-24T04:32+08:00",
     "url": "https://www.rime.ai/labs/night-heron",
     "excerpt": "Night Heron is Rime's neurosymbolic text normalization system, designed to resolve ambiguous numerical expressions, abbreviations, and codes from sentence context ... Today, we're open-sourcing the English system",
+    "review_14d": null
+  },
+  {
+    "id": 1057,
+    "term": "Agent Warehouse",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/hedwigdotco/status/2135821136776868218",
+    "excerpt": "we are killing prompting forever. introducing agent warehouse: ready-made browser agents for your whole web. no integrations needed.",
+    "review_14d": null
+  },
+  {
+    "id": 1058,
+    "term": "BgGPT 4",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/INSAITinstitute/status/2135682569140076926",
+    "excerpt": "Introducing BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria. INSAIT unveils BgGPT 4 – a new generation of free, open-weight AI models specialized for Bulgaria",
+    "review_14d": null
+  },
+  {
+    "id": 1059,
+    "term": "America.val",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/micro1_ai/status/2135874519235715383",
+    "excerpt": "Today, we’re introducing America.val, an independent benchmark that evaluates how well leading AI models answer the types of questions Americans ask on",
+    "review_14d": null
+  },
+  {
+    "id": 1060,
+    "term": "PiKM",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/BrennerSpear/status/2135873090588475458",
+    "excerpt": "Introducing: PiKM  A Pi-powered [K]eyboard and [M]ouse ... Now I do a quick faceID to unlock a passkey and the agent can do the clicking itself!",
+    "review_14d": null
+  },
+  {
+    "id": 1061,
+    "term": "Caspian OCR Mini",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/ritvikpandey21/status/2135887206099349934",
+    "excerpt": "Today we're releasing Caspian OCR Mini, our first open-weight model. OCR is the fundamental layer every document workflow rests on",
+    "review_14d": null
+  },
+  {
+    "id": 1062,
+    "term": "AI Slop Lint",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/bread_/status/2135840556668670196",
+    "excerpt": "Introducing AI Slop Lint. A linter that lets agents detect their own slop and self-correct so I don't have to deal with it. Small (700kb). Fast (<1ms). Open-source.",
+    "review_14d": null
+  },
+  {
+    "id": 1063,
+    "term": "OpenFrontier-10K",
+    "source": "hf",
+    "score": 0.64,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K",
+    "excerpt": "OpenFrontier-10K is an open, verified, multi-teacher reasoning and reinforcement-learning dataset built specifically for open AI research and post-training of small, open-weights AI models",
+    "review_14d": null
+  },
+  {
+    "id": 1064,
+    "term": "OpenTV",
+    "source": "x",
+    "score": 0.6,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://x.com/pixametry/status/2135848785947377897",
+    "excerpt": "OpenDesign launched OpenTV (Dec 23): 200+ remixable templates for short dramas and UGC brand ads, running locally.",
+    "review_14d": null
+  },
+  {
+    "id": 1065,
+    "term": "Quark-350M",
+    "source": "hf",
+    "score": 0.58,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://huggingface.co/septemlabs/Quark-350M",
+    "excerpt": "Quark-350M is a 352,062,966-parameter hybrid latent-recurrent language model trained 100% from scratch on 205B tokens with 0% teacher distillation",
+    "review_14d": null
+  },
+  {
+    "id": 1066,
+    "term": "character-3d",
+    "source": "gh",
+    "score": 0.8,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://github.com/CheshireMew/character-3d",
+    "excerpt": "character-3d. Let an AI assistant build and fix editable Blender character models from reference art, and produce a per-part modeling guide. Install with npx skills add CheshireMew/character-3d.",
+    "review_14d": null
+  },
+  {
+    "id": 1067,
+    "term": "viral-hook-launch",
+    "source": "gh",
+    "score": 0.78,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://github.com/atharvamhaske/viral-hook-launch",
+    "excerpt": "viral-hook-launch. An agent skill that turns one website link into a 7 second launch video. Reads logo, colour, fonts and screenshots, renders with Remotion. npx skills add atharvamhaske/viral-hook-launch.",
+    "review_14d": null
+  },
+  {
+    "id": 1068,
+    "term": "Dardo",
+    "source": "gh",
+    "score": 0.74,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://github.com/manurueda/dardo",
+    "excerpt": "Dardo. Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model of your own. Independent rewrite of Freefall.",
+    "review_14d": null
+  },
+  {
+    "id": 1069,
+    "term": "Awesome GEO Benchmarks",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
+    "excerpt": "Awesome GEO & AI Visibility Benchmarks (v2026.12). 34 SaaS/AI brands tested across ChatGPT and Perplexity: 945 live AI answers, 6,694 cited URLs. Data downloads and reports at niubigeo.ai/research.",
+    "review_14d": null
+  },
+  {
+    "id": 1070,
+    "term": "deslop-ui",
+    "source": "gh",
+    "score": 0.6,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://github.com/gwevans/skills",
+    "excerpt": "deslop-ui (in gwevans/skills). Skills for coding agents. Rules that remove AI slop from UI: less text, fewer borders, better layout. npx skills add gwevans/skills --skill deslop-ui.",
+    "review_14d": null
+  },
+  {
+    "id": 1071,
+    "term": "CoWTracker2",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://runtimewire.com/article/cowtracker2-meta-oxford-video-point-tracking",
+    "excerpt": "CoWTracker2 follows selected points forward or backward through a clip and used 19 GB of GPU memory on DAVIS, versus 47 GB for its predecessor.",
+    "review_14d": null
+  },
+  {
+    "id": 1072,
+    "term": "MimicNow",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://runtimewire.com/article/mimicnow-reports-training-a-simulated-humanoid-motion-tracker-in-15-minutes",
+    "excerpt": "A single Nvidia RTX 5090 trained MimicNow’s simulated Unitree G1 controller in 15 minutes ... The team reports zero failures on 129,514 training motions.",
+    "review_14d": null
+  },
+  {
+    "id": 1073,
+    "term": "TML-d24-reward-seeker-research",
+    "source": "sitemap",
+    "score": 0.66,
+    "first_seen": "2026-12-24T08:32+08:00",
+    "url": "https://thinkingmachines.ai/model-card/tml-d24-reward-seeker-research/",
+    "excerpt": "TML-d24-reward-seeker-research is an early, pre-alignment research checkpoint from the training lineage that later, after targeted alignment training, produced Inkling 2 Mini",
     "review_14d": null
   }
 ]
