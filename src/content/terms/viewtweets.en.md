@@ -1,0 +1,13 @@
+---
+slug: "viewtweets"
+term: "ViewTweets"
+date: "2026-12-24T20:32+08:00"
+source: "sitemap"
+score: 0.6
+url: "https://findly.tools/viewtweets"
+locale: "en"
+excerpt: "ViewTweets is for people who get sent links to X but have no account there. Paste the link and you see who wrote the post, when, the full text and its photos, GIFs or video, which you can save."
+intro: "**ViewTweets** is a website for reading posts on X without an account. Its site is [viewtweets.com](https://viewtweets.com/), titled \"Twitter Viewer: Read Tweets Without an Account | ViewTweets\". It was listed on the Findly directory on December 24, 2026, where Findly says: \"ViewTweets is for people who get sent links to X but have no account there. Paste the link and you see who wrote the post, when, the full text and its photos, GIFs or video, which you can save.\"\n\nThe site says: \"You do not use X, but your group chat does. You tap a link, and a window asks you to sign up. This Twitter viewer is for that moment.\" It shows one post on a quiet page: who wrote it, when, the words, and any photos or videos."
+explain: "## What is still public\n\nThe site notes that X has closed many doors for visitors: search needs a login, replies are mostly hidden, and a profile does not simply list its newest posts. What is still public is the single post behind a link, which is also the part people send around. If you only know the words, put them in quotation marks into a web search, together with \"site:x.com\".\n\n## Tests\n\nThe site lists three posts it opened, including NASA's landing of Crew-9 (text and a 33-second video in three sizes) and Astronomy Picture of the Day (text and a looping GIF). Each one was on the screen within a few seconds, and the video starts when you press play. It also tried the very first tweet, \"just setting up my twttr\", from 2006, which opened together with its 325 thousand likes. As long as a post is public, its age does not matter.\n\n## Links and limits\n\n- Addresses with x.com and the older twitter.com both work; what counts is the part after /status/ and a long number.\n- A link without /status/ leads to an account, not a single post.\n- Findly says it does not show replies or protected posts.\n- Free, and not affiliated with X."
+usage: "## Who it is for\n\nPeople who get sent links to X but have no account there.\n\n## How to use it\n\n1. In the app, tap the share icon under the post and choose Copy link; in a browser, click the time of the post and copy the address.\n2. Open [viewtweets.com](https://viewtweets.com/) and paste the link.\n3. Read the post and view or save its photos, GIFs or video."
+---

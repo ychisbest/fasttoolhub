@@ -1,0 +1,13 @@
+---
+slug: "internet-monkeez"
+term: "Internet Monkeez"
+date: "2026-12-24T20:32+08:00"
+source: "sitemap"
+score: 0.62
+url: "https://deeplaunch.io/blog/deeplaunch-2026-12-24-10-43"
+locale: "en"
+excerpt: "Internet Monkeez is a digital technology studio. It designs and builds websites, custom web applications and business automation."
+intro: "**Internet Monkeez** is a digital technology studio. Its site is [internetmonkeez.com](https://internetmonkeez.com), titled \"Internet Monkeez — Your Digital Technology Partner\", and describes itself as an \"AI-powered digital technology studio\". It appeared on the DeepLaunch directory on December 24, 2026 ([deeplaunch.io](https://deeplaunch.io/blog/deeplaunch-2026-12-24-10-43)), which says: \"Internet Monkeez is a digital technology studio. It designs and builds websites, custom web applications and business automation.\"\n\nThe site says: \"We help businesses, entrepreneurs and innovators succeed through intelligent websites, powerful web applications, AI search visibility and business automation.\""
+explain: "## Six services\n\nThe directory lists six services: Intelligent Websites, Website Transformation, Custom Web Applications, SEO and AI Visibility, AI and Business Automation, and Ongoing Digital Growth. Website Transformation moves an older WordPress site to a modern build; Custom Web Applications turns an idea or process into working software, and prototypes can be built first to test an idea.\n\n## Pricing\n\nPrices listed on the site include:\n\n- An Essential Website of up to 5 pages is $2,995; a Business Website of up to 10 pages is $4,995; Premium websites start from $7,995. Migrating an existing WordPress website starts from $1,995.\n- An interactive, non-production prototype starts from $2,495; a scoped MVP starts from $7,495; a Professional Web Application from $14,995; a SaaS Platform from $24,995. Enterprise systems are priced by quotation.\n- An SEO assessment is $495, and the automated visibility audit is free.\n- Monthly packages are optional and start with Website Care at $99/mo, covering monitoring, defined optimisation, content and support.\n\nThe directory says each engagement begins with an enquiry and a written proposal; the site says the price for your scope is confirmed in a written proposal."
+usage: "## Who it is for\n\nBusinesses and entrepreneurs who need a new or redesigned website, a custom web application, better search and AI search visibility, or business automation.\n\n## How to work with them\n\n1. Visit [internetmonkeez.com](https://internetmonkeez.com) to review the services.\n2. Optionally start with the free automated visibility audit on the site.\n3. Send an enquiry and receive a written proposal confirming scope and price."
+---

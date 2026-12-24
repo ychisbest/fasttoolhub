@@ -10998,5 +10998,515 @@
     "url": "https://findly.tools/voicedesk",
     "excerpt": "Speak once. Watch it happen. VoiceDesk is a voice operating system for Windows that turns your words into actions.",
     "review_14d": null
+  },
+  {
+    "id": 1101,
+    "term": "Human-Venus",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://huggingface.co/AntResearch/Human-Venus",
+    "excerpt": "**Human-Venus** is a 27B vision-language model built on `Qwen3.5-27B` under the **Identity-Aware Human Understanding** framework.",
+    "review_14d": null
+  },
+  {
+    "id": 1102,
+    "term": "Utsushiyo",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://x.com/legalontech_jp/status/2135933513203331275",
+    "excerpt": "LegalOn Technologies、動画生成AIエージェント「Utsushiyo（うつしよ）」をリリース🎥",
+    "review_14d": null
+  },
+  {
+    "id": 1103,
+    "term": "WebsiteBench",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "excerpt": "We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
+    "review_14d": null
+  },
+  {
+    "id": 1104,
+    "term": "ViVút",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://huggingface.co/qtoan23/ViVut-1.0",
+    "excerpt": "Vietnamese text to speech for the CPU: 0.9 million parameters, 3.8 MB, four voices, 24 kHz, streaming.",
+    "review_14d": null
+  },
+  {
+    "id": 1105,
+    "term": "Kestriq-Unity",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://huggingface.co/KestriqAi/Kestriq-Unity-12G-GGUF",
+    "excerpt": "**Kestriq-Unity-12G** is an open **Apache 2.0** Unity engineering assistant fine-tuned from `Qwen/Qwen3-8B` for **Kestriq AI**.",
+    "review_14d": null
+  },
+  {
+    "id": 1106,
+    "term": "Tallymem",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://huggingface.co/what-the-sid/tallymem",
+    "excerpt": "A small text-embedding model trained for one job: finding the stored fact or the earlier message that answers a plain-language question.",
+    "review_14d": null
+  },
+  {
+    "id": 1107,
+    "term": "Inspect Swallow",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://x.com/chokkanorg/status/2136061062361583958",
+    "excerpt": "Swallow LLM Leaderboard v2のエージェント評価に用いている「Inspect Swallow」を公開しました！🔍",
+    "review_14d": null
+  },
+  {
+    "id": 1108,
+    "term": "HeyGen Computer",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://x.com/fmstudio_ai/status/2136025175220998429",
+    "excerpt": "HeyGen just launched HeyGen Computer — a video workspace that ChatGPT, Claude, and Cursor connect to directly over MCP.",
+    "review_14d": null
+  },
+  {
+    "id": 1109,
+    "term": "UN-AgentLink",
+    "source": "x",
+    "score": 0.6,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://x.com/usagi_network/status/2136054348576960571",
+    "excerpt": "ローカー不要・単一 Rust バイナリで、端末やアプリを越えて AI エージェント（Codex / Antigravity / Claude Code）を相互 TLS の暗号化 LAN メッシュでつなぐ OSS『UN-AgentLink 1.0』を公開しました。",
+    "review_14d": null
+  },
+  {
+    "id": 1110,
+    "term": "Vestigon",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/vestigonhq/vestigonhq",
+    "excerpt": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
+    "review_14d": null
+  },
+  {
+    "id": 1111,
+    "term": "Paywall Expert",
+    "source": "gh",
+    "score": 0.64,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/ABurakk/paywall-expert",
+    "excerpt": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "review_14d": null
+  },
+  {
+    "id": 1112,
+    "term": "江南老家",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/garycaogan/gary-hometown-3d",
+    "excerpt": "江南老家：一条 46 秒一镜到底的老屋小院，看着像手机随手拍，其实全是 Blender 渲的。场景代码、镜头、手机画质后期、声音和云渲染操作指引都在里面",
+    "review_14d": null
+  },
+  {
+    "id": 1113,
+    "term": "Dekko",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/Aryan-Techie/phonebox-dekko",
+    "excerpt": "Your Mac at a glance: a calm phone deck for macOS, on top of PhoneBox",
+    "review_14d": null
+  },
+  {
+    "id": 1114,
+    "term": "Qotion",
+    "source": "gh",
+    "score": 0.75,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/fastestdevalive/qotion",
+    "excerpt": "Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents",
+    "review_14d": null
+  },
+  {
+    "id": 1115,
+    "term": "Dotta Experiments",
+    "source": "gh",
+    "score": 0.62,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/aimrdy/dotta-experiments",
+    "excerpt": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+    "review_14d": null
+  },
+  {
+    "id": 1116,
+    "term": "PocketLot",
+    "source": "gh",
+    "score": 0.74,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/arcadia-ai/pocketlot",
+    "excerpt": "把家里或本机的 NVIDIA 显卡，变成随时在手机上远程操控的 AI 视频、生图与短剧创作工作台",
+    "review_14d": null
+  },
+  {
+    "id": 1117,
+    "term": "Origami Campus",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/sangcodex/OpenUniGames",
+    "excerpt": "Origami Campus — an open-source paper university game",
+    "review_14d": null
+  },
+  {
+    "id": 1118,
+    "term": "Blood Native",
+    "source": "gh",
+    "score": 0.6,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/erkamyaman/blood-native",
+    "excerpt": "Write iOS and Android apps in Blood. Real native views, run with Expo.",
+    "review_14d": null
+  },
+  {
+    "id": 1119,
+    "term": "星轨",
+    "source": "gh",
+    "score": 0.68,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/gyi816/xinggui",
+    "excerpt": "星轨 · 在 Antigravity 中审批 Gemini 的方案，跟踪 Codex 的执行步骤和代码改动。",
+    "review_14d": null
+  },
+  {
+    "id": 1120,
+    "term": "Ugokie",
+    "source": "gh",
+    "score": 0.76,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/jianghuading/WebGL_Skill_Ugokie",
+    "excerpt": "Turn one character illustration into a Live2D-style character that moves by itself, for websites and games. Agent skill (Codex, Gemini, OpenCode, Claude Code) + WebGL2 engine. 動き絵",
+    "review_14d": null
+  },
+  {
+    "id": 1121,
+    "term": "Nik-60M",
+    "source": "gh",
+    "score": 0.78,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/Nicholas023/Nik-60M",
+    "excerpt": "Nik-60M: 59.49M Chinese chat foundation model (24K BPE, 1.2B tokens, 4096 context, embedding/decision/chat SFT branches)",
+    "review_14d": null
+  },
+  {
+    "id": 1122,
+    "term": "R2-PolGS",
+    "source": "gh",
+    "score": 0.74,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://github.com/r-h-chen/R2-PolGS",
+    "excerpt": "R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification",
+    "review_14d": null
+  },
+  {
+    "id": 1123,
+    "term": "Hemopty",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/hemopty",
+    "excerpt": "Hemopty is a fast native terminal for macOS and Linux, written in Blood. It has splits, tabs, themes and inline images, and takes 4.9 MB once installed on a Mac",
+    "review_14d": null
+  },
+  {
+    "id": 1124,
+    "term": "Questry AI",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://maarket.ai/sales-and-lead-generation/questry-ai",
+    "excerpt": "Questry AI is an AI appointment setting service from Amsterdam, Netherlands. It finds prospects, reaches out and books qualified meetings in your calendar.",
+    "review_14d": null
+  },
+  {
+    "id": 1125,
+    "term": "Omitly",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://claude.com/marketplace/plugins/omitly",
+    "excerpt": "Free on-device PDF tools for Claude: find sensitive content in a PDF, check whether a redacted PDF still exposes sensitive text, and merge, split, extract and edit pages.",
+    "review_14d": null
+  },
+  {
+    "id": 1126,
+    "term": "PayTI",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://tech.ifeng.com/c/8z7Qb446kED",
+    "excerpt": "这场晒卡热潮,源于蚂蚁集团旗下AI助手灵光App近日推出的“PayTI”消费人格测试。",
+    "review_14d": null
+  },
+  {
+    "id": 1127,
+    "term": "ScriptChess",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://thesaasdir.com/product/scriptchess/",
+    "excerpt": "ScriptChess is a free chess analysis and training platform. Enter your Chess.com or Lichess username (or upload a PGN) and it reviews your recent games with Stockfish to surface your top weaknesses, with the exact positions where they happened.",
+    "review_14d": null
+  },
+  {
+    "id": 1128,
+    "term": "KatalystIQ",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-24-10-39",
+    "excerpt": "KatalystIQ is an AI-powered GTM automation and CRM platform that streamlines your entire customer acquisition journey.",
+    "review_14d": null
+  },
+  {
+    "id": 1129,
+    "term": "CertWatch.sh",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-24-10-41",
+    "excerpt": "CertWatch.sh monitors SSL/TLS certificates hourly, detecting renewal failures before expiration.",
+    "review_14d": null
+  },
+  {
+    "id": 1130,
+    "term": "TQIX",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-24-09-34",
+    "excerpt": "TQIX – The Quantum Computing Index is a rules-based equity benchmark tracking publicly traded quantum computing companies and infrastructure providers.",
+    "review_14d": null
+  },
+  {
+    "id": 1131,
+    "term": "PeekThread",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/peekthread",
+    "excerpt": "PeekThread opens public Threads profiles for people who are not on Threads.",
+    "review_14d": null
+  },
+  {
+    "id": 1132,
+    "term": "ViewRedd",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/viewredd",
+    "excerpt": "ViewRedd fetches both tracks and joins them in your browser, without re-encoding.",
+    "review_14d": null
+  },
+  {
+    "id": 1133,
+    "term": "Fvidly",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/fvidly",
+    "excerpt": "Watch the public story of a Facebook page or profile by username",
+    "review_14d": null
+  },
+  {
+    "id": 1134,
+    "term": "PinSaved",
+    "source": "sitemap",
+    "score": 0.66,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/pinsaved",
+    "excerpt": "PinSaved turns the link of a public pin into a file.",
+    "review_14d": null
+  },
+  {
+    "id": 1135,
+    "term": "jobsquirrel",
+    "source": "sitemap",
+    "score": 0.66,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/jobsquirrel",
+    "excerpt": "Search 400,000+ real jobs read straight from company career pages, with no ghost listings.",
+    "review_14d": null
+  },
+  {
+    "id": 1136,
+    "term": "AIVA ME7",
+    "source": "sitemap",
+    "score": 0.66,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://m.21jingji.com/article/20261224/herald/1b88edf503e16e927e8f793fa1057c50.html",
+    "excerpt": "在日前“AIVA生命进化日”技术发布会上，AIVA ME7开启预订，预售价25万至35万元",
+    "review_14d": null
+  },
+  {
+    "id": 1137,
+    "term": "Prethinks",
+    "source": "sitemap",
+    "score": 0.66,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-24-09-29",
+    "excerpt": "Prethinks is an AI-driven platform built to eliminate the manual overhead of planning projects, managing tasks, and balancing team operations.",
+    "review_14d": null
+  },
+  {
+    "id": 1138,
+    "term": "RooLaunch",
+    "source": "sitemap",
+    "score": 0.64,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://thesaasdir.com/product/roolaunch/",
+    "excerpt": "RooLaunch is a weekly launch board and product directory for software.",
+    "review_14d": null
+  },
+  {
+    "id": 1139,
+    "term": "AvatarCut",
+    "source": "sitemap",
+    "score": 0.64,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/avatarcut",
+    "excerpt": "Turn a portrait and a script or voice recording into a talking avatar video.",
+    "review_14d": null
+  },
+  {
+    "id": 1140,
+    "term": "TellMeQuiz",
+    "source": "sitemap",
+    "score": 0.64,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/tellmequiz",
+    "excerpt": "TellMeQuiz is a small collection of illustrated personality quizzes.",
+    "review_14d": null
+  },
+  {
+    "id": 1141,
+    "term": "SnapsViewer",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/snapsviewer",
+    "excerpt": "SnapsViewer reads the public profile behind a Snapchat username and sorts it into tabs",
+    "review_14d": null
+  },
+  {
+    "id": 1142,
+    "term": "TiksViewer",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/tiksviewer",
+    "excerpt": "TiksViewer shows a public TikTok profile on one plain page.",
+    "review_14d": null
+  },
+  {
+    "id": 1143,
+    "term": "InStoryViewer",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/instoryviewer",
+    "excerpt": "InStoryViewer plays public Instagram stories on a web page.",
+    "review_14d": null
+  },
+  {
+    "id": 1144,
+    "term": "Internet Monkeez",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-24-10-43",
+    "excerpt": "Internet Monkeez is a digital technology studio. It designs and builds websites, custom web applications and business automation.",
+    "review_14d": null
+  },
+  {
+    "id": 1145,
+    "term": "ViewTweets",
+    "source": "sitemap",
+    "score": 0.6,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/viewtweets",
+    "excerpt": "ViewTweets is for people who get sent links to X but have no account there.",
+    "review_14d": null
+  },
+  {
+    "id": 1146,
+    "term": "PT Calcs",
+    "source": "sitemap",
+    "score": 0.6,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://thesaasdir.com/product/pt-calcs/",
+    "excerpt": "PT Calcs is a set of free calculators for US military fitness tests: the Army AFT and Combat Field Test, the Air Force PT test, the Marine Corps PFT and CFT, and the Navy PRT.",
+    "review_14d": null
+  },
+  {
+    "id": 1147,
+    "term": "SolHub",
+    "source": "sitemap",
+    "score": 0.6,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://thesaasdir.com/product/solhub/",
+    "excerpt": "SolHub is a human-verified directory of 260+ indie products and free online tools.",
+    "review_14d": null
+  },
+  {
+    "id": 1148,
+    "term": "Blogmate",
+    "source": "sitemap",
+    "score": 0.58,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-24-09-25",
+    "excerpt": "Blogmate is an AI-powered blogging platform that automates SEO content creation for founders, marketers, and agencies.",
+    "review_14d": null
+  },
+  {
+    "id": 1149,
+    "term": "StockPil",
+    "source": "sitemap",
+    "score": 0.58,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://thesaasdir.com/product/stockpil/",
+    "excerpt": "StockPil is a finance news website that publishes the latest stock market, business and finance stories.",
+    "review_14d": null
+  },
+  {
+    "id": 1150,
+    "term": "HR Greh",
+    "source": "sitemap",
+    "score": 0.56,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://thesaasdir.com/product/hr-greh/",
+    "excerpt": "HR Greh is an online publication that provides articles on human resources, recruitment, careers, workplace culture, HR technology, employment trends, leadership and workforce insights.",
+    "review_14d": null
+  },
+  {
+    "id": 1151,
+    "term": "MemoToText",
+    "source": "sitemap",
+    "score": 0.55,
+    "first_seen": "2026-12-24T20:32+08:00",
+    "url": "https://findly.tools/memototext",
+    "excerpt": "Transcribe an iPhone voice memo and check the words against the original audio.",
+    "review_14d": null
   }
 ]

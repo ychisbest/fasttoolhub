@@ -1,0 +1,13 @@
+---
+slug: "kestriq-unity"
+term: "Kestriq-Unity"
+date: "2026-12-24T20:32+08:00"
+source: "hf"
+score: 0.72
+url: "https://huggingface.co/KestriqAi/Kestriq-Unity-12G-GGUF"
+locale: "en"
+excerpt: "**Kestriq-Unity-12G** is an open **Apache 2.0** Unity engineering assistant fine-tuned from `Qwen/Qwen3-8B` for **Kestriq AI**."
+intro: "**Kestriq-Unity** is a family of Unity engineering assistant models from Kestriq AI. The model card of [KestriqAi/Kestriq-Unity-12G-GGUF](https://huggingface.co/KestriqAi/Kestriq-Unity-12G-GGUF) on Hugging Face says: \"**Kestriq-Unity-12G** is an open **Apache 2.0** Unity engineering assistant fine-tuned from `Qwen/Qwen3-8B` for **Kestriq AI**.\"\n\nA smaller [KestriqAi/Kestriq-Unity-Lite-GGUF](https://huggingface.co/KestriqAi/Kestriq-Unity-Lite-GGUF) was released at the same time. The 12G version comes in Q5_K_M and Q6_K quantizations; the card says both are engineered to stay under 8.5 GB VRAM at 16k `q8_0` context, leaving room for the Unity Editor and open 3D scenes."
+explain: "## Versions and VRAM\n\n| Ollama tag | Quant | Size | VRAM (16k q8_0) | Benchmark | Recommended GPU |\n|---|---|---:|---:|---|---|\n| `kestriqai/unity-12g` (default) | Q5_K_M | 5.45 GB | 6,846 MB | 96.9% (31/32) | 10–14 GB VRAM |\n| `kestriqai/unity-12g:q6_k` | Q6_K | 6.26 GB | 7,600 MB | 100.0% (32/32) | 15–16 GB+ VRAM |\n\nThe card reports about 31.5 tok/s for Q5_K_M and 28.4 tok/s for Q6_K on an NVIDIA L4. The model supports English and Russian, with English UI and tool contracts.\n\n## Benchmark\n\nThe card reports results on its own \"Kestriq Benchmark v1\" (32 tasks):\n\n- Q6_K: 100.0% (32/32), 59.4 percentage points above untuned `qwen3:8b`.\n- Default Q5_K_M: 96.9% (31/32), plus 11/11 passes on a live Unity 6000.5.10f1 end-to-end test in 167.4 s.\n- For comparison: untuned `qwen3:14b` scored 53.1%, `qwen3:8b` 40.6%, `qwen3:4b` 28.1%; Kestriq-Unity-Lite (Q4_K_M) scored 84.4%.\n\nThese figures come from the project's own benchmark, not a third-party evaluation. Tags include unity-6, unity-2022.3, tool-calling, gguf and ollama."
+usage: "## Who it is for\n\nUnity game developers who want to run a coding assistant locally on a GPU with 10–16 GB of VRAM.\n\n## How to start\n\n1. Get it through Ollama: `ollama pull kestriqai/unity-12g` (default Q5_K_M), or `ollama pull kestriqai/unity-12g:q6_k`.\n2. In LM Studio or llama.cpp, download a GGUF file from the [Hugging Face repository](https://huggingface.co/KestriqAi/Kestriq-Unity-12G-GGUF), set `num_ctx = 16384`, and point Kestriq AI to `http://127.0.0.1:1234/v1`.\n3. The card notes that on Ollama 0.40.x you should use Kestriq AI's built-in Ollama adapter to avoid a GBNF key-ordering issue on multi-operation batch schemas."
+---
