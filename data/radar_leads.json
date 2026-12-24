@@ -10728,5 +10728,55 @@
     "url": "https://thinkingmachines.ai/model-card/tml-d24-reward-seeker-research/",
     "excerpt": "TML-d24-reward-seeker-research is an early, pre-alignment research checkpoint from the training lineage that later, after targeted alignment training, produced Inkling 2 Mini",
     "review_14d": null
+  },
+  {
+    "id": 1074,
+    "term": "LightManip-0",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-24T12:32+08:00",
+    "url": "https://x.com/LightOrigins_/status/2135952698851865085",
+    "excerpt": "Introducing LightManip-0. A generalist manipulation model that unifies language reasoning and real-time physical control in a single autoregressive stream. Across embodiments, tasks, and environments. One API. All robots. Zero-shot.",
+    "review_14d": null
+  },
+  {
+    "id": 1075,
+    "term": "Kinetic Reel Editor",
+    "source": "gh",
+    "score": 0.74,
+    "first_seen": "2026-12-24T12:32+08:00",
+    "url": "https://github.com/aminulzisan/kinetic-reel-editor",
+    "excerpt": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.",
+    "review_14d": null
+  },
+  {
+    "id": 1076,
+    "term": "TensorAxiom",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-24T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8z78uQQhgpA",
+    "excerpt": "12月23日，TensorWorld 物原科技正式发布通用物理基础模型 TensorAxiom，他们试图从物理学的第一性原理出发，补上工业 AI 最关键的这块拼图。",
+    "review_14d": null
+  },
+  {
+    "id": 1077,
+    "term": "Agent-Venus",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-24T12:32+08:00",
+    "url": "https://github.com/inclusionAI/Agent-Venus",
+    "excerpt": "Agent-Venus is a family of efficient, intrinsically safe multimodal MoE agents supporting tool use, skill following, terminal coding, file operations, browser use, agentic search, and computer use.",
+    "review_14d": null
+  },
+  {
+    "id": 1078,
+    "term": "EIM-1",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-24T12:32+08:00",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "excerpt": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment.",
+    "review_14d": null
   }
 ]
