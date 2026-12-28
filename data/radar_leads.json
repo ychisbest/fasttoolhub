@@ -21268,5 +21268,535 @@
     "url": "https://submitaitools.org/aidiagram-net/",
     "excerpt": "Diagram AI is an AI flowchart generator and interactive draw.io vector workspace built for engineers, product managers, business",
     "review_14d": null
+  },
+  {
+    "id": 2128,
+    "term": "MihuraPDF",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://github.com/XMihura/MihuraPDF-Android",
+    "excerpt": "Preview de MihuraPDF para Android. El mejor lector de PDF de la historia.",
+    "review_14d": null
+  },
+  {
+    "id": 2129,
+    "term": "Twinjar",
+    "source": "gh",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://github.com/Sequester-AG/twinjar",
+    "excerpt": "Test a website as several signed-in users at once, from your own browser, with a local AI agent.",
+    "review_14d": null
+  },
+  {
+    "id": 2130,
+    "term": "Falconry Drive",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/zliykos/status/2137579326182694981",
+    "excerpt": "I built Falconry Drive to fix both, solo, with nothing to reformat.",
+    "review_14d": null
+  },
+  {
+    "id": 2131,
+    "term": "YearCoaster",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/kukuru_fire/status/2137579327986237754",
+    "excerpt": "I made a roller coaster you build out of your year.",
+    "review_14d": null
+  },
+  {
+    "id": 2132,
+    "term": "CalcRadius",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/calcradius/status/2137594386708070764",
+    "excerpt": "We launched CalcRadius on Product Hunt today",
+    "review_14d": null
+  },
+  {
+    "id": 2133,
+    "term": "BloodBag",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/ItsCuthulhu/status/2137603068736766297",
+    "excerpt": "packaged the safest open-source Blood tools into one portable agent skill: BloodBag.",
+    "review_14d": null
+  },
+  {
+    "id": 2134,
+    "term": "Dilla Chopper",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/FeelMe7777/status/2137603206163386682",
+    "excerpt": "Dilla Chopper has been open sourced here",
+    "review_14d": null
+  },
+  {
+    "id": 2135,
+    "term": "MartinLoop",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/getmartinloop/status/2137604661720784953",
+    "excerpt": "MartinLoop writes the plan before it starts, with a $16 cap across 3 phases",
+    "review_14d": null
+  },
+  {
+    "id": 2136,
+    "term": "Buz-IDE",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/justiosa/status/2137615257833246884",
+    "excerpt": "the public beta of my new app Buz-IDE is finally out!",
+    "review_14d": null
+  },
+  {
+    "id": 2137,
+    "term": "CREATION NEST",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/FL_BOM_REG_A/status/2137601270806626346",
+    "excerpt": "「CREATION NEST」本日公開です！",
+    "review_14d": null
+  },
+  {
+    "id": 2138,
+    "term": "BARco Polo",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/LopezSeb10/status/2137612943537680474",
+    "excerpt": "BARco Polo helps the unsung hero who is responsible for the orchestration of its entire operation: GM’s.",
+    "review_14d": null
+  },
+  {
+    "id": 2139,
+    "term": "カウチ！",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/Scythercas/status/2137580070793580736",
+    "excerpt": "2人用のミニゲーム集「カウチ！」を作りました",
+    "review_14d": null
+  },
+  {
+    "id": 2140,
+    "term": "雨宿りの神様",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/Roll_chan_EX/status/2137579650385936613",
+    "excerpt": "「雨宿りの神様」公開しました！",
+    "review_14d": null
+  },
+  {
+    "id": 2141,
+    "term": "RiftDaters",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://x.com/i/trending/2137251210310910184",
+    "excerpt": "The new RiftDaters platform helps League fans connect for matches and more",
+    "review_14d": null
+  },
+  {
+    "id": 2142,
+    "term": "OddRow",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/BNENGL/oddrow",
+    "excerpt": "OddRow: find the unusual rows in any table",
+    "review_14d": null
+  },
+  {
+    "id": 2143,
+    "term": "Bagoosh ASR",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/Dastyar-io/Bagoosh-asr",
+    "excerpt": "Persian and English speech to text that runs on your own device.",
+    "review_14d": null
+  },
+  {
+    "id": 2144,
+    "term": "CometFx",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/kaal1293/cometfx",
+    "excerpt": "CometFx is an offline research model.",
+    "review_14d": null
+  },
+  {
+    "id": 2145,
+    "term": "ORIN TTS",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/iForge-Technologies/Orin-TTS",
+    "excerpt": "Multilingual Text-to-Speech (31 Languages)",
+    "review_14d": null
+  },
+  {
+    "id": 2146,
+    "term": "Idafi",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/spaces/Ahmed167/idafi",
+    "excerpt": "Idafi: get a client's approval for extra construction work over WhatsApp.",
+    "review_14d": null
+  },
+  {
+    "id": 2147,
+    "term": "LinguaLive",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/spaces/Haiphanthanh/lingualive",
+    "excerpt": "LinguaLive — Free Real-Time YouTube Livestream Translator",
+    "review_14d": null
+  },
+  {
+    "id": 2148,
+    "term": "Reldra",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/spaces/liqian2513/reldra-trade-calculators",
+    "excerpt": "Reldra — 2026 Global Trade, Customs & Origin Calculators",
+    "review_14d": null
+  },
+  {
+    "id": 2149,
+    "term": "ParaTrap",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/datasets/MohsinElis/ParaTrap",
+    "excerpt": "ParaTrap: data, rewrites, and per-text scores",
+    "review_14d": null
+  },
+  {
+    "id": 2150,
+    "term": "NaijaACE",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/datasets/Uphando-ng/NaijaACE",
+    "excerpt": "Experiment 2 trains on the first 5,000 training rows, so that every domain has the same amount of data",
+    "review_14d": null
+  },
+  {
+    "id": 2151,
+    "term": "WaterDir",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/datasets/ehabbasuoni/waterdir-open-data",
+    "excerpt": "Aggregate counts from [WaterDir](https://directory.nonrw.com), a free directory of water-network equipment",
+    "review_14d": null
+  },
+  {
+    "id": 2152,
+    "term": "Lalce S2",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/spaces/iyipeynir/Lalce-S2",
+    "excerpt": "English ↔ Turkish translation with a shared 32,000-piece SentencePiece vocabulary and a 74M encoder-decoder.",
+    "review_14d": null
+  },
+  {
+    "id": 2153,
+    "term": "Parayu",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://huggingface.co/ohcnetwork/parayu",
+    "excerpt": "speak in Malayalam, English or a mix of both, and get English text.",
+    "review_14d": null
+  },
+  {
+    "id": 2154,
+    "term": "Quadstar",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://findly.tools/quadstar",
+    "excerpt": "Quadstar helps you find the right AI tool for a problem.",
+    "review_14d": null
+  },
+  {
+    "id": 2155,
+    "term": "Axelrod",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://findly.tools/axelrod",
+    "excerpt": "Axelrod is the easiest way to book meetings on LinkedIn.",
+    "review_14d": null
+  },
+  {
+    "id": 2156,
+    "term": "StartupList",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://findly.tools/startuplist",
+    "excerpt": "StartupList is a startup directory and Product Hunt alternative for SaaS, mobile apps and developer tools.",
+    "review_14d": null
+  },
+  {
+    "id": 2157,
+    "term": "Wheel Of Colors",
+    "source": "sitemap",
+    "score": 0.58,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://findly.tools/wheel-of-colors",
+    "excerpt": "Wheel of Colors is a free website with color tools and random picker wheels.",
+    "review_14d": null
+  },
+  {
+    "id": 2158,
+    "term": "UGCAgencyReviews",
+    "source": "sitemap",
+    "score": 0.64,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://findly.tools/ugcagencyreviews",
+    "excerpt": "UGCAgencyReviews scores UGC agencies and creator platforms on one published rubric",
+    "review_14d": null
+  },
+  {
+    "id": 2159,
+    "term": "Nuvatool",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://nicklaunches.com/products/nuvatool/",
+    "excerpt": "Nuvatool is an AI tools directory with verified pricing and",
+    "review_14d": null
+  },
+  {
+    "id": 2160,
+    "term": "Postard",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://launchpass.net/launch/postard-2026-12-28",
+    "excerpt": "Social Media Scheduler, Link in Bio & MCP",
+    "review_14d": null
+  },
+  {
+    "id": 2161,
+    "term": "QwDDo",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://markethunt.online/p/qwddo",
+    "excerpt": "QwDDo is a Delhi-based IT agency offering web, app, Shopify, branding, and digital marketing services.",
+    "review_14d": null
+  },
+  {
+    "id": 2162,
+    "term": "GoodAI Life",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://thesaasdir.com/product/goodai-life/",
+    "excerpt": "An AI tools directory with curated listings and multilingual detail pages",
+    "review_14d": null
+  },
+  {
+    "id": 2163,
+    "term": "Rig",
+    "source": "sitemap",
+    "score": 0.6,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://thesaasdir.com/product/rig/",
+    "excerpt": "The desktop app for local development on Mac, Windows and Linux",
+    "review_14d": null
+  },
+  {
+    "id": 2164,
+    "term": "Crystal",
+    "source": "sitemap",
+    "score": 0.66,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://launcharchive.ai/launches/crystal--x_2137573535669243945",
+    "excerpt": "Introducing Crystal ✦ Open-Source agentic design editor.",
+    "review_14d": null
+  },
+  {
+    "id": 2165,
+    "term": "MediciOne 8B",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://roolaunch.io/p/medicione-8b",
+    "excerpt": "8B foundation model for pharmaceutical formulation by Covenant Biosciences",
+    "review_14d": null
+  },
+  {
+    "id": 2166,
+    "term": "Bloodbox",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://runtimewire.com/article/bloodbox-self-hosted-ai-agent-sandboxes",
+    "excerpt": "Bloodbox lets developers run resumable AI agent sandboxes on their own servers",
+    "review_14d": null
+  },
+  {
+    "id": 2167,
+    "term": "VLTXX",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cryptobriefing.com/vaneck-launches-vltxx-tokenized-money-market-fund/",
+    "excerpt": "VanEck launches VLTXX, a tokenized government money market fund for stablecoin reserves",
+    "review_14d": null
+  },
+  {
+    "id": 2168,
+    "term": "GetCateo",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/getcateo",
+    "excerpt": "Check service requirements and draft private, nonbinding service requests in English or Spanish.",
+    "review_14d": null
+  },
+  {
+    "id": 2169,
+    "term": "Zolt AI",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/zolt-ai",
+    "excerpt": "Zolt is an AI content studio for a business's social media: the check an assistant runs before a post goes out.",
+    "review_14d": null
+  },
+  {
+    "id": 2170,
+    "term": "Yito AI",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/yito-ai",
+    "excerpt": "Unified OAuth 2.1 Remote MCP server for 55 AI video, image, avatar & audio models",
+    "review_14d": null
+  },
+  {
+    "id": 2171,
+    "term": "TRADIC",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/tradic",
+    "excerpt": "TRADIC is software for self-configured crypto trading bots on the user's own broker account.",
+    "review_14d": null
+  },
+  {
+    "id": 2172,
+    "term": "TradeChain",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/tradechain",
+    "excerpt": "TradeChain is a UK platform where tradesperson reviews can only come from customers who paid for the job.",
+    "review_14d": null
+  },
+  {
+    "id": 2173,
+    "term": "Totem VC",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/totem-vc",
+    "excerpt": "Connect Totem to Grok to securely query your portfolio, deals, funds, LPs, company financials, valuations, transactions, cap tables, interactions, notes,",
+    "review_14d": null
+  },
+  {
+    "id": 2174,
+    "term": "Torim",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/torim",
+    "excerpt": "Find service businesses in Israel, from barbers and nail studios to physiotherapy and garages, see the times that are really free, and book, move or cance",
+    "review_14d": null
+  },
+  {
+    "id": 2175,
+    "term": "Terrads",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/terrads",
+    "excerpt": "Make image and video ads for your brand's products from chat.",
+    "review_14d": null
+  },
+  {
+    "id": 2176,
+    "term": "Skilllr",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/skilllr",
+    "excerpt": "Skilllr gives companies one shared home for their AI rules, brand voice, and department playbooks.",
+    "review_14d": null
+  },
+  {
+    "id": 2177,
+    "term": "Distral Docs",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/distral-docs",
+    "excerpt": "Connect Cursor to your Distral Docs knowledge base: look up decisions, architecture and specs before you work, and record what you built and why after.",
+    "review_14d": null
+  },
+  {
+    "id": 2178,
+    "term": "LivingStudio",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://cursor.com/marketplace/livingstudio",
+    "excerpt": "Make images, videos, game sprites and anime with LivingStudio, using your own account and files.",
+    "review_14d": null
+  },
+  {
+    "id": 2179,
+    "term": "MailProbe",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://claude.com/marketplace/plugins/mailprobe",
+    "excerpt": "Verify email addresses in real time from your assistant: deliverability, disposable and role addresses, typo fixes.",
+    "review_14d": null
+  },
+  {
+    "id": 2180,
+    "term": "Deid",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T04:32+08:00",
+    "url": "https://claude.com/marketplace/plugins/deid",
+    "excerpt": "Gives Claude the text of a document with names and other personal information replaced by placeholders, on your computer, and puts the original information back into Claude's answer there.",
+    "review_14d": null
   }
 ]
