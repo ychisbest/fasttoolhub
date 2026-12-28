@@ -1,0 +1,13 @@
+---
+slug: "changeordercheck"
+term: "ChangeOrderCheck"
+date: "2026-12-28T12:32+08:00"
+source: "sitemap"
+score: 0.7
+url: "https://thesaasdir.com/product/changeordercheck/"
+locale: "en"
+excerpt: "ChangeOrderCheck is a browser tool for US homeowners that reconciles remodel invoices against the original contract bid and signed change orders."
+intro: "**ChangeOrderCheck** is a browser tool for US homeowners that checks remodel invoices against the original contract bid and signed change orders. The site is [getchangeordercheck.com](https://getchangeordercheck.com). It appeared on The SaaS Directory on December 25, 2026 ([thesaasdir.com/product/changeordercheck](https://thesaasdir.com/product/changeordercheck/)), which says: \"ChangeOrderCheck is a browser tool for US homeowners that reconciles remodel invoices against the original contract bid and signed change orders. It flags duplicate billing, unapproved extras, and allowance overruns.\"\n\nThe site says: \"Audit what happens after you sign. ChangeOrderCheck reconciles your original contract bid, approved change orders, and contractor progress invoices line by line so US homeowners can catch duplicate charges, unapproved extras, and allowance overruns.\""
+explain: "## What gets reconciled\n\nThe site says pre-contract quote checkers only look at the opening bid, while ChangeOrderCheck audits what happens after you sign. It reconciles three things line by line:\n\n- **Original contract bid**: the scope and allowances you already agreed to pay.\n- **Approved change orders**: only signed extras increase the verified contract amount.\n- **Latest progress invoice**: each billed line is matched, flagged, and totaled.\n\n## Issues it flags\n\n- **Unapproved change order**: a billed item that is not in the original bid and has no signed change order.\n- **Duplicate billing**: an item billed twice, or billed again after it was already in the original scope.\n- **Allowance overrun**: a selection billed above the contract allowance without backup receipts.\n- **Unit price or quantity mismatch**: an invoice quantity or rate that exceeds the contract line.\n\nThe site calls it a free browser tool that works immediately with zero login. You can load a sample remodel, edit the tables, or paste content to check."
+usage: "## Who it is for\n\nUS homeowners in the middle of a remodel who need to check contractor progress invoices.\n\n## How to start\n\n1. Open [getchangeordercheck.com](https://getchangeordercheck.com).\n2. Try the sample remodel to see how the check works.\n3. Enter the original contract bid, signed change orders, and latest progress invoice.\n4. Review flagged duplicate charges, unapproved extras and allowance overruns, then check them with the contractor."
+---

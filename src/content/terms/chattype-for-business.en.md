@@ -1,0 +1,13 @@
+---
+slug: "chattype-for-business"
+term: "ChatType for Business"
+date: "2026-12-28T12:32+08:00"
+source: "x"
+score: 0.8
+url: "https://x.com/ahmetkamal93/status/2136144572845617215"
+locale: "en"
+excerpt: "Introducing ChatType for Business: an AI coding agent that builds real software in your own code, then tests it and keeps it running."
+intro: "**ChatType for Business** is an AI coding agent from ChatType aimed at business use; the introduction says it builds software in your own code, then tests it and keeps it running. On December 25, 2026 (Beijing time), X user @ahmetkamal93 posted: \"Imagine a team of ten that builds its own systems.\" and then \"Introducing ChatType for Business: an AI coding agent that builds real software in your own code, then tests it and keeps it running.\" The post links to [chattype.ai](https://chattype.ai).\n\nThe ChatType site is titled \"ChatType — Agentic AI Coding Workspace for Founders and Teams\" and describes \"AI coding agents that build your new app from scratch or work on your existing repo. They plan, write real code in parallel, test it and show every diff.\" The site says ChatType is for solo founders and engineering teams up to enterprise. The radar record notes that the post does not confirm whether this is a business edition of an existing ChatType."
+explain: "## The ChatType platform\n\nThe site describes ChatType as an agentic AI coding workspace: bring a repo or describe it in a sentence, and agents write and edit the code, test it and put it live. It lists Claude, OpenAI, DeepSeek, Qwen and Kimi as model providers, and GitHub, Vercel, Notion, Supabase, Railway, Stripe, HubSpot and Gmail among its integrations.\n\n## How it works\n\n- **Several things in one message**: the site says you can ask for several things in one message, and ChatType splits the work between up to three helpers, runs them at the same time and gives you one checked answer.\n- **Check the code**: open the real files in the built-in editor, see every change in the diff, and edit by hand whenever you want.\n\n## About the Business edition\n\nThe launch post emphasizes building, testing and maintaining software \"in your own code\", but does not separately describe how the Business edition differs from regular ChatType, its price, or enterprise features."
+usage: "## Who it is for\n\nFounders and business teams who want AI agents to build, test and maintain software in their own codebase.\n\n## How to start\n\n1. Open [chattype.ai](https://chattype.ai).\n2. Import an existing repository, or describe the app you want in a sentence.\n3. Let the agents write and test the code, and review every change in the diff.\n4. Watch for official details on ChatType for Business to confirm its features and pricing."
+---

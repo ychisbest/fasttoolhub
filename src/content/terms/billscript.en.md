@@ -1,0 +1,13 @@
+---
+slug: "billscript"
+term: "BillScript"
+date: "2026-12-28T12:32+08:00"
+source: "sitemap"
+score: 0.7
+url: "https://thesaasdir.com/product/billscript/"
+locale: "en"
+excerpt: "BillScript gives US households the retention-department phone script, live-chat script, competitor promo benchmarks, and cancellation email for cable, wireless, and subscription bills."
+intro: "**BillScript** is a bill-negotiation script tool for US consumers. It prepares phone and live-chat scripts for retention departments on cable, wireless and subscription bills. The site is [billscript.vercel.app](https://billscript.vercel.app). It appeared on The SaaS Directory on December 25, 2026 ([thesaasdir.com/product/billscript](https://thesaasdir.com/product/billscript/)), which says: \"BillScript gives US households the retention-department phone script, live-chat script, competitor promo benchmarks, and cancellation email for cable, wireless, and subscription bills.\"\n\nThe listing also calls it a flat-fee alternative to bill-negotiation apps that take 35% to 60% of the savings. The site title says: \"Cut Your Comcast, AT&T, Spectrum & Subscription Bills in 10 Minutes — Without Paying a 40% Cut\"."
+explain: "## What it provides\n\nThe site says bill-negotiation apps like Rocket Money take 35% to 60% of your savings. BillScript gives the retention-department phone script, live-chat script, competitor promo benchmarks, and cancellation email for a flat $9 to $19. It says the scripts are written for retention, loyalty, and cancellation teams, the people who can actually change a rate.\n\n## Steps\n\n1. Enter the bill: provider, monthly total, tenure, and a competitor promo.\n2. Copy the script: phone, live chat, and a formal cancellation email.\n3. Call retention: ask for the save team, anchor the competitor price, and get it in writing.\n\nThe site offers a free script generator with no login. Providers include Xfinity / Comcast, Spectrum, AT&T Internet / Wireless, Verizon, T-Mobile, Cox, Frontier, SiriusXM, ADT, and a custom subscription. Competitor promo fields start with a typical advertised benchmark, which should be edited to a quote for your address. Goals include lowering the monthly rate, waiving a rate hike or fees, or cancelling without hassle."
+usage: "## Who it is for\n\nUS households that want to negotiate cable, wireless or subscription bills themselves with a retention department.\n\n## How to start\n\n1. Open [billscript.vercel.app](https://billscript.vercel.app).\n2. Choose a provider and enter the current monthly bill, tenure and competitor promo rate.\n3. Generate and copy the phone, live-chat or cancellation-email script.\n4. Contact retention and get any agreed price in writing."
+---

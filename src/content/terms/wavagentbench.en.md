@@ -1,0 +1,13 @@
+---
+slug: "wavagentbench"
+term: "WavAgentBench"
+date: "2026-12-28T12:32+08:00"
+source: "hf"
+score: 0.74
+url: "https://huggingface.co/datasets/li-Chronicle/WavAgentBench"
+locale: "en"
+excerpt: "Decoupled evaluation dataset for WavAgentBench, covering 1,007 sample entries across 6 evaluation tracks"
+intro: "**WavAgentBench** is an evaluation dataset for voice agents, published on Hugging Face ([li-Chronicle/WavAgentBench](https://huggingface.co/datasets/li-Chronicle/WavAgentBench)). The radar record shows the dataset was created on December 24, 2026 (Beijing time), and describes it as a voice-agent evaluation dataset released alongside Chronicle-Gander, with 1,007 samples and 6 evaluation tracks. The candidate excerpt says: \"Decoupled evaluation dataset for WavAgentBench, covering 1,007 sample entries across 6 evaluation tracks\".\n\nThe dataset description says: \"WavAgentBench measures whether a voice agent keeps up when a user changes a request, asks about progress, or answers a worker’s question. Its 1,007 examples come from 15 software engineering and general task sources.\""
+explain: "## What it evaluates\n\nWavAgentBench is not only about single-turn question answering. It looks at changes during a conversation: a user changes a request, asks about progress, or answers a worker's question. The description divides the samples into two groups:\n\n- **749 single-turn snapshots** hold the visible history fixed to compare the next reply and action.\n- **258 end-to-end tasks** run in live sandboxes to check what the system actually accomplishes.\n\n## Subsets\n\nThe Hugging Face dataset viewer lists 6 subsets: chat (100 rows), multi_e2e (58 rows), multi_single_turn (59 rows), single_e2e (200 rows), single_single_turn (500 rows), and tool (90 rows). The dataset page marks about 1.01k rows, with audio and text fields. Sample records include a reference answer and checklist fields such as required_facts. The description also says the leaderboard ranks systems on the 200 single-task samples, but the fetched text is cut off at that point."
+usage: "## Who it is for\n\nResearchers and developers evaluating voice agents across multi-turn tasks, changed requests, and progress questions.\n\n## How to use it\n\n1. Open the [Hugging Face dataset page](https://huggingface.co/datasets/li-Chronicle/WavAgentBench).\n2. Switch among the 6 subsets in the dataset viewer and inspect the sample structure.\n3. Use single-turn snapshots to compare the next reply, and end-to-end tasks to check what was actually accomplished.\n4. Read the full description on the dataset page for leaderboard and scoring details."
+---

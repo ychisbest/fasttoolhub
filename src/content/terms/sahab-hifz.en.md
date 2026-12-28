@@ -1,0 +1,13 @@
+---
+slug: "sahab-hifz"
+term: "Sahab Hifz"
+date: "2026-12-28T12:32+08:00"
+source: "x"
+score: 0.76
+url: "https://x.com/1_omar_ramo/status/2136278820470882809"
+locale: "en"
+excerpt: "I built Sahab Hifz because I needed it myself."
+intro: "**Sahab Hifz** is a free Quran memorization app. On December 25, 2026 (Beijing time), developer @1_omar_ramo posted: \"I built Sahab Hifz because I needed it myself.\" and explained: \"It's a free Quran memorization app for iPhone and iPad. You recite from memory, and it marks the words you got right and the ones you missed as you go.\"\n\nThe developer writes that the hard part was making it work offline, and built it on tilawa, @yazinsai's small offline model that follows Quran recitation, so it still checks your words with no internet connection. The site [sahabhifz.com](http://sahabhifz.com) describes it as \"A free Quran memorization app for iPhone, iPad and Android\" and says it is free, with no ads."
+explain: "## Reciting from memory\n\nThe site says: \"It listens as you recite from memory, marks every slip, and brings each page back before it fades.\" The page stays hidden, words appear as you say them, and mistakes are marked. You can start anywhere in the Quran and it finds your page. The FAQ says that after turning on Recite and saying the page from memory, words said correctly turn green, and any word missed or said wrong is marked in red. It runs on the phone, so it keeps working without internet once its voice model is downloaded. On Android, it needs a 64-bit phone with about 4 GB of memory or more.\n\n## Revision and study aids\n\n- After reciting a page, rate it Missed, Shaky or Strong. Strong pages come back after longer gaps and shaky ones sooner.\n- All 604 pages are colored by what you know, what is due, and where you slip.\n- Hold an ayah to read Al Tafsir Al Muyassar offline; similar verses highlight the words that differ.\n- Pages use the same Madani layout as the printed mushaf, with 15 lines per page.\n- You can make a circle and invite people with a code to memorize together. The site also lists prayer times, qibla and a reminder before each adhan."
+usage: "## Who it is for\n\niPhone, iPad and Android users who want to memorize the Quran on a phone, check their recitation, and revise on a schedule.\n\n## How to start\n\n1. Go to [sahabhifz.com](http://sahabhifz.com) and download it from the App Store or Google Play.\n2. Download the voice model so recitation can be checked offline.\n3. Turn on Recite, say the page from memory, and review the words marked green or red.\n4. Rate the page afterwards so the app can schedule the next review."
+---

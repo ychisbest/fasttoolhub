@@ -1,0 +1,13 @@
+---
+slug: "gakimon"
+term: "Gakimon"
+date: "2026-12-28T12:32+08:00"
+source: "x"
+score: 0.72
+url: "https://x.com/doodlegaki/status/2136257628556996936"
+locale: "en"
+excerpt: "The Android app for Gakimon has been released on Google Play."
+intro: "**Gakimon** is a shared artificial-life simulation in which creatures are born, grow, breed and die in a world that keeps running. On December 25, 2026 (Beijing time), developer @doodlegaki posted: \"GakimonのAndroidアプリをGoogle Playで公開しました。\" (The Android app for Gakimon has been released on Google Play.) and wrote that in an artificial-life world that keeps running on its own, creatures are born, grow, leave offspring and die. The developer added that, to mark the release, 10 creatures with never-before-seen forms were released into the world.\n\nThe Google Play page ([play.google.com](https://play.google.com/store/apps/details?id=com.gakimon.app)) says: \"Raise creatures in a shared living world — they evolve, battle, and get eaten.\" and \"Gakimon is a shared artificial-life world that never stops living.\" The page shows an update on December 25, 2026, the Simulation category, and a 3+ rating."
+explain: "## How the world works\n\nThe store listing says that in one persistent world, creatures are born, grow up, find mates, and pass their traits to the next generation. Bodies and colours are generated for every individual, so no two creatures are alike. They also battle, and sometimes a predator eats another creature. It is an ecosystem, not a petting zoo: every creature will die one day, and its life stays in the world's records and family lines.\n\n## What a keeper can do\n\n- Adopt creatures and care for them.\n- Name them and follow their lives, mates and descendants.\n- Battle other keepers' creatures.\n- Watch rare events unfold, including predation.\n\nThe world keeps living while you are away. One day in the world passes in 12 real hours, and you can receive a notification when something important happens to your creatures. You can watch the world as an observer for free. Sign in to become a keeper. The first public release notes also mention checking in from a home screen widget. The website is [gakimon.com](https://gakimon.com)."
+usage: "## Who it is for\n\nAndroid users who enjoy watching ecosystems, artificial life, and light creature care.\n\n## How to start\n\n1. Install Gakimon from [Google Play](https://play.google.com/store/apps/details?id=com.gakimon.app).\n2. Watch the world for free as an observer.\n3. Sign in to become a keeper, then adopt and name creatures.\n4. Watch for notifications while away, and come back to follow their lives and descendants."
+---

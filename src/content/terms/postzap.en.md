@@ -1,0 +1,13 @@
+---
+slug: "postzap"
+term: "PostZap"
+date: "2026-12-28T12:32+08:00"
+source: "sitemap"
+score: 0.82
+url: "https://findly.tools/postzap"
+locale: "en"
+excerpt: "The agentic social media scheduler: AI agents plan, write and schedule posts to 10 networks, and you review everything in one visual calendar."
+intro: "**PostZap** is a social media scheduler that Claude and other AI agents can run. Its site is [postzap.online](https://postzap.online/), titled \"PostZap: AI social media scheduler for 10 networks\". It was listed on the Findly directory on December 24, 2026 ([findly.tools/postzap](https://findly.tools/postzap)), which describes it as: \"The agentic social media scheduler: AI agents plan, write and schedule posts to 10 networks, and you review everything in one visual calendar.\"\n\nFindly adds: \"PostZap is a social media scheduler that Claude and other AI agents can run.\" The site's home page says \"Claude plans and schedules your week\" and offers a free account."
+explain: "## How it works\n\nFindly says you write a post once, pick a time, and it goes out on the minute; or you can let an agent plan the whole week for you, and you just check the calendar and approve. Every network gets its own version of the post with its own character count. It has an API and an MCP server, so you can schedule straight from Claude.\n\n## Supported networks\n\nThe site lists Bluesky, Mastodon, Telegram and Discord as working today, with LinkedIn, X, Instagram, Facebook Pages, TikTok and YouTube marked as coming soon. Findly says LinkedIn, X, Instagram, Facebook and TikTok switch on as each network approves the app.\n\n## Interface\n\nThe site describes several parts:\n\n- **Calendar**: week or month view, with each post showing its day, time and channels; drag it to another day to reschedule, and it turns green when it went out and red when it didn't.\n- **Composer**: pick channels, write the post and add up to ten pictures; each network's character count shows as you type, and any channel can get its own shorter text.\n- **Channels, queue and sent**: manage accounts in one place, set posting times once, and see proof that posts went out."
+usage: "## Who it is for\n\nFounders, creators, small businesses and agencies that publish social media content regularly, and people who want Claude or another agent to help with scheduling.\n\n## How to start\n\n1. Open [postzap.online](https://postzap.online/) and log in or make a free account.\n2. Connect your channels and set your posting times.\n3. Write the week yourself, or ask Claude to, then review it in the calendar.\n4. After publishing, check the Sent view to confirm posts went out on time."
+---

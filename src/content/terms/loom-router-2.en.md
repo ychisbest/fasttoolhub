@@ -1,0 +1,13 @@
+---
+slug: "loom-router-2"
+term: "Loom Router 2"
+date: "2026-12-28T12:32+08:00"
+source: "huggingface"
+score: 0.74
+url: "https://huggingface.co/textilelabs/Loom-Router-2"
+locale: "en"
+excerpt: "1.4M parameters · 2.8 MB · trained in 60 seconds · Textile Labs"
+intro: "**Loom Router 2** is a small routing model from Textile Labs that decides which tool should handle a user message. The model page is [huggingface.co/textilelabs/Loom-Router-2](https://huggingface.co/textilelabs/Loom-Router-2). The page headline reads: \"1.4M parameters · 2.8 MB · trained in 60 seconds · Textile Labs\", and says: \"Give it a user message. It names the tool that should handle it, in one token.\"\n\nThe radar record shows the repository was created on December 25, 2026 (Beijing time). The page says it is the same size as Loom Router 1, trained from random weights in one minute on a single T4 GPU. It is better overall, and worse at reminders."
+explain: "## Routes\n\nThe page lists 13 tool routes: search, calc, time, weather, calendar, reminder, email, notes, maps, translate, convert, define and music. There are also 4 control routes: answer (no tool needed), clarify (ask what they mean), unknowable (only the user knows), and refuse.\n\n## Evaluation\n\nBoth versions were scored by the same code on the same messages, one message at a time. On 2,969 held-out real requests (MASSIVE, CLINC150), Router 1 scored 86.5% and Router 2 scored 88.2%. On 500 requests from SNIPS, a source neither trained on, the scores were 73.6% and 76.8%. Control messages wrongly sent to a tool (lower is better) fell from 20.2% to 12.7%. On 121 new hand-written messages, mostly the hard routes, the score rose from 26.4% to 59.5%; the page notes that the same authors wrote both, so this row should be read with more caution than the others.\n\n## Limits\n\nThe page warns that reminders are worse than Router 1, for example \"remind me to call mum at 6\" goes to calendar; some facts go to the wrong tool; clarify and unknowable are still weak; and refuse is a routing hint, not a safety system. It is English only, handles one message at a time, cannot chat, and does not read tool results. If reminders matter most, the page says to use Router 1."
+usage: "## Who it is for\n\nDevelopers who need to send English user requests to different tools, including on a CPU.\n\n## How to start\n\n1. Run `ollama pull hf.co/textilelabs/Loom-Router-2`.\n2. Use the provided `harness.py` (standard library only) to ask the router, then run the named tool with the user's own words, or answer, ask, or decline as indicated.\n3. You can also test with `ollama run hf.co/textilelabs/Loom-Router-2`, or load it with transformers.\n4. If reminders matter, compare the results with Router 1."
+---
