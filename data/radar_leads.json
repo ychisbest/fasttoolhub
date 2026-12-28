@@ -19888,5 +19888,1385 @@
     "url": "https://www.modelscope.cn/posts/441827",
     "excerpt": "Claude桌面版能查你电脑，员工称已关，马斯克晒Grok 4.8内部跑分，几乎翻倍，Codex三连重置-贞贞日报每日",
     "review_14d": null
+  },
+  {
+    "id": 1990,
+    "term": "QuSlim 1.0",
+    "source": "sitemap",
+    "score": 0.88,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zENDvcSwtt",
+    "excerpt": "图灵量子正式发布量子增强大模型压缩软件QuSlim 1.0",
+    "review_14d": null
+  },
+  {
+    "id": 1991,
+    "term": "Droidmony",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "excerpt": "An app that runs HarmonyOS on Android phones, without root or a virtual machine.",
+    "review_14d": null
+  },
+  {
+    "id": 1992,
+    "term": "FortiAgent",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/Huihuihui7s/status/2137527971413897359",
+    "excerpt": "Fortinet12月28号推出了FortiAgent",
+    "review_14d": null
+  },
+  {
+    "id": 1993,
+    "term": "Khatkhan",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/RezaRoustaei/khatkhan",
+    "excerpt": "Khatkhan reads printed Persian from a scan or a photo on an ordinary processor, with no network.",
+    "review_14d": null
+  },
+  {
+    "id": 1994,
+    "term": "MAGI-2.5",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://higgsfield.ai/magi/2-5",
+    "excerpt": "MAGI-2.5 is Sand.ai’s new AI video model. Generate 1080p videos up to 30 seconds long with native audio.",
+    "review_14d": null
+  },
+  {
+    "id": 1995,
+    "term": "Shadtionary",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://launcharchive.ai/launches/shadtionary--x_2137239589630996799",
+    "excerpt": "the visual dictionary for web UI",
+    "review_14d": null
+  },
+  {
+    "id": 1996,
+    "term": "VibeCodingDeck",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://provs.app/p/vibecodingdeck",
+    "excerpt": "VibeCodingDeck is a desktop app for Windows 10/11 and macOS (Apple silicon) that lets developers run up to 24 AI coding agents side by side in one dashboard across up to 6 grids.",
+    "review_14d": null
+  },
+  {
+    "id": 1997,
+    "term": "WARSHIP ARSENAL",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/SGGame9/status/2137519225237610553",
+    "excerpt": "I just launched my indie 3D warship-building roguelite (WARSHIP ARSENAL) in Steam EA today.",
+    "review_14d": null
+  },
+  {
+    "id": 1998,
+    "term": "BladeVault",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://nicklaunches.com/products/bladevault/",
+    "excerpt": "BladeVault is a free, local-first app for tracking a knife collection on Mac, Windows, and Linux.",
+    "review_14d": null
+  },
+  {
+    "id": 1999,
+    "term": "DepthCarve",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/depthcarve",
+    "excerpt": "True 16-bit CNC router and fiber/CO2 laser relief depth-map generator, LightBurn machine preset lookup, and scrap-waste ROI estimator over Streamable HTTP",
+    "review_14d": null
+  },
+  {
+    "id": 2000,
+    "term": "Embodied Chess Arena",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/j_dekoninck/status/2137549148240896018",
+    "excerpt": "Introducing Embodied Chess Arena, a benchmark that evaluates AI agents by making them play chess using a robot arm (in sim).",
+    "review_14d": null
+  },
+  {
+    "id": 2001,
+    "term": "FrontierProofBench-50",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/plbbl8/status/2137548854337978568",
+    "excerpt": "Introducing FrontierProofBench-50 &amp; FrontierProofBench-DAG",
+    "review_14d": null
+  },
+  {
+    "id": 2002,
+    "term": "LLVeriM",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/serokell/status/2137572590155944310",
+    "excerpt": "open-sourced LLVeriM, a framework for formal verification of low-level code in Lean 4.",
+    "review_14d": null
+  },
+  {
+    "id": 2003,
+    "term": "MTT S6000",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zEQsjEm4FG",
+    "excerpt": "MTT S6000 系继公司 MTT S5000 后的新一代驱动 AI 基础设施核心算力的旗舰级 GPU",
+    "review_14d": null
+  },
+  {
+    "id": 2004,
+    "term": "MolDraw",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/moldraw",
+    "excerpt": "MolDraw draws and edits chemical structures, reaction schemes and curly-arrow mechanisms from a chat.",
+    "review_14d": null
+  },
+  {
+    "id": 2005,
+    "term": "NatalChat",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/natalchat",
+    "excerpt": "NatalChat calculates a birth chart from the date, time and city of birth, using the tropical zodiac and Placidus houses",
+    "review_14d": null
+  },
+  {
+    "id": 2006,
+    "term": "RateCraft",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/wickwellhq/status/2137529504885297604",
+    "excerpt": "RateCraft is live on Product Hunt today.",
+    "review_14d": null
+  },
+  {
+    "id": 2007,
+    "term": "SpecHatch",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://deeplaunch.io/product/spechatch",
+    "excerpt": "SpecHatch is an open-source, local-first Python CLI for Git repositories. You write short Markdown specs and acceptance criteria before coding starts.",
+    "review_14d": null
+  },
+  {
+    "id": 2008,
+    "term": "TCL 115C12M",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zESphOwnmX",
+    "excerpt": "TCL 现已在电商平台销售超大尺寸 SQD-Mini LED 电视 115C12M。",
+    "review_14d": null
+  },
+  {
+    "id": 2009,
+    "term": "TCL 115X11M",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zESx8U2pb8",
+    "excerpt": "TCL 现已在电商平台上架新一代 SQD-Mini LED 电视“机皇”115X11M。",
+    "review_14d": null
+  },
+  {
+    "id": 2010,
+    "term": "TripCoral",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/tripcoral",
+    "excerpt": "TripCoral builds your trip from forwarded booking emails (flights, hotels, cars, tours, restaurants) and follows every flight live.",
+    "review_14d": null
+  },
+  {
+    "id": 2011,
+    "term": "ZYBBLE",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/zybble",
+    "excerpt": "Transform podcasts, interviews and long-form videos into engaging short-form clips.",
+    "review_14d": null
+  },
+  {
+    "id": 2012,
+    "term": "bareweb",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://launcharchive.ai/launches/bareweb--x_2137153239997141039",
+    "excerpt": "I just shipped bareweb — a browser built from scratch in Rust with zero Chromium and zero",
+    "review_14d": null
+  },
+  {
+    "id": 2013,
+    "term": "とほうもないおしごと",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/ucchiiiii01448/status/2137519431945261402",
+    "excerpt": "新作アプリ【とほうもないおしごと】",
+    "review_14d": null
+  },
+  {
+    "id": 2014,
+    "term": "大疆Osmo Nano 2",
+    "source": "sitemap",
+    "score": 0.84,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zELRdo7qPa",
+    "excerpt": "大疆 Osmo Nano 2 今日开启预约，定位“旗舰穿戴相机”",
+    "review_14d": null
+  },
+  {
+    "id": 2015,
+    "term": "CityRep",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/datasets/Junyuan-0212/CityRep",
+    "excerpt": "CityRep measures how much urban information a representation holds.",
+    "review_14d": null
+  },
+  {
+    "id": 2016,
+    "term": "ClipStyles",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://nicklaunches.com/products/clipstyles/",
+    "excerpt": "ClipStyles is a video editor that lives inside Claude.",
+    "review_14d": null
+  },
+  {
+    "id": 2017,
+    "term": "Drippy Audio",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://launcharchive.ai/launches/drippy-audio--x_2137225754060652662",
+    "excerpt": "Introducing Drippy Audio 💧 Call of Duty sound, tuned for your headset.",
+    "review_14d": null
+  },
+  {
+    "id": 2018,
+    "term": "Everseed",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://nicklaunches.com/products/everseed/",
+    "excerpt": "Everseed is a wealth tracker for people who manage their own investments.",
+    "review_14d": null
+  },
+  {
+    "id": 2019,
+    "term": "Galaxy Buds Active",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zERRNAI8mG",
+    "excerpt": "三星未发布的 Galaxy Buds Active 无线耳机外观图流出；该产品型号为 SM-R545，采用耳挂式入耳设计",
+    "review_14d": null
+  },
+  {
+    "id": 2020,
+    "term": "HaveTML",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/havetml",
+    "excerpt": "HaveTML turns what your AI makes into one shareable link.",
+    "review_14d": null
+  },
+  {
+    "id": 2021,
+    "term": "HouseSpaceAI",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/housespaceai",
+    "excerpt": "HouseSpaceAI is an online floor planner, room planner and 3D home design tool for planning a home before you build or renovate.",
+    "review_14d": null
+  },
+  {
+    "id": 2022,
+    "term": "Hypa",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/i/trending/2137564415600029882",
+    "excerpt": "The Hypa framework from Tencent's Hunyuan team links existing coding agents to robot simulators with only five added tools",
+    "review_14d": null
+  },
+  {
+    "id": 2023,
+    "term": "LASTGAP",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://saascubes.com/saas/lastgap",
+    "excerpt": "LASTGAP tracks new critical vulnerabilities, spots exposed sites, confirms with a free exposure check explained in plain language whether you are affected",
+    "review_14d": null
+  },
+  {
+    "id": 2024,
+    "term": "Loglane",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/jayjayq8/status/2137565086906569169",
+    "excerpt": "Loglane is open-source observability for agents",
+    "review_14d": null
+  },
+  {
+    "id": 2025,
+    "term": "Melso Bench",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/AlbertSalgueda/status/2137542068591317037",
+    "excerpt": "introducing Melso Bench, the benchmark for measuring AI accuracy in accounting and tax",
+    "review_14d": null
+  },
+  {
+    "id": 2026,
+    "term": "NeuroWorld-50M",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/DevHunterAI/NeuroWorld-50M",
+    "excerpt": "A **49.8M-parameter hybrid world model**",
+    "review_14d": null
+  },
+  {
+    "id": 2027,
+    "term": "PhaseIt",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/alluja/PhaseIt",
+    "excerpt": "**PhaseIt** is a whole-song continuous metrical phase-field and neural DJ beat-grid analysis model",
+    "review_14d": null
+  },
+  {
+    "id": 2028,
+    "term": "QuillShield",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/quillshield",
+    "excerpt": "QuillShield audits the security of your Solidity contracts from the chat.",
+    "review_14d": null
+  },
+  {
+    "id": 2029,
+    "term": "RepoDiet",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/amit5214/status/2137580503377092774",
+    "excerpt": "A new benchmark, RepoDiet, says the bigger problem isn't missing dead code.",
+    "review_14d": null
+  },
+  {
+    "id": 2030,
+    "term": "Sponsor4Me",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/sponsor4me",
+    "excerpt": "Sponsor4Me helps brands and agencies audit any public Instagram account before spending on sponsorships.",
+    "review_14d": null
+  },
+  {
+    "id": 2031,
+    "term": "TalonClip",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/AbhiKum361956/status/2137583518452777026",
+    "excerpt": "TalonClip is live on Product Hunt today",
+    "review_14d": null
+  },
+  {
+    "id": 2032,
+    "term": "TrimTo",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/polebug/status/2137542222182830272",
+    "excerpt": "我开源了一个 agent token 审计工具 TrimTo",
+    "review_14d": null
+  },
+  {
+    "id": 2033,
+    "term": "ashLM",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/justanurag/ashLM",
+    "excerpt": "A small chat model trained **from scratch** by Anurag",
+    "review_14d": null
+  },
+  {
+    "id": 2034,
+    "term": "mSense",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://launcharchive.ai/launches/mia-s-ai-lab--x_2137275025627509221",
+    "excerpt": "Introducing mSense. Talk to your firewall like you talk to ChatGPT.",
+    "review_14d": null
+  },
+  {
+    "id": 2035,
+    "term": "moodbots",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/thekitze/status/2137559187483713920",
+    "excerpt": "introducing moodbots",
+    "review_14d": null
+  },
+  {
+    "id": 2036,
+    "term": "深光 AF 55mm F2.0 GFX",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zEMtx1VH8s",
+    "excerpt": "深光影像今日发布中画幅镜头 AF 55mm F2.0 GFX，现已开始预售",
+    "review_14d": null
+  },
+  {
+    "id": 2037,
+    "term": "AlphaDesk",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/z_anna54004/status/2137552599264240003",
+    "excerpt": "Launched AlphaDesk on Product Hunt today.",
+    "review_14d": null
+  },
+  {
+    "id": 2038,
+    "term": "AresXS1-3M",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/ArrowLabs/AresXS1-3M",
+    "excerpt": "AresXS1-3M is a 3M parameter SLM for text generation, it is the first model in the AresXS family",
+    "review_14d": null
+  },
+  {
+    "id": 2039,
+    "term": "Astorie",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/astorie",
+    "excerpt": "Use Astorie from chat to browse image and video models, get a credit quote, and open saved results in the Astorie canvas.",
+    "review_14d": null
+  },
+  {
+    "id": 2040,
+    "term": "Catio",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/isuke118/status/2137530254013149438",
+    "excerpt": "ゲームとペットを一緒に配信できるWindowsアプリ「#Catio」を作りました！",
+    "review_14d": null
+  },
+  {
+    "id": 2041,
+    "term": "ClickMassa",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/clickmassa",
+    "excerpt": "ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger, and Telegram.",
+    "review_14d": null
+  },
+  {
+    "id": 2042,
+    "term": "FrontierProofBench-DAG",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/plbbl8/status/2137548854337978568",
+    "excerpt": "Introducing FrontierProofBench-50 &amp; FrontierProofBench-DAG",
+    "review_14d": null
+  },
+  {
+    "id": 2043,
+    "term": "Galaxy Studio",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zEVbgVvwYx",
+    "excerpt": "三星首款头戴式无线耳机 Galaxy Studio 外观图流出，型号为 SM-U700",
+    "review_14d": null
+  },
+  {
+    "id": 2044,
+    "term": "Guestar",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/guestar",
+    "excerpt": "Scores any small business website from 0 to 100 on how easily search engines, AI assistants and customers can find, read and contact it, and lists the fix",
+    "review_14d": null
+  },
+  {
+    "id": 2045,
+    "term": "Hy4-Hypa",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zEVbgVvwYy",
+    "excerpt": "并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。",
+    "review_14d": null
+  },
+  {
+    "id": 2046,
+    "term": "MTT T1000",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zEQsjEm4FG",
+    "excerpt": "MTT T1000 系公司数据中心级 AI 推理 GPU，主要面向大语言模型、CV 模型、视频生成等 AI 应用场景",
+    "review_14d": null
+  },
+  {
+    "id": 2047,
+    "term": "Mydomainer",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/mydomainer",
+    "excerpt": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's",
+    "review_14d": null
+  },
+  {
+    "id": 2048,
+    "term": "Neatrip",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/neatrip",
+    "excerpt": "Read and update your trips in Neatrip: plans, bookings, costs and packing lists.",
+    "review_14d": null
+  },
+  {
+    "id": 2049,
+    "term": "Orbixo AI",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://nicklaunches.com/products/orbixo-ai/",
+    "excerpt": "Orbixo AI provides AI tools for businesses that want to make their existing websites more helpful without rebuilding them.",
+    "review_14d": null
+  },
+  {
+    "id": 2050,
+    "term": "Pwmicro-AD",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/datasets/zhangtianrui/PWmicro-AD",
+    "excerpt": "Pwmicro-AD (Patterned Wafer Microstructure Anomaly Detection Dataset) comprises **7,122 optical micrographs**",
+    "review_14d": null
+  },
+  {
+    "id": 2051,
+    "term": "QueryBear",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/querybear",
+    "excerpt": "Ask questions about your database in plain English.",
+    "review_14d": null
+  },
+  {
+    "id": 2052,
+    "term": "ReachHawks",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://submitaitools.org/reachhawks-com/",
+    "excerpt": "ReachHawks is a sales engagement platform that brings outbound email, LinkedIn outreach, inbound lead capture, and reply management into",
+    "review_14d": null
+  },
+  {
+    "id": 2053,
+    "term": "RubricLens",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://www.modelscope.cn/posts/441894",
+    "excerpt": "RubricLens（课证批阅搭档）面向零编程一线教师，提供可执行8要素量表、原文高亮证据追溯、全班横向一致性检查",
+    "review_14d": null
+  },
+  {
+    "id": 2054,
+    "term": "Sakura Seats",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/sakura-seats",
+    "excerpt": "Plan ANA and JAL award flights between Japan and North America, Hawaii, Asia and Europe.",
+    "review_14d": null
+  },
+  {
+    "id": 2055,
+    "term": "TuringTint",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/KeeKeee/turingtint",
+    "excerpt": "This Space runs only the two TuringTint detector models on ZeroGPU.",
+    "review_14d": null
+  },
+  {
+    "id": 2056,
+    "term": "UnrealCodeGraph",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/Naotsun_UE/status/2137572549756383240",
+    "excerpt": "UnrealCodeGraph v0.1.0 is now open source on GitHub!",
+    "review_14d": null
+  },
+  {
+    "id": 2057,
+    "term": "VerseCheck",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/tanmayhadke/versecheck",
+    "excerpt": "Paste a Bible quote. VerseCheck finds the real verse, shows what differs and says whether the **meaning** changed.",
+    "review_14d": null
+  },
+  {
+    "id": 2058,
+    "term": "VirtuDoc",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/Motorcode/status/2137547750237741483",
+    "excerpt": "I built VirtuDoc to give AI agents access to local documentation.",
+    "review_14d": null
+  },
+  {
+    "id": 2059,
+    "term": "nuiboop",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/satoshitagomori/status/2137544667101049169",
+    "excerpt": "nuiboopっていうんだけど",
+    "review_14d": null
+  },
+  {
+    "id": 2060,
+    "term": "orb-devnet-1",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://www.theblockbeats.info/flash/385109",
+    "excerpt": "以太坊后量子更新显示 orb-devnet-1 已上线，包含 8 个共识客户端、51 个节点、45,216 个验证者及模拟的 2,280 万枚 ETH 质押量。",
+    "review_14d": null
+  },
+  {
+    "id": 2061,
+    "term": "unclobber",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/nitishagar/status/2137564710853881933",
+    "excerpt": "npx unclobber",
+    "review_14d": null
+  },
+  {
+    "id": 2062,
+    "term": "竹vs翁",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/TomozoP/status/2137528743279427666",
+    "excerpt": "ソウルライク昔話ゲーム、「竹vs翁」を公開しました",
+    "review_14d": null
+  },
+  {
+    "id": 2063,
+    "term": "Arc 5.8",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/ArtificialFrontiers/Arc-5.8-9B",
+    "excerpt": "**Arc 5.8 9B** is a capable, direct, technical local model",
+    "review_14d": null
+  },
+  {
+    "id": 2064,
+    "term": "Artery",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/jondoescoding/status/2137557935081615693",
+    "excerpt": "Introducing Artery.",
+    "review_14d": null
+  },
+  {
+    "id": 2065,
+    "term": "BrightTurn",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/brightturn",
+    "excerpt": "BrightTurn keeps your job search in one place: what you want from your work, the roles that fit, the ones you passed on and why, and every application wit",
+    "review_14d": null
+  },
+  {
+    "id": 2066,
+    "term": "Dearline",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://submitaitools.org/dearline-app/",
+    "excerpt": "Dearline is an 18+ daily emotional AI companion designed for calm, authentic SFW conversations and original character",
+    "review_14d": null
+  },
+  {
+    "id": 2067,
+    "term": "EduTOFU-C",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/datasets/laila-Sul/EduTOFU-C",
+    "excerpt": "EduTOFU-C is a machine-unlearning benchmark in the style of [TOFU](https://huggingface.co/datasets/locuslab/TOFU), set in education.",
+    "review_14d": null
+  },
+  {
+    "id": 2068,
+    "term": "FQuickSite",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/faizan_cho33327/status/2137518927831793803",
+    "excerpt": "I built FQuickSite with 124 templates across 18 categories and a visual editor",
+    "review_14d": null
+  },
+  {
+    "id": 2069,
+    "term": "GanttMaster",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/ganttmaster",
+    "excerpt": "GanttMaster is an AI-native project management platform that enables AI agents to plan, manage, and analyze real projects through natural language.",
+    "review_14d": null
+  },
+  {
+    "id": 2070,
+    "term": "GrantData",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/grantdata",
+    "excerpt": "GrantData helps nonprofit teams find U.S. organizations by name or EIN, compare peer finances, trace historical grants and shared funders, and review disc",
+    "review_14d": null
+  },
+  {
+    "id": 2071,
+    "term": "MiraMe",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/mirame",
+    "excerpt": "Connect your real MiraMe wardrobe for personalized outfit recommendations, calendar outfit planning, color season styling, and smart packing lists.",
+    "review_14d": null
+  },
+  {
+    "id": 2072,
+    "term": "MyTripDude",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/mytripdude",
+    "excerpt": "Plan trips by chatting. MyTripDude creates trips, plans each day, saves hotels and transport, tracks expenses against your budget, and keeps packing lists",
+    "review_14d": null
+  },
+  {
+    "id": 2073,
+    "term": "Sill",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/sill",
+    "excerpt": "Sill turns photos of a holiday rental or listing into a 3D tour that guests and buyers walk through in their browser.",
+    "review_14d": null
+  },
+  {
+    "id": 2074,
+    "term": "SpellingJoy",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/spellingjoy",
+    "excerpt": "Spelling practice and printable pages from any word list, for K-6 teachers and parents.",
+    "review_14d": null
+  },
+  {
+    "id": 2075,
+    "term": "Stack Inn",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/windows_kun/status/2137522781810237653",
+    "excerpt": "はじめてのゲーム「Stack Inn（スタックイン）」を作りました。",
+    "review_14d": null
+  },
+  {
+    "id": 2076,
+    "term": "Tokusa",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/creativetomred/status/2137534902686118068",
+    "excerpt": "個人開発者同士で作品をテストし合えるサービス「Tokusa」を作りました",
+    "review_14d": null
+  },
+  {
+    "id": 2077,
+    "term": "索尼A7S IV",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zEXrSfAEkb",
+    "excerpt": "索尼A7S IV微单谍照曝光，消息称将于明年1月发布",
+    "review_14d": null
+  },
+  {
+    "id": 2078,
+    "term": "联想拯救者C200 Pro",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zENV9mRPH6",
+    "excerpt": "联想拯救者 C200 Pro 采用氮化镓方案，最大总输出功率达 200W MAX，配备三个 USB-C 接口",
+    "review_14d": null
+  },
+  {
+    "id": 2079,
+    "term": "Akio Data Ops",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/movingpaperz/status/2137563509710082483",
+    "excerpt": "We are live on Product Hunt today with Akio Data Ops.",
+    "review_14d": null
+  },
+  {
+    "id": 2080,
+    "term": "AtoneX",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/atoneXOne/status/2137519683603722590",
+    "excerpt": "Introducing AtoneX",
+    "review_14d": null
+  },
+  {
+    "id": 2081,
+    "term": "Atzuno Safe Data Cleaner",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://saascubes.com/saas/atzuno-safe-data-cleaner",
+    "excerpt": "Atzuno Safe Data Cleaner is a disk cleanup app for macOS that shows what is safe to delete, then lets you decide.",
+    "review_14d": null
+  },
+  {
+    "id": 2082,
+    "term": "GeekClinic",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/geekwrestler/geekclinic",
+    "excerpt": "GeekClinic: can you trick an AI receptionist?",
+    "review_14d": null
+  },
+  {
+    "id": 2083,
+    "term": "Hardly Vacant",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/hardly-vacant",
+    "excerpt": "Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors",
+    "review_14d": null
+  },
+  {
+    "id": 2084,
+    "term": "HiCora VLA",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/gadzhiaskhabaliev/HiCora_VLA",
+    "excerpt": "# HiCora VLA — артефакты чистых MetaWorld-экспериментов",
+    "review_14d": null
+  },
+  {
+    "id": 2085,
+    "term": "NAAG Studio",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://launcharchive.ai/launches/naag-studio--x_2137247246706225201",
+    "excerpt": "We're launching our animation library completely for free!",
+    "review_14d": null
+  },
+  {
+    "id": 2086,
+    "term": "Nene Media",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/nene-media",
+    "excerpt": "No-auth, read-only remote MCP server for 60fps HTML motion snippets, SaaS launch storyboards, VIDEO.md remakes, and free $0 preview images (3/hr per IP).",
+    "review_14d": null
+  },
+  {
+    "id": 2087,
+    "term": "Physical Gym",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/feng_kairui17/status/2137555711257395502",
+    "excerpt": "We’ve open-sourced Physical Gym, a GPU-native JAX framework for testing controllers under real-time constraints.",
+    "review_14d": null
+  },
+  {
+    "id": 2088,
+    "term": "Prism Glow",
+    "source": "gh",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://github.com/Deepsleep114/prism-glow",
+    "excerpt": "专为 Wallpaper Engine 联动优化的 Windows 版 Codex 美化插件。",
+    "review_14d": null
+  },
+  {
+    "id": 2089,
+    "term": "Suited Bridge",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/TheSuitedApes/status/2137586451760251264",
+    "excerpt": "Introducing Suited Bridge!",
+    "review_14d": null
+  },
+  {
+    "id": 2090,
+    "term": "EvolvingResearch",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/HendrixJoshua/status/2137542292122599874",
+    "excerpt": "new benchmark EvolvingResearch tested AI agents on 150 tasks where users changed their mind mid-flight.",
+    "review_14d": null
+  },
+  {
+    "id": 2091,
+    "term": "LibRSI",
+    "source": "gh",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://github.com/RL-MIND/LibRSI",
+    "excerpt": "LibRSI — A unified framework for agent-level recursive self-improvement",
+    "review_14d": null
+  },
+  {
+    "id": 2092,
+    "term": "MarketHunt",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/markethunt",
+    "excerpt": "MarketHunt is a launch and discovery platform for new products.",
+    "review_14d": null
+  },
+  {
+    "id": 2093,
+    "term": "ScalePilot",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/scalepilot",
+    "excerpt": "Search your ScalePilot Second Brain, contacts and deals.",
+    "review_14d": null
+  },
+  {
+    "id": 2094,
+    "term": "contentgrove",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/contentgrove",
+    "excerpt": "See which YouTube videos drive sales for your business.",
+    "review_14d": null
+  },
+  {
+    "id": 2095,
+    "term": "securl",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/techiee0suw/status/2137527736650301583",
+    "excerpt": "securl is an open source mcp vault that injects credentials safely.",
+    "review_14d": null
+  },
+  {
+    "id": 2096,
+    "term": "wstack",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/wazootech/status/2137582996979163616",
+    "excerpt": "Put your coding agent on the night shift with wstack, a light set of open source skills.",
+    "review_14d": null
+  },
+  {
+    "id": 2097,
+    "term": "Adrenaline List",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/adrenalinelist",
+    "excerpt": "Search adrenaline adventures worldwide by country, type, intensity, month and duration.",
+    "review_14d": null
+  },
+  {
+    "id": 2098,
+    "term": "Bots Incorporated",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/bots-incorporated",
+    "excerpt": "Bot Mall by Bots Incorporated lets any AI assistant search real local businesses across 12 aisles, read live prices and open times, and hand the person a",
+    "review_14d": null
+  },
+  {
+    "id": 2099,
+    "term": "CodeRocket Core",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/CodeRocketApp/status/2137567246260248772",
+    "excerpt": "CodeRocket Core launched today.",
+    "review_14d": null
+  },
+  {
+    "id": 2100,
+    "term": "StackUp AI",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://submitaitools.org/stackupai-co/",
+    "excerpt": "StackUp AI is an AI discovery platform designed to help people find the right AI tools for their work.",
+    "review_14d": null
+  },
+  {
+    "id": 2101,
+    "term": "Sunspire Bastion",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/Deltavega/sunspire-bastion-msstore",
+    "excerpt": "# Sunspire Bastion / Sunspire Bastion Parkool Studios — Progressive Web App build for Microsoft Store packaging (PWABuilder).",
+    "review_14d": null
+  },
+  {
+    "id": 2102,
+    "term": "Don Moretti AI Video",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://submitaitools.org/donmorettiai-org/",
+    "excerpt": "Don Moretti AI Video turns one clear, front-facing photo into a finished 10-second vertical Don Moretti AI dance video in your",
+    "review_14d": null
+  },
+  {
+    "id": 2103,
+    "term": "Duckventure",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/RemiFabre/duckventure",
+    "excerpt": "# Duckventure (working title)",
+    "review_14d": null
+  },
+  {
+    "id": 2104,
+    "term": "Fire Your Coach",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/fire-your-coach",
+    "excerpt": "Your training record from the Fire Your Coach app: plan, sessions, conditioning and readiness.",
+    "review_14d": null
+  },
+  {
+    "id": 2105,
+    "term": "Gordon World Model",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/ank3it/status/2137583108799226100",
+    "excerpt": "We’re live on Product Hunt and already ranking #3!",
+    "review_14d": null
+  },
+  {
+    "id": 2106,
+    "term": "Peasy",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/peasy",
+    "excerpt": "Ask Peasy helps CPG teams work with inventory, orders, and bills.",
+    "review_14d": null
+  },
+  {
+    "id": 2107,
+    "term": "SIT Connect",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/sit-connect",
+    "excerpt": "SIT Connect helps students find a place to study abroad.",
+    "review_14d": null
+  },
+  {
+    "id": 2108,
+    "term": "data4ai",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/data4ai",
+    "excerpt": "Look up read-only professional esports data including match scores, win probabilities, Elo team rankings, and tournaments across CS2, League of Legends, V",
+    "review_14d": null
+  },
+  {
+    "id": 2109,
+    "term": "AutoRoboTask",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/i/trending/2137564415600029882",
+    "excerpt": "including AutoRoboTask for generating simulation tasks",
+    "review_14d": null
+  },
+  {
+    "id": 2110,
+    "term": "CreaXD",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/DanielAtik/status/2137531483145330715",
+    "excerpt": "I built CreaXD around that exact workflow",
+    "review_14d": null
+  },
+  {
+    "id": 2111,
+    "term": "EasyRegistry",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/easyregistry",
+    "excerpt": "Find public gift registries and gift ideas, or sign in to manage your own registry: add, edit and remove gifts, change its settings and see contributions",
+    "review_14d": null
+  },
+  {
+    "id": 2112,
+    "term": "MicTestLab",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://saascubes.com/saas/mictestlab",
+    "excerpt": "MicTestLab is a free microphone test that runs in the browser tab.",
+    "review_14d": null
+  },
+  {
+    "id": 2113,
+    "term": "PeakAI",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/peakai",
+    "excerpt": "Search business contacts and companies in plain words, then get work emails, and mobile numbers or personal emails on request.",
+    "review_14d": null
+  },
+  {
+    "id": 2114,
+    "term": "Skylanex",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/_skylanex_/status/2137568002107117588",
+    "excerpt": "Skylanex is launching today.",
+    "review_14d": null
+  },
+  {
+    "id": 2115,
+    "term": "Sofreh",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/MmatinH/sofreh",
+    "excerpt": "نسخه‌ی نمایشی اپ فروش غذای سالم و فروش‌نرفته‌ی آخر شب",
+    "review_14d": null
+  },
+  {
+    "id": 2116,
+    "term": "Hunafa",
+    "source": "hf",
+    "score": 0.66,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/Zkshazly/hunafa-quran-small",
+    "excerpt": "This repository holds the speech model used by the Hunafa app to check a reciter's memorization on the phone, without internet.",
+    "review_14d": null
+  },
+  {
+    "id": 2117,
+    "term": "KILLDOZER SIMULATOR",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/WBSApparel/status/2137554095397380349",
+    "excerpt": "KILLDOZER SIMULATOR is a top-down destruction simulator now available on stream.",
+    "review_14d": null
+  },
+  {
+    "id": 2118,
+    "term": "ListingPulse Pro",
+    "source": "hf",
+    "score": 0.66,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/spaces/opsguard-n8n/listingpulse-pro-amazon-etsy-audit",
+    "excerpt": "# ListingPulse Pro — Amazon & Etsy Listing SEO, Fee & Profit Auditor",
+    "review_14d": null
+  },
+  {
+    "id": 2119,
+    "term": "RustCut",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/ashelycole01/status/2137518944982536701",
+    "excerpt": "RustCut speaks it too, so any agent can edit video with it",
+    "review_14d": null
+  },
+  {
+    "id": 2120,
+    "term": "The Rounds: After Hours",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/NextreX/status/2137518942771937561",
+    "excerpt": "I built The Rounds: After Hours, a playable 3D hospital showcasing my healthcare product and AI work.",
+    "review_14d": null
+  },
+  {
+    "id": 2121,
+    "term": "B Smart Glasses",
+    "source": "x",
+    "score": 0.64,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/i/trending/2137584938904129707",
+    "excerpt": "introduced B Smart Glasses with features like a built-in camera, Gemini-powered AI assistant",
+    "review_14d": null
+  },
+  {
+    "id": 2122,
+    "term": "Wheat Factory Tycoon",
+    "source": "x",
+    "score": 0.64,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/wanderlust4846/status/2137519239963775331",
+    "excerpt": "Wheat Factory Tycoon on Roblox",
+    "review_14d": null
+  },
+  {
+    "id": 2123,
+    "term": "Guide to Energy",
+    "source": "x",
+    "score": 0.62,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/JennyMiamiTV/status/2137549143258349656",
+    "excerpt": "Guide to Energy is live.",
+    "review_14d": null
+  },
+  {
+    "id": 2124,
+    "term": "ImageTextEdit",
+    "source": "sitemap",
+    "score": 0.62,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://findly.tools/imagetextedit",
+    "excerpt": "ImageTextEdit lets you replace, translate, fix, or remove visible text inside flat JPG, PNG, and WebP images directly in your browser",
+    "review_14d": null
+  },
+  {
+    "id": 2125,
+    "term": "Naven",
+    "source": "x",
+    "score": 0.62,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://x.com/NavenNetwork/status/2137568993821299082",
+    "excerpt": "with Naven introducing dual-signature receipts powered by EIP-712 and ML-DSA-65.",
+    "review_14d": null
+  },
+  {
+    "id": 2126,
+    "term": "DimonAI",
+    "source": "hf",
+    "score": 0.6,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://huggingface.co/dimonkrytoi3000/DimonAI-V1",
+    "excerpt": "**DimonAI** is a small conversational language model (~500M parameters) created by **Dimon**.",
+    "review_14d": null
+  },
+  {
+    "id": 2127,
+    "term": "Diagram AI",
+    "source": "sitemap",
+    "score": 0.58,
+    "first_seen": "2026-12-29T00:32+08:00",
+    "url": "https://submitaitools.org/aidiagram-net/",
+    "excerpt": "Diagram AI is an AI flowchart generator and interactive draw.io vector workspace built for engineers, product managers, business",
+    "review_14d": null
   }
 ]
