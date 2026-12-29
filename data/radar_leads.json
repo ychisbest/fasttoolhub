@@ -24038,5 +24038,645 @@
     "url": "https://solhub.work/products/lunasol-ai-my8kdnqu/",
     "excerpt": "给设计师的AI提示词模板库，按场景分组，一键复制中英文提示词。",
     "review_14d": null
+  },
+  {
+    "id": 2405,
+    "term": "Space Chopsticks",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/techblackhole/status/2137880959286755618",
+    "excerpt": "Space Chopsticks is live on Product Hunt today 🥢🚀 Catch the falling booster with giant chopsticks — free in your browser.",
+    "review_14d": null
+  },
+  {
+    "id": 2406,
+    "term": "Mauvi UI",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/mauviui/status/2137914924794048555",
+    "excerpt": "Introducing Mauvi UI — 32 open-source React components for AI agent interfaces.",
+    "review_14d": null
+  },
+  {
+    "id": 2407,
+    "term": "TaxKeel",
+    "source": "x",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/TaxKeel/status/2137919456793772308",
+    "excerpt": "TaxKeel is live on Product Hunt today 🚀\nClient portal, organizers, e-signatures, workflow and invoices for small tax firms.",
+    "review_14d": null
+  },
+  {
+    "id": 2408,
+    "term": "YipEnglish",
+    "source": "x",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/yip_english/status/2137924612260577532",
+    "excerpt": "I built YipEnglish because every phonics app I tried wanted a subscription, or showed my son a whole load of advertisements.",
+    "review_14d": null
+  },
+  {
+    "id": 2409,
+    "term": "DForge AI",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/DSuiteAI/status/2137941481889632399",
+    "excerpt": "Just launched DForge AI on Product Hunt! 🚀\nTurn rough ideas into structured micro-SaaS build playbooks",
+    "review_14d": null
+  },
+  {
+    "id": 2410,
+    "term": "UncensoredCode",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/UncensoredTokns/status/2137941885838938477",
+    "excerpt": "Introducing UncensoredCode",
+    "review_14d": null
+  },
+  {
+    "id": 2411,
+    "term": "ParcelGun",
+    "source": "x",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/Pratham9454/status/2137936544292122685",
+    "excerpt": "Launched ParcelGun on Product Hunt today 🚀 Solo founder from India — it turns your phone into a barcode scanner gun",
+    "review_14d": null
+  },
+  {
+    "id": 2412,
+    "term": "Northstar",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/EMatthewEngland/status/2137912963755291112",
+    "excerpt": "Northstar is on Product Hunt today. It ingests OpenTelemetry traces from production AI agents and shows latency, errors, model provider, and cost run by run.",
+    "review_14d": null
+  },
+  {
+    "id": 2413,
+    "term": "分割株Watch",
+    "source": "x",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://x.com/trader_hashang/status/2137902218741477627",
+    "excerpt": "株Bizの新アプリ「分割株Watch」を公開しました",
+    "review_14d": null
+  },
+  {
+    "id": 2414,
+    "term": "Daftari",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/omarZACK/daftari-digits-crnn-ctc",
+    "excerpt": "Daftari — Online Handwritten Multi-Digit CRNN-CTC Models (v1.0)",
+    "review_14d": null
+  },
+  {
+    "id": 2415,
+    "term": "MatteMicro",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/mesmertech/mesm-mattemicro-live",
+    "excerpt": "MatteMicro-Live blurs or replaces your webcam background during a browser video call.",
+    "review_14d": null
+  },
+  {
+    "id": 2416,
+    "term": "ATME",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/extbc-com/ATME",
+    "excerpt": "ATME-1 (AI Text Metadata Encoding) puts machine-readable metadata inside an ordinary Unicode string, next to the text.",
+    "review_14d": null
+  },
+  {
+    "id": 2417,
+    "term": "VTX-N1",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/VTXAI/vtx-n1",
+    "excerpt": "**VTX-N1** is a compact **98.8M-parameter** causal language model developed under **VTXAI**",
+    "review_14d": null
+  },
+  {
+    "id": 2418,
+    "term": "Delarius",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/AiMinr/Delarius-1.0",
+    "excerpt": "Delarius 1.0 by AiMinr is a collection of specialized frontier LLMs built for mining, geology, geotechnical, process, and metallurgical engineering.",
+    "review_14d": null
+  },
+  {
+    "id": 2419,
+    "term": "MorphBRX",
+    "source": "hf",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/proudcatfish/MorphBRX",
+    "excerpt": "MorphBRX: a morphological analyser for Bodo",
+    "review_14d": null
+  },
+  {
+    "id": 2420,
+    "term": "OMNIVIA",
+    "source": "hf",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/BahamutRU/russian-omni-duplex",
+    "excerpt": "OMNIVIA (Omni-Modal Neural Interactive Voice & Intelligence Assistant)",
+    "review_14d": null
+  },
+  {
+    "id": 2421,
+    "term": "Ayvu",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/SynastriaNetworks/Ayvu",
+    "excerpt": "Ayvu é um tokenizer de 32K da SynastrIA para guarani, jopara, espanhol, português e inglês.",
+    "review_14d": null
+  },
+  {
+    "id": 2422,
+    "term": "TonePrism",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/tsubaki39/TonePrism",
+    "excerpt": "Streaming speech-to-viseme model for Mandarin, Japanese, and English, built for real-time Live2D and VRM lip sync from TTS or microphone audio.",
+    "review_14d": null
+  },
+  {
+    "id": 2423,
+    "term": "AniScope AI",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/rohan1406/aniscope-ai",
+    "excerpt": "**Anime audience intelligence and commercial-opportunity platform** — a B2B decision-support tool for Japanese entertainment companies investigating opportunities in India.",
+    "review_14d": null
+  },
+  {
+    "id": 2424,
+    "term": "Openweight League",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/mithilab/openweight-league",
+    "excerpt": "Openweight League\n\nWhich open model wins a fist fight? 31 fighters, from 3,944 numbers inside to 1.6 trillion, meet in a 3D ring.",
+    "review_14d": null
+  },
+  {
+    "id": 2425,
+    "term": "AffiliBrain AI",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/kaponex/affilibrain",
+    "excerpt": "AffiliBrain AI — afiliados e lojistas: nichos, catálogo, ganchos com IA, avatar de IA, vitrine e vendas do dia.",
+    "review_14d": null
+  },
+  {
+    "id": 2426,
+    "term": "NOIRFRAME",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/1huzaifa/noirframe-studio",
+    "excerpt": "NOIRFRAME — AI Video Generation Studio (Website)",
+    "review_14d": null
+  },
+  {
+    "id": 2427,
+    "term": "Naledi",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/thabiso/nahavoice-receptionist",
+    "excerpt": "Naledi — South African voice receptionist (inbound only)",
+    "review_14d": null
+  },
+  {
+    "id": 2428,
+    "term": "SplatLoop Bench",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/3194457411huang/splatloop-bench",
+    "excerpt": "SplatLoop Bench\n\nCan AI Agents Improve Gaussian Splatting Algorithms?",
+    "review_14d": null
+  },
+  {
+    "id": 2429,
+    "term": "VOVR-Stream",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/pocis/VOVR-Stream",
+    "excerpt": "A streaming inference implementation for [VOVR-Fast](https://github.com/PolyU-VCLab/VOVR), with a default ComfyUI integration and reusable Python API.",
+    "review_14d": null
+  },
+  {
+    "id": 2430,
+    "term": "TrustContrast",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/datasets/samed/TrustContrast",
+    "excerpt": "**TrustContrast** is a minimal-contrast benchmark and training corpus for evaluating **Over-Refusal (False Positives)** and **Trust-Boundary Security** in Multi-Agent LLM Systems.",
+    "review_14d": null
+  },
+  {
+    "id": 2431,
+    "term": "ReasonBind-Bench",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/datasets/xmuljc/ReasonBind-Bench-v1",
+    "excerpt": "A strictly image-disjoint and H&M SPU-disjoint multi-image conditional attribute binding benchmark",
+    "review_14d": null
+  },
+  {
+    "id": 2432,
+    "term": "TrustIoMT",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/datasets/nisargnm/TrustIoMT",
+    "excerpt": "TrustIoMT: A Multi-Site Calibrated Synthetic Benchmark Dataset for Medical IoT Sensor Trust and Fault Survival",
+    "review_14d": null
+  },
+  {
+    "id": 2433,
+    "term": "MLLR-Bench",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/datasets/Pras13/mllr-bench",
+    "excerpt": "MLLR-Bench: Missing Linguistic Link Recovery",
+    "review_14d": null
+  },
+  {
+    "id": 2434,
+    "term": "CrownPrism",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://huggingface.co/spaces/Prince101005/crownprism-api",
+    "excerpt": "Privacy-first, anonymous, temporary-storage FastAPI backend for **CrownPrism**",
+    "review_14d": null
+  },
+  {
+    "id": 2435,
+    "term": "Claudus",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/HHAKOBIAN/claudus",
+    "excerpt": "Early version (0.1). Claudus runs the Claude Code you already have.",
+    "review_14d": null
+  },
+  {
+    "id": 2436,
+    "term": "Bleed",
+    "source": "gh",
+    "score": 0.72,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/R44VC0RP/bleed",
+    "excerpt": "Layout, photo editing, live shaders, and code share one canvas.",
+    "review_14d": null
+  },
+  {
+    "id": 2437,
+    "term": "Atelier Canvas",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+    "excerpt": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP)",
+    "review_14d": null
+  },
+  {
+    "id": 2438,
+    "term": "Freebotter",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "excerpt": "Freebotter for Mac, Windows and Linux. Give your free chatbot features others pay for.",
+    "review_14d": null
+  },
+  {
+    "id": 2439,
+    "term": "Tapedeck",
+    "source": "gh",
+    "score": 0.68,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/Mindus1/tapedeck",
+    "excerpt": "Records Twitch, YouTube and Kick live streams automatically, with chat replay and a library of your own",
+    "review_14d": null
+  },
+  {
+    "id": 2440,
+    "term": "Goxifier",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/swisskyrepo/Goxifier",
+    "excerpt": "Proxychains equivalent for Windows",
+    "review_14d": null
+  },
+  {
+    "id": 2441,
+    "term": "Afterbloom Paper Diorama",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/d8dzmf5mfn/afterbloom-paper-diorama",
+    "excerpt": "A Codex skill for building 2:1 isometric pixel scenes in Godot.",
+    "review_14d": null
+  },
+  {
+    "id": 2442,
+    "term": "sTLA+",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/vjeux/stlaplus",
+    "excerpt": "sTLA+: a faster, drop-in replacement for the TLA+ tools, without Java",
+    "review_14d": null
+  },
+  {
+    "id": 2443,
+    "term": "HeadKit",
+    "source": "gh",
+    "score": 0.76,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/ahmetdoogan/HeadKit",
+    "excerpt": "HeadKit is a browser-based character editor for illustrated football portraits.",
+    "review_14d": null
+  },
+  {
+    "id": 2444,
+    "term": "Mise-Tela",
+    "source": "gh",
+    "score": 0.92,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/coderxzh/Mise-Tela-Releases",
+    "excerpt": "# Mise-Tela · 本地 AI 无限画布",
+    "review_14d": null
+  },
+  {
+    "id": 2445,
+    "term": "Tailguard",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/JosTheDude/tailguard",
+    "excerpt": "Tailguard allows you to run multiple Wireguard, Tailscale, and Cisco configs without breaking MacOS networking!",
+    "review_14d": null
+  },
+  {
+    "id": 2446,
+    "term": "Glasser",
+    "source": "gh",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/Mr-P0tat00/Glasser",
+    "excerpt": "Glasser is a standalone iOS app for tuning the Liquid Glass materials on iOS 26/27",
+    "review_14d": null
+  },
+  {
+    "id": 2447,
+    "term": "NeuroPet",
+    "source": "gh",
+    "score": 0.76,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/Weiwei1129/NeuroPet",
+    "excerpt": "A desktop pet with Neuro, Evil and Vedal (fan-made, not official).",
+    "review_14d": null
+  },
+  {
+    "id": 2448,
+    "term": "StickerDrawer",
+    "source": "gh",
+    "score": 0.76,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/MashiroCodfish/StickerDrawer",
+    "excerpt": "贴纸抽屉是一款 iPhone 贴纸键盘，让你在 QQ、X 和 iMessage 等 App 里发送喜欢的 Telegram 贴纸和动图。",
+    "review_14d": null
+  },
+  {
+    "id": 2449,
+    "term": "NeigeDungeon",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/Neige7/NeigeDungeon",
+    "excerpt": "**NeigeDungeon 是免费开源的 Minecraft 副本插件，支持 Paper 1.20.1 和 26.3。**",
+    "review_14d": null
+  },
+  {
+    "id": 2450,
+    "term": "Myriakin",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/Hao0321/Myriakin",
+    "excerpt": "Myriakin 遊戲引擎・Windows 社群公開測試版下載與問題回報",
+    "review_14d": null
+  },
+  {
+    "id": 2451,
+    "term": "MergeBees",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/SwarmOvo/MergeBees",
+    "excerpt": "MergeBees 开工蜂 · Codex 多账号并行与多机协作 · Run multiple Codex accounts and computers together on one project.",
+    "review_14d": null
+  },
+  {
+    "id": 2452,
+    "term": "Memesis",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/qwestive-dev/Memesis",
+    "excerpt": "Mimbo is a tiny ASCII robot in an experiment about machine humor.",
+    "review_14d": null
+  },
+  {
+    "id": 2453,
+    "term": "Teaky",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/teaky-project/teaky",
+    "excerpt": "Teaky is a data logger for a vehicle, designed primarily for EVs.",
+    "review_14d": null
+  },
+  {
+    "id": 2454,
+    "term": "ORC BLOOD",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/TheOrcDev/orc-blood",
+    "excerpt": "ORC BLOOD is a game engine for coding agents",
+    "review_14d": null
+  },
+  {
+    "id": 2455,
+    "term": "OreRead",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/lmo990259-max/OreRead",
+    "excerpt": "OreRead is a local, read-only MCP server for mineral processing papers.",
+    "review_14d": null
+  },
+  {
+    "id": 2456,
+    "term": "BeyondNaiWa",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/RowanZhao07/BeyondNaiWa",
+    "excerpt": "A Unified Framework for Fine-Grained Recognition, Open-World Recognition, Semantic Segmentation, Multi-View 3D Reconstruction, and Cross-Domain Generalization of Nai-Family Characters！",
+    "review_14d": null
+  },
+  {
+    "id": 2457,
+    "term": "FerrousTV",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/rohan-js/FerrousTV",
+    "excerpt": "Native WhatsApp client for Android TV built in Rust and Kotlin Views",
+    "review_14d": null
+  },
+  {
+    "id": 2458,
+    "term": "Blue Imago",
+    "source": "gh",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://github.com/Vuslat-Y/blue-imago",
+    "excerpt": "# Blue Imago · 永恒之书",
+    "review_14d": null
+  },
+  {
+    "id": 2459,
+    "term": "Zakura Hinoki",
+    "source": "sitemap",
+    "score": 0.92,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://www.theblockbeats.info/flash/385286",
+    "excerpt": "Zakura 团队宣布推出后量子零知识证明方案 Hinoki",
+    "review_14d": null
+  },
+  {
+    "id": 2460,
+    "term": "Mundus",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://speridlabs.com/research/mundus",
+    "excerpt": "Mundus generates complete, explorable scenes from text, photos or a panorama.",
+    "review_14d": null
+  },
+  {
+    "id": 2461,
+    "term": "Radxa mcDuck",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zG9XgKcxvc",
+    "excerpt": "开源硬件厂商瑞莎（Radxa）昨日宣布推出mcDuck开源双足机器人开发套件并开放预售，预售价2499元。",
+    "review_14d": null
+  },
+  {
+    "id": 2462,
+    "term": "FlashCodeReview",
+    "source": "sitemap",
+    "score": 0.85,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://runtimewire.com/article/flashcodereview-cuts-ai-code-review-token-use-by-up-to-97-1-in-benchmarks",
+    "excerpt": "The researchers behind FlashCodeReview reported in a Dec. 28th arXiv preprint that their system ran up to 7.3 times as fast and used up to 97.1% fewer tokens per pull request than a state-of-the-art baseline",
+    "review_14d": null
+  },
+  {
+    "id": 2463,
+    "term": "HW Car Vault",
+    "source": "sitemap",
+    "score": 0.85,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://findly.tools/hw-car-vault",
+    "excerpt": "HW Car Vault is an independent Hot Wheels catalog and price guide for collectors.",
+    "review_14d": null
+  },
+  {
+    "id": 2464,
+    "term": "Swagga AI Studio",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://findly.tools/swagga-ai-studio",
+    "excerpt": "Swagga AI Studio (swagga-ai.com) is an all-in-one browser workspace for short-form creators",
+    "review_14d": null
+  },
+  {
+    "id": 2465,
+    "term": "AI ToolFlare",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://findly.tools/ai-toolflare",
+    "excerpt": "AI ToolFlare is a curated AI tools directory focused on real ongoing free plans.",
+    "review_14d": null
+  },
+  {
+    "id": 2466,
+    "term": "AtsMark",
+    "source": "sitemap",
+    "score": 0.85,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://provs.app/p/atsmark",
+    "excerpt": "AtsMark compares your resume with a job description and shows an ATS match score, missing keywords and suggested edits before you apply.",
+    "review_14d": null
+  },
+  {
+    "id": 2467,
+    "term": "BankTable AI",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://provs.app/p/banktable-ai",
+    "excerpt": "BankTable AI converts bank statement PDFs, scans and photos to Excel or CSV.",
+    "review_14d": null
+  },
+  {
+    "id": 2468,
+    "term": "Corvanib",
+    "source": "sitemap",
+    "score": 0.93,
+    "first_seen": "2026-12-30T00:32+08:00",
+    "url": "https://tomlaunches.com/tools/corvanib",
+    "excerpt": "Private on-device dictation powered by Corvanib Clean Tagger, local meeting transcripts, Talon voice-annotated screenshots.",
+    "review_14d": null
   }
 ]
