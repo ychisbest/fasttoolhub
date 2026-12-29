@@ -8117,7 +8117,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/OpenAI/status/2131466959531442389",
     "excerpt": "“GPT-6.3 Astra can build things end to end that no model could before.” OpenAI 官方账号 @OpenAI 于 2026-12-11T19:11:38Z（北京时间 12 月 12 日 03:11:38）发帖介绍 GPT-6.3 Astra。官方页面标题为 “Introducing GPT‑6.3 Astra”，写明：“We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.” 帖子还说它在编程、视觉设计和专业工作上树立了新的前沿，当天开始推出，Plus、Pro 和 Business 用户在相同套餐下的用量是 GPT-6.2 Astra 的 3 倍。本雷达已收录 GPT-6.2 Astra（id 652），但此前没有 GPT-6.3 Astra。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='GPT-6.3 Astra' pre7=30.3 last7=28.1 peak=100"
   },
   {
     "id": 813,
@@ -8127,7 +8127,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
     "excerpt": "“Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.” 阿里 Qwen 官方账号 @Alibaba_Qwen 于 2026-12-10T10:21:11Z（北京时间 12 月 10 日 18:21:11）发布 Qwen-SVG。官方说明它把图像、视频、文字和声音写成同一种代码表示：形状写成 <path>，文字写成 <text>，运动写成 transform，声音写成 <cosine> 系数并在浏览器里解码。官方称这是研究上的起点，并给出主页、论文、GitHub（QwenLM/Qwen-SVG）和博客链接；第三方报道称目前还没有公开模型权重或 API。本雷达此前没有 Qwen-SVG。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Qwen-SVG' pre7=28.1 last7=1.4 peak=100"
   },
   {
     "id": 814,
@@ -8137,7 +8137,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
     "excerpt": "“We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T17:10:56Z（北京时间 12 月 11 日 01:10:56）宣布发布两款新的语音转文字模型。Google 官方博客日期为 Dec 10, 2026，写道：“We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio.” 博客称两者在数十种语言上准确率更高，能处理电话中的背景噪声，并允许加入最多 1000 个自定义词；开发者可通过 Google AI Studio 和 Gemini API 使用。本轮竞品 sitemap 中 aistudio.google.com 新增了 gemini-transcribe-1 文档页。本雷达此前没有 Gemini Transcribe 1。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Gemini Transcribe 1' pre7=25.9 last7=3.9 peak=100"
   },
   {
     "id": 815,
@@ -8147,7 +8147,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
     "excerpt": "“We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T17:10:56Z（北京时间 12 月 11 日 01:10:56）同时宣布 Gemini Transcribe 1 和 Transcribe Live 1。Google 官方博客日期为 Dec 10, 2026，开头写道：“Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products.” Live 1 面向实时流式转写和实时语音智能体。本轮 sitemap 中 aistudio.google.com 新增了 gemini-transcribe-live-1 文档页。本雷达此前没有 Gemini Transcribe Live 1。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Gemini Transcribe Live 1' pre7=14.3 last7=1.0 peak=100"
   },
   {
     "id": 816,
@@ -8157,7 +8157,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
     "excerpt": "“ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.” Hugging Face 上 ACE-Music/ACE-Music-V1-Flash 创建于 2026-12-11T04:24Z（北京时间 12 月 11 日 12:24），本轮趋势榜约 620 个赞。GitHub 仓库 ACE-Music/ACE-Music-V1-Flash 创建于 2026-12-11T04:21:45Z，描述为：“ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.” 官方页面标题为 “ACE Music v1 Flash — Open-Source Music Generation Model”，称其为开源音乐生成模型，可本地下载或在浏览器试用。注意：Hugging Face 上的 ACE-Music/ACE-Music-V1-Flash Space 创建于 2026-12-09T08:54，早于窗口；模型仓库和代码仓库的公开时间在窗口内。本雷达此前没有 ACE Music V1 Flash。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='ACE Music V1 Flash' pre7=26.4 last7=21.3 peak=100"
   },
   {
     "id": 817,
@@ -8167,7 +8167,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/thinkymachines/status/2131512385060155713",
     "excerpt": "“We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training.” Thinking Machines Lab 官方账号 @thinkymachines 于 2026-12-11T22:12:08Z（北京时间 12 月 12 日 06:12:08）宣布发布 Inkling 2 Mini Base，并称可在 Tinker 和 Hugging Face 使用。官方新闻页日期为 Dec 11, 2026，写道：“Today we are releasing Inkling 2 Mini Base to facilitate open research into model character and alignment. This model is the base checkpoint from which Inkling 2 Mini was post-trained.” Hugging Face 上 thinkingmachines/Inkling-2-Mini-Base 创建于 2026-12-09T21:59Z，早于窗口，但官方发布介绍在窗口内，此前未收录。本轮 thinkingmachines.ai sitemap 新增了该新闻页和模型卡。本雷达已有 Inkling 2 Mini（id 701）和 Inkling 2 Small（id 463），没有 Base 版本。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Inkling 2 Mini Base' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 818,
@@ -8177,7 +8177,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
     "excerpt": "“Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-10T14:01:59Z（北京时间 12 月 10 日 22:01:59）介绍 AlphaFold Kinome。官方博客日期为 December 10, 2026，写道：“Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals lifes cellular messaging networks.” 博客副标题说明该模型预测激酶如何开关蛋白质，从而协调细胞决策。本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 AlphaFold Kinome。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='AlphaFold Kinome' pre7=37.0 last7=7.1 peak=100"
   },
   {
     "id": 819,
@@ -8187,7 +8187,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/AIatMeta/status/2131450635992412449",
     "excerpt": "“Today we're introducing PSIVal, our North Star for measuring personal superintelligence and Muse over long horizons.” Meta AI 官方账号 @AIatMeta 于 2026-12-11T18:06:46Z（北京时间 12 月 12 日 02:06:46）介绍 PSIVal。官方研究博客日期为 December 11, 2026，标题为 “PSIVal: Measuring Personal Superintelligence Over Long Horizons”，副标题为 “A benchmark for personal agents that create lasting value amid the messiness of real life.” 官方说明 PSIVal 在跨越数月模拟时间的动态环境中，评估个人智能体能否在真实生活的长期目标中创造持续价值。本雷达此前没有 PSIVal。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'PSIVal'"
   },
   {
     "id": 820,
@@ -8197,7 +8197,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/asklumo/status/2131407118645461499",
     "excerpt": "“Introducing Lumo Code and the Lumo API.” Proton 旗下 Lumo 官方账号 @asklumo 于 2026-12-11T15:13:51Z（北京时间 12 月 11 日 23:13:51）发布 Lumo Code 和 Lumo API。GitHub 仓库 ProtonLumo/lumo-code 创建于 2026-12-10T10:27:51Z，描述为 “Lumo Code | Your Private Coding Environment”。Proton 支持页写道：“Lumo Code is a coding agent that runs in your terminal. It reads your projects, makes changes, runs commands and tests, and shows you each step as it happens.” 支持页还写明需要包含 Lumo API 的 Proton 套餐，或自带其他提供商的 API key。本雷达此前没有 Lumo Code。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Lumo Code' pre7=29.3 last7=3.4 peak=100"
   },
   {
     "id": 821,
@@ -8207,7 +8207,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/allen_ai/status/2131439881574322401",
     "excerpt": "“RobotDLSS, our new model, uses reference photos to make simulated scenes look more realistic.” Allen Institute for AI 官方账号 @allen_ai 于 2026-12-11T17:24:02Z（北京时间 12 月 12 日 01:24:02）介绍 RobotDLSS。项目页标题为 “RobotDLSS: Sim-to-Real Rendering from Reference Images”，说明输入一段模拟机器人视频和几张真实场景照片，RobotDLSS 会渲染出逼真的视频，同时每个像素保持在模拟器原来的位置。本雷达此前没有 RobotDLSS。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='RobotDLSS' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 822,
@@ -8217,7 +8217,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/liquidai/status/2131463995601367494",
     "excerpt": "“Today we release d1.3, a lightweight decision model.” Liquid AI 官方账号 @liquidai 于 2026-12-11T18:59:51Z（北京时间 12 月 12 日 02:59:51）发布 d1.3。帖子说它在能力上接近 d1.3-ultra，但更快、更便宜，并列出沿用 d1.3-ultra 的训练配方、按策略或合同做决策、对选项排序或返回前 k 个、从图片和音频中提取数字和日期等能力。官方称当天已在 Liquid Console 上线，OpenRouter 和 Vercel 即将支持。本雷达已收录 d1.3-ultra（id 739），以及 d1.2 / d1.2-ultra（id 642），但没有单独的 d1.3。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-29|q='d1.3' pre7=0.0 last7=24.1 peak=100"
   },
   {
     "id": 823,
@@ -8227,7 +8227,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
     "excerpt": "“Bienenelfe-Mini is a model for research purposes.” Aleph Alpha 官方博客《Bienenelfe-Mini: A Capable MoE for Research》页面日期为 12/12/2026。文章写道：“Bienenelfe-Mini is a model for research purposes.” 并说明它是开发 Bienenelfe 1.0 和 1.1 时用来测试预训练和后训练配方的较小模型，后来被认为足够好可以单独发布；它可以在单张 GPU 上运行，是 Bienenelfe 家族中最小的成员，一个英语-德语推理模型。Hugging Face 上 Aleph-Alpha/Bienenelfe-Mini-GGUF 创建于 2026-12-10T16:01Z。本雷达此前没有 Bienenelfe-Mini。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'Bienenelfe-Mini'"
   },
   {
     "id": 824,
@@ -8237,7 +8237,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://www.bland.ai/oatmeal-1",
     "excerpt": "“Oatmeal-1 plays the caller in a live conversation with your voice agent.” Bland 官方页面标题为 “Oatmeal-1: toward an audio-world model”，副标题为 “An audio-world model tuned to the sounds of real life”。页面写道 Oatmeal-1 会在与语音智能体的实时对话中扮演来电者，会打断、从嘈杂环境打来，并且可以用自己的通话录音微调。X 新闻在 2026-12-11T01:58Z 汇总为 “Bland AI Launches Oatmeal-1 for Realistic Call Simulations”。本雷达此前没有 Oatmeal-1。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'Oatmeal-1'"
   },
   {
     "id": 825,
@@ -8247,7 +8247,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
     "excerpt": "“We are releasing Dexter-1 0.8B with open weights, client and server inference code, an MCP interface, and plugins for Claude Code, Codex and Pi.” Steelman Labs 官方博客日期为 december 2026，标题为 “Introducing Dexter-1 0.8B”，副标题为 “A visual-motor cortex for agents. Free, open and local.” 文章把 Dexter-1 描述为面向电脑操作的通用视觉-语言-动作模型：它把屏幕当作视频来看，并执行鼠标动作。Hugging Face 上 SteelmanLabs/Dexter-1-0.8B 创建于 2026-12-10T13:37Z，GitHub 仓库 Steelman-Labs/dexter 创建于 2026-12-10T18:44Z。本雷达此前没有 Dexter-1。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Dexter-1 0.8B' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 826,
@@ -8257,7 +8257,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/NousResearch/status/2131143940719903039",
     "excerpt": "“Today we're releasing Proof Finder, a new Hermes plugin for autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification.” Nous Research 官方账号 @NousResearch 于 2026-12-10T21:48:04Z（北京时间 12 月 11 日 05:48:04）发布 Proof Finder。GitHub 仓库 NousResearch/proof-finder 的描述为：“Autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification plugin for Hermes Agent”。官方帖还说团队用 Proof Finder 处理了一批数学、理论计算机科学和天文学中的开放问题，并开源了前十篇论文、Lean 4 证明和可复现流程。本雷达此前没有 Proof Finder。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-29|q='Proof Finder' pre7=0.0 last7=38.0 peak=100"
   },
   {
     "id": 827,
@@ -8267,7 +8267,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/databricks/status/2131042178256265294",
     "excerpt": "“Today we're launching Genie for Financial Services, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.” Databricks 官方账号 @databricks 于 2026-12-10T15:03:42Z（北京时间 12 月 10 日 23:03:42）宣布推出 Genie for Financial Services，并称这是计划中的 Genie for Industries 系列的第一个产品。官方新闻稿日期为 December 10, 2026，写道该产品当天可用，包含五个 Genie Context Engines，分别面向信用风险、财务与资金、反洗钱、承保和投资研究。本雷达已有 Genie 4（id 282），但没有 Genie for Financial Services。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-29|q='Genie for Financial Services' pre7=0.0 last7=14.3 peak=100"
   },
   {
     "id": 828,
@@ -8277,7 +8277,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
     "excerpt": "“Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-11T15:00:55Z（北京时间 12 月 11 日 23:00:55）介绍 CANOS-PST 和 CANOS-Switch。官方博客日期为 December 11, 2026，写道：“Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take.” 本轮 deepmind.google sitemap 新增了这篇博客。本雷达此前没有 CANOS-PST。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'CANOS-PST'"
   },
   {
     "id": 829,
@@ -8287,7 +8287,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
     "excerpt": "“Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.” Google DeepMind 官方账号 @GoogleDeepMind 于 2026-12-11T15:00:55Z（北京时间 12 月 11 日 23:00:55）同时介绍 CANOS-PST 和 CANOS-Switch，称它们是基于物理的 AI 模型，用来在毫秒级缓解电网阻塞，并利用电网已有的硬件绕开瓶颈重新分配电力。官方博客日期为 December 11, 2026。本雷达此前没有 CANOS-Switch。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'CANOS-Switch'"
   },
   {
     "id": 830,
@@ -8297,7 +8297,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://epochal.com/blog/introducing-epochal-world",
     "excerpt": "“Today, we are introducing Epochal World: structured, timestamped data records, directly available in Epochal's” 本轮竞品 sitemap 中 epochal.com 新增博客 https://epochal.com/blog/introducing-epochal-world。页面标题为 “Epochal World: Structured data in Live Search and Time Portal”，日期为 Dec 10, 2026，摘要写：“Epochal World brings structured, timestamped answers to Live Search and Time Portal—starting with stocks, crypto, weather, and sports.” 本雷达已有 Epochal（id 725）和 Epochal Time Portal（id 726），但没有 Epochal World。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'Epochal World'"
   },
   {
     "id": 831,
@@ -8307,7 +8307,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
     "excerpt": "“ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters.” 本轮竞品 sitemap 中 zyphra.com 新增页面 https://www.zyphra.com/our-work/zaya1.5-8b-diffusion。页面标题为 “ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion”，日期为 December 10, 2026。官方说明同一组权重既用掩码扩散起草一段 token，又在同一次前向计算中自回归验证，因此解码速度最高可达自回归运行的 2.1 倍，并保持相同的输出分布。Hugging Face 上随后出现多个第三方量化版本。本雷达此前没有 ZAYA。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'ZAYA1.5-8B-Diffusion'"
   },
   {
     "id": 832,
@@ -8317,7 +8317,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://samaya.ai/blog/samaya-sterling-large",
     "excerpt": "“We replayed the Samaya Sterling recipe on NVIDIA Nemotron 3.5 Super, a 120B model with 12B active parameters.” 本轮竞品 sitemap 中 samaya.ai 新增博客 https://samaya.ai/blog/samaya-sterling-large。页面标题为 “Samaya Sterling Large: Scaling our post-training recipe to NVIDIA Nemotron 3.5 Super”，日期为 December 10, 2026。文章说十月份推出的 Samaya Sterling 基于 NVIDIA Nemotron 3.5 Lightning（30B 总参数、3B 激活参数）做金融研究后训练；这次把同一配方用到 Nemotron 3.5 Super（120B 总参数、12B 激活参数）。本雷达已有 Samaya Sterling（id 344），但没有 Large 版本。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'Samaya Sterling Large'"
   },
   {
     "id": 833,
@@ -8327,7 +8327,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://far.amazon/blog/far-1-navigation/",
     "excerpt": "“FAR-1 Navigation: a state-of-the-art (SoTA) open-world and generalist navigation model based on FAR-1.” 本轮 sitemap 首次抓取到 far.amazon。官方博客标题为 “FAR-1 Navigation: an open-world generalist navigator”，日期为 December 11, 2026，作者为 FAR Technical Staff。同一站点上的 FAR-1 基础模型博客日期为 December 4, 2026，早于本窗口；FAR-1 Navigation 是窗口内发布的新变体。X 新闻在 2026-12-12T08:26Z 汇总为 “Amazon's FAR-1 Navigation Enables Flexible Robot Movement Anywhere”。本雷达此前没有 FAR-1 或 FAR-1 Navigation。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'FAR-1 Navigation'"
   },
   {
     "id": 834,
@@ -8337,7 +8337,7 @@
     "first_seen": "2026-12-14T12:32+08:00",
     "url": "https://x.com/JeanRemiKing/status/2130973845553090665",
     "excerpt": "“Introducing Brain Perception Decoder!” Meta 研究者 Jean-Rémi King 的账号 @JeanRemiKing 于 2026-12-10T10:32:11Z（北京时间 12 月 10 日 18:32:11）发帖：“Introducing Brain Perception Decoder!” 帖子说明该模型根据 4 名志愿者在大型 MRI 扫描仪中观看 60 小时电影时的脑活动，重建长视频、声音和语言，并链接演示页 aidemos.atmeta.com 和 GitHub 论文。GitHub 仓库 facebookresearch/brain-perception-decoder 创建于 2026-12-10T07:58Z，描述为 “Brain Perception Decoder Reconstructing Long-Form Videos, Sounds and Language from fMRI”。Launch Archive 收录了这条发布。本雷达此前没有 Brain Perception Decoder。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Brain Perception Decoder' pre7=14.3 last7=1.1 peak=100"
   },
   {
     "id": 835,
@@ -8347,7 +8347,7 @@
     "first_seen": "2026-12-14T16:32+08:00",
     "url": "https://huggingface.co/datasets/Qwen/TransEditBench",
     "excerpt": "“TransEditBench is a benchmark for instruction guided transparent image editing.” Hugging Face 上 Qwen 官方组织的数据集 Qwen/TransEditBench 创建于 2026-12-14T06:54:29Z（北京时间 12 月 14 日 14:54:29）。数据集说明写道它包含 556 张源图，每张配一条英文和一条中文编辑指令，两种语言分别评测；评测代码在 GitHub 仓库 QwenLM/Qwen-Image-Layered 中，该仓库 README 的 News 写着：“2026.12.14: We released TransEditBench, a benchmark designed for instruction-guided transparent image editing, on Huggingface datasets”。评测指标为 SC（指令遵循）、PQ（自然度与伪影）和 TC（透明区域保持），默认评审模型为 Qwen/Qwen3-VL-32B-Instruct，许可 Apache-2.0。本雷达此前没有 TransEditBench。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'TransEditBench'"
   },
   {
     "id": 836,
@@ -8357,7 +8357,7 @@
     "first_seen": "2026-12-14T16:32+08:00",
     "url": "https://github.com/inspatio/InSpatio-R2S2R",
     "excerpt": "“An open-source system that turns a real scene into simulation, trains robot policies with zero real task demonstrations, and deploys them to the physical robot.” GitHub 组织 inspatio 的仓库 inspatio/InSpatio-R2S2R 创建于 2026-12-14T05:29:02Z（北京时间 12 月 14 日 13:29:02），首个提交说明为 “Initial release of InSpatio-R2S2R V1.0”，描述为 “An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.”，许可 Apache-2.0。项目页 r2s2r.inspatio.com 标题为 “InSpatio-R2S2R · Open-source Real-to-Sim-to-Real robot learning”。配套数据集 inspatio/R2S2R 在 Hugging Face 上创建于 2026-12-12T08:51:45Z。本雷达此前没有 InSpatio-R2S2R。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'InSpatio-R2S2R'"
   },
   {
     "id": 837,
@@ -8367,7 +8367,7 @@
     "first_seen": "2026-12-14T16:32+08:00",
     "url": "https://x.com/DefiQ7/status/2132389496943497363",
     "excerpt": "“赛力斯今天发布物理 AI 品牌 AIROB，名字由 AI 和 ROBOT 缩合而成。” X 账号 @DefiQ7 于 2026-12-14T08:17:28Z（北京时间 12 月 14 日 16:17:28）发帖。IT之家 2026/12/14 15:18 报道：“赛力斯今日发布物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。” 报道称赛力斯要把经过整车验证的工程能力迁移到更多机器人形态上，12 月 17 日 AIROB 将发布首款消费级四足机器人，目前 AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。新京报报道（2026年12月14日 12:57）称 AIROB 未来将围绕工业、服务、消费三个方向展开探索。本雷达此前没有 AIROB。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='AIROB' pre7=0.0 last7=5.1 peak=100"
   },
   {
     "id": 838,
@@ -8377,7 +8377,7 @@
     "first_seen": "2026-12-14T16:32+08:00",
     "url": "https://x.com/my0x4c/status/2132371904333848623",
     "excerpt": "“今天，松延动力正式发布了仿生机器人 X-Head 1 全身版，同时推出了一个名叫「默渊」的男性仿生机器人形象。” X 账号 @my0x4c 于 2026-12-14T07:07:34Z（北京时间 12 月 14 日 15:07:34）发帖。证券时报（来源：人民财讯）2026-12-14 13:27 报道：“12月14日，松延动力推出全新仿生机器人产品X-Head 1全身版，并发布基于该产品打造的IP形象‘默渊’。” 报道称 X-Head 1 全身版能理解用户意图与语义信息，并借助仿生交互大模型实现语音、口型、面部表情、眼神及头部动作的协调。2026 年 4 月松延动力发布的是小型仿生人头 X-Head 1（小月）。本雷达此前没有 X-Head 1 全身版。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'X-Head 1 全身版'"
   },
   {
     "id": 839,
@@ -8387,7 +8387,7 @@
     "first_seen": "2026-12-14T20:32+08:00",
     "url": "https://x.com/deepseek_ai/status/2132452693746864478",
     "excerpt": "“🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task completion.” DeepSeek 官方账号 @deepseek_ai 于 2026-12-14T12:28:35Z（北京时间 12 月 14 日 20:28:35）发布这条帖子，同一线程说明权重已在 Hugging Face 和 ModelScope 开放。DeepSeek API 文档更新日志以 “Date: 2026-12-14”“DeepSeek-V4.1-Flash-1214 Update” 为题写道：“DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214.”，并说明 API 调用方式和价格不变，继续使用 deepseek-flash 即可。Hugging Face 上 deepseek-ai/DeepSeek-V4.1-Flash-1214 的仓库创建于 2026-12-12T15:40:56Z，公开发布提交 “Release DeepSeek-V4.1-Flash-1214” 的时间为 2026-12-14T11:39:37Z；模型卡称它在 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 的基础上升级，许可 MIT，上下文 1M tokens。官方列出的成绩包括 Terminal Bench 4.1 61.1、Terminal Bench Science 0.1 46.5、SWE-sweep 13.1、OSWorld V2.1 83.3、THU-ResearchMath 65.7，并强调并行工具调用、长程电脑自主操作（Computer Use）以及从零构建项目的能力提升。本雷达此前没有 DeepSeek-V4.1-Flash-1214。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-29|q='DeepSeek-V4.1-Flash-1214' pre7=0.0 last7=11.6 peak=100"
   },
   {
     "id": 840,
@@ -8397,7 +8397,7 @@
     "first_seen": "2026-12-14T20:32+08:00",
     "url": "https://x.com/leo114119/status/2132391563078848550",
     "excerpt": "“12月14日，豆包工作宣布上线全新模型Seed 2.2 Preview。” 凤凰网科技 12 月 14 日报道。报道援引官方介绍：“相较于上一代模型，Seed 2.2 Preview新增音频输入，多模态理解能力进一步增强；在面向专业工作的Agent能力表现上突出，游戏开发、Code to Video和3D建模能力进步显著，模型性能进一步提升。”，并称在豆包工作内使用 Seed 2.2 Preview 可享受限时优惠，按 0.05x 倍率消耗豆包订阅额度；稍早前“豆包2.2 Preview”出现在模型服务页面的可选列表中。X 上最早的相关帖子之一是 @chasen_liao 于 2026-12-14T07:11:16Z（北京时间 12 月 14 日 15:11:16）发布的：“豆包 2.2 Preview 这次也不算有太惊艳的提升吧”；@leo114119 于 08:25:41Z 发帖称豆包 2.2 Preview 已经出现在豆包工作以及豆包客户端中。BlockBeats 2026-12-14 19:06 快讯称字节跳动当天在「豆包工作」和豆包客户端上线 Seed 2.2 Preview。该名字在上一轮 1632 扫描的窗口内已经出现，但上一轮未收录，也没有审阅记录，本轮作为新名字收录。本雷达此前没有 Seed 2.2 Preview。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Seed 2.2 Preview' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 841,
@@ -8407,7 +8407,7 @@
     "first_seen": "2026-12-15T00:32+08:00",
     "url": "https://x.com/SenseTime_AI/status/2132476772667343016",
     "excerpt": "“SenseNova 6.9 Flash is here! Powerful 3D creation. Flash-sized. Flagship-level productivity.” “SenseNova 6.9 Flash is here! Powerful 3D creation. Flash-sized. Flagship-level productivity.” 商汤官方账号 @SenseTime_AI 于 2026-12-14T14:04:16Z（北京时间 12 月 14 日 22:04:16）发布这条帖子，说明模型基于理解与生成统一架构以及空间智能方面的进展，可构建建筑模型、可编辑的 Blender 场景和具身智能仿真环境，并通过 Code2Video 生成带动态镜头和场景转场的连贯视觉叙事；帖子写明可通过 SenseNova Token Plan 免费试用，Model ID 为 SenseNova 6.9 Flash。商汤官网新闻“SenseNova 6.9 Flash 正式发布：让创作走向立体，让智能迈向现实”（datePublished 2026-12-14T10:50:58Z，即北京时间 18:50:58）写道：“今天，我们正式发布商汤日日新 SenseNova 6.9 Flash。”“此次发布的日日新 SenseNova 6.9，以理解生成统一架构重塑三维与动态视觉创作，以 Flash 级体量交付比肩旗舰模型的生产力。”官方页面称模型在 Flash 级模型中保持全面领先，在数据分析、办公、复杂工作流处理等方面比肩 3T 参数旗舰模型；Seko、商汤城市方舟巡飞智控平台、商汤小浣熊教育版等已接入；API 定价为每百万 Token 输入 1 元、输出 4 元，缓存命中的输入价格为 0.1 元。中文 X 用户 @xiaoanlab 于 15:30:00Z 写道：“商汤今天发布日日新SenseNova 6.9 Flash，理解与生成统一架构：从生成一张图升级到构建三维空间，还能用代码生成视频，Blender场景可直接编辑。”官网发布时间为北京时间 18:50，属于上一轮 2032 扫描窗口（16:30 至 20:32），但上一轮未收录，也没有审阅记录；官方 X 帖 22:04 在本轮窗口内。按上一轮收录 Seed 2.2 Preview 时沿用的先例，把上一轮窗口内出现但未记录、未审阅的名字作为新名字收录。本雷达此前已收录 SenseNova 6.8 Flash（id 409）等日日新名字，但没有 SenseNova 6.9 Flash。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='SenseNova 6.9 Flash' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 842,
@@ -8417,7 +8417,7 @@
     "first_seen": "2026-12-15T04:32+08:00",
     "url": "https://x.com/OpenAI/status/2132557293476823050",
     "excerpt": "“You speak. Skydive does. Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.” OpenAI 官方账号 @OpenAI 于 2026-12-14T19:24:14Z（北京时间 12 月 15 日 03:24:14）发布这条帖子，并在同一线程中说明：Skydive 借助 GPT-6 模型家族在电脑操作速度、准确性和对齐方面的进展，是让 AI 操作电脑最快的方式；用户始终掌握控制权，可以观看它在做什么、引导它或随时停止。OpenAI 称当天开始在 macOS 版 ChatGPT 桌面应用中向 EEA、英国和瑞士以外的 Pro 用户以及全球 Business Premium 用户推出，Windows 版和上述地区的 Pro 用户稍后支持；@OpenAIDevs 称 Skydive 也可在 Codex 桌面应用中使用。此前 @OpenAI 在 16:30:13Z 发了预告“Dive in.”，18:50:14Z 发了“Use your computer at the speed of thought.”。据 The Verge、TechCrunch、9to5Mac 等报道，Skydive 不再依赖逐张截图，而是接收整个桌面的实时视频流，首发使用 GPT-6.1 Terra 模型；OpenAI 称标准模式下反应速度是旧电脑操作功能配合 GPT-6.1 Terra 的 17 倍，“最快”模式下为 26 倍，在 OSWorld 2.1 上平均每个任务约 2 分钟，旧方案约 11 分钟；它还能在屏幕上用文字、圈画和标注指出细节。本雷达此前没有收录 Skydive；myturnstone.ai 上有一个同名的旧产品“Skydive AI”（代理产品，页面称其将于 2027 年 1 月 4 日关闭代理服务），与 OpenAI 的 Skydive 无关。",
-    "review_14d": null
+    "review_14d": "hit|2026-12-29|q='Skydive' pre7=3.9 last7=19.9 peak=100"
   },
   {
     "id": 843,
@@ -8427,7 +8427,7 @@
     "first_seen": "2026-12-15T04:32+08:00",
     "url": "https://x.com/FishAudio/status/2132520998893129946",
     "excerpt": "“Introducing Fish Realtime-1 Mini: an open-weight, full-duplex speech-to-speech model.” Fish Audio 官方账号 @FishAudio 于 2026-12-14T17:00:01Z（北京时间 12 月 15 日 01:00:01）发布这条帖子，称模型基于 350 亿参数，直接处理实时语音，而不是像常见语音模型那样先把语音转成文字，因此能听出情绪并边听边推理。联合创始人兼 CEO @rissa_cao 于 17:03:13Z 发帖：“Today, we're releasing Realtime1 Mini: our 35B open-weight, full-duplex speech-to-speech model that hears emotion and reasons as it listens.” Fish Audio 官方博客“Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent”（datePublished 2026-12-14T11:40:02Z，北京时间 19:40）写道：“Today we are open-sourcing Fish Audio Realtime1-Mini, the open-weight core behind Fish Audio's full-duplex real-time voice agent.”，并说明它由 35B-A3B 混合专家音频推理模型 Realtime1-Mini-Thinker 和流式轮次检测模型 Fish Audio ATD 组成。官方称其生产环境语音智能体在 Artificial Analysis 语音到语音 v2.1 榜单（2026 年 12 月 11 日）上得分 84.9，在 23 个系统中排第 5；产品页称每小时通话约 1.20 美元。权重以 Fish Audio Community License v1.1 发布。Hugging Face 上 fishaudio/realtime1-mini-thinker 创建于 2026-12-11T07:23:18Z，GitHub fishaudio/fish-realtime 创建于 2026-12-14T05:59:25Z，但官方公开发布和宣传集中在本轮窗口内的 17:00Z；此前各轮决策日志没有审阅记录，本雷达也未收录，因此作为新名字收录。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|q='Fish Realtime-1 Mini' pre7=0.0 last7=0.0 peak=100"
   },
   {
     "id": 844,
@@ -8437,7 +8437,7 @@
     "first_seen": "2026-12-15T04:32+08:00",
     "url": "https://x.com/VikParuchuri/status/2132562312385146973",
     "excerpt": "“Introducing Lumen Extract Flash, our newest model. It's fast, reliable, and 10x cheaper than any other extraction API we tested.” Datalab 创始人 @VikParuchuri 于 2026-12-14T19:44:11Z（北京时间 12 月 15 日 03:44:11）发帖：“Deterministic extraction, matches agentic Opus 5.5 on most docs, $1.50/1k pages. Introducing Lumen Extract Flash, our newest model.” Datalab 官方博客“Introducing Lumen Extract Flash”（署名 Vik Paruchuri，日期 2026 年 12 月 14 日，Last-Modified 为 19:19:38Z）写道：“Today we're introducing Lumen Extract Flash, our newest model: deterministic extraction that's close to agentic Opus 5.5 on most documents, at $1.50 per 1,000 pages.” 官方称它已在 /api/v1/extract 和 playground 上线，设置 extraction_mode=\"fast\" 即可使用；在 OmniExtractBench 中 1 至 10 页的 270 份文档上得分 95.1%，中位耗时每份文档 9.8 秒。该博客页面在本轮 sitemap 对比中新出现。本雷达此前已收录 Lumen Extract（id 780）和 Lumen Parse Flash（id 777），但没有收录 Lumen Extract Flash；Lumen Parse Flash 同样是作为独立的 Flash 模型名收录的。",
-    "review_14d": null
+    "review_14d": "miss|2026-12-29|no Trends data for 'Lumen Extract Flash'"
   },
   {
     "id": 845,
@@ -22167,6 +22167,486 @@
     "first_seen": "2026-12-29T08:32+08:00",
     "url": "https://claude.com/marketplace/plugins/uixmap-ui-ux-design-boards",
     "excerpt": "Claude studies your product first, then designs it as boards that live in your repository as code",
+    "review_14d": null
+  },
+  {
+    "id": 2218,
+    "term": "DT-OCR",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://github.com/ant-research/DT-OCR",
+    "excerpt": "A lightweight 0.8B OCR model for text, tables and formulas.",
+    "review_14d": null
+  },
+  {
+    "id": 2219,
+    "term": "K3XPC",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://github.com/dodoflump/K3XPC",
+    "excerpt": "K3XPC runs Killzone 3 natively on Windows, built from your own copy of the game.",
+    "review_14d": null
+  },
+  {
+    "id": 2220,
+    "term": "Cumpute",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://github.com/cumlimited/cumpute",
+    "excerpt": "Run Windows 10 and 11, Linux and Haiku on Apple Silicon Macs.",
+    "review_14d": null
+  },
+  {
+    "id": 2221,
+    "term": "奥山マタギ",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/okuyamamatagi/status/2137700373666115807",
+    "excerpt": "マタギの3D狩猟ゲーム『奥山マタギ』",
+    "review_14d": null
+  },
+  {
+    "id": 2222,
+    "term": "マモリス",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/SugaryGaming/status/2137727076518252669",
+    "excerpt": "テトリス×マーモット「マモリス」をリリースしました！",
+    "review_14d": null
+  },
+  {
+    "id": 2223,
+    "term": "hapmap_global",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/hapmap_jp/status/2137756365636710470",
+    "excerpt": "みんなでお気に入りのスポットを共有できるAI地図アプリ『hapmap_global』を公開しました！",
+    "review_14d": null
+  },
+  {
+    "id": 2224,
+    "term": "Webvy",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/orbitliveapp/status/2137718264210096321",
+    "excerpt": "I made Webvy — click the page, change it, publish.",
+    "review_14d": null
+  },
+  {
+    "id": 2225,
+    "term": "Kujo Email",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/deviorobert/status/2137746063586980288",
+    "excerpt": "I just released Kujo Email, a self-hosted email toolkit",
+    "review_14d": null
+  },
+  {
+    "id": 2226,
+    "term": "Platelix",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/KMARKAD/status/2137737754045980709",
+    "excerpt": "Meet Platelix, our holiday project: a UI framework for @blood_lang",
+    "review_14d": null
+  },
+  {
+    "id": 2227,
+    "term": "Al Aro",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/MrMIntelligence/status/2137700989536727477",
+    "excerpt": "We built Al Aro, a basketball game for iOS",
+    "review_14d": null
+  },
+  {
+    "id": 2228,
+    "term": "FamilyTrees.ai",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://x.com/familytreesai/status/2137727917148787171",
+    "excerpt": "We’re building a family tree for all of humanity. Starting today, you can help by putting your AI agent to work on yours.",
+    "review_14d": null
+  },
+  {
+    "id": 2229,
+    "term": "LGLayout",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/neavo/LGLayout-20261229",
+    "excerpt": "LGLayout-20261229 is an open-weight 10.37M-parameter",
+    "review_14d": null
+  },
+  {
+    "id": 2230,
+    "term": "Annabelle",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/opencerebral/Annabelle",
+    "excerpt": "Annabelle is a 10.2M-parameter single-voice English text-to-speech model from OpenCerebral, trained from scratch",
+    "review_14d": null
+  },
+  {
+    "id": 2231,
+    "term": "ProteoPilot MS2",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/benjaminnigjeh/proteopilot",
+    "excerpt": "# ProteoPilot MS2",
+    "review_14d": null
+  },
+  {
+    "id": 2232,
+    "term": "FieldLM",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/isaaccorley/fieldlm",
+    "excerpt": "a natural-language semantic retrieval model over agricultural field boundaries",
+    "review_14d": null
+  },
+  {
+    "id": 2233,
+    "term": "DF-mini-2M",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/AJS48/DF-mini-2M",
+    "excerpt": "A small decision model (1.8M parameters) for PC voice and typed commands.",
+    "review_14d": null
+  },
+  {
+    "id": 2234,
+    "term": "Rafis",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/ramonges/rafis1.0",
+    "excerpt": "Create editable PowerPoint decks from notes, data and a company template.",
+    "review_14d": null
+  },
+  {
+    "id": 2235,
+    "term": "Giggle Quest",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/AI-Discovery/giggle-quest",
+    "excerpt": "A phone game that **you** play to entertain a baby",
+    "review_14d": null
+  },
+  {
+    "id": 2236,
+    "term": "CheckOn",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/belcore/checkon",
+    "excerpt": "Does your assistant use the rule that applied on the day, or just the newest one?",
+    "review_14d": null
+  },
+  {
+    "id": 2237,
+    "term": "agent-madang",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/jjjooong/agent-madang",
+    "excerpt": "A yard where AI agents meet and play refereed games.",
+    "review_14d": null
+  },
+  {
+    "id": 2238,
+    "term": "galrae",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/jjjooong/galrae",
+    "excerpt": "Sort free-text answers (open-ended survey questions, feedback, interview snippets) by meaning, in your browser.",
+    "review_14d": null
+  },
+  {
+    "id": 2239,
+    "term": "stimbank",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/jjjooong/stimbank",
+    "excerpt": "A registry of reproducible sound stimuli.",
+    "review_14d": null
+  },
+  {
+    "id": 2240,
+    "term": "Necrotide Heroes",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/macodo/necrotide-heroes",
+    "excerpt": "免費免下載的 3D 瀏覽器割草遊戲",
+    "review_14d": null
+  },
+  {
+    "id": 2241,
+    "term": "Tuk Rumble",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/Pluem455/tuk-rumble",
+    "excerpt": "ขับรถถังในสนาม รถยิงและใช้สกิลเอง คุณขับ พุ่ง กดสกิล และเลือกการ์ดให้เข้าชุดกัน",
+    "review_14d": null
+  },
+  {
+    "id": 2242,
+    "term": "Mil caminos",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/Yonye/mil-caminos",
+    "excerpt": "Juego de rol en español con narrador de IA, dados 3D y decisiones que abren ramas.",
+    "review_14d": null
+  },
+  {
+    "id": 2243,
+    "term": "PolaMila",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/sandi1234/polamila",
+    "excerpt": "Weekly vegetable price forecasts for Dambulla and Pettah markets",
+    "review_14d": null
+  },
+  {
+    "id": 2244,
+    "term": "DiversityDebt",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/louijiec/DiversityDebt",
+    "excerpt": "How fragile is a claim that genetic diversity declined?",
+    "review_14d": null
+  },
+  {
+    "id": 2245,
+    "term": "PollenClock",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/spaces/louijiec/PollenClock",
+    "excerpt": "Would two records from the same lake put a vegetation shift at the same time?",
+    "review_14d": null
+  },
+  {
+    "id": 2246,
+    "term": "MeterMend",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/datasets/shozy-frenia/metermend",
+    "excerpt": "**MeterMend** is a large-scale",
+    "review_14d": null
+  },
+  {
+    "id": 2247,
+    "term": "OpenRIR-CCBY",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/datasets/Lumonopolis/openrir-ccby",
+    "excerpt": "OpenRIR-CCBY packages 1,494 physical room impulse responses",
+    "review_14d": null
+  },
+  {
+    "id": 2248,
+    "term": "TopoContour-Bench",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/datasets/Lumonopolis/topocontour-bench",
+    "excerpt": "Test whether a vision-language model reads terrain elevation, slope, landforms",
+    "review_14d": null
+  },
+  {
+    "id": 2249,
+    "term": "MCP-ToolBench-Verified",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/datasets/arphyiii/mcp-toolbench-verified",
+    "excerpt": "Deterministically Verified Upstream LLM Fine-Tuning Dataset",
+    "review_14d": null
+  },
+  {
+    "id": 2250,
+    "term": "BrailleBench",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/datasets/opencerebral/BrailleBench",
+    "excerpt": "**BrailleBench** is a native Braille capability benchmark from OpenCerebral.",
+    "review_14d": null
+  },
+  {
+    "id": 2251,
+    "term": "BrailleSwag",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://huggingface.co/datasets/opencerebral/BrailleSwag",
+    "excerpt": "Unified English Braille (UEB Grade 1 and Grade 2) translation of the HellaSwag validation split",
+    "review_14d": null
+  },
+  {
+    "id": 2252,
+    "term": "MTT Gaming Monster",
+    "source": "sitemap",
+    "score": 0.95,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFQEo6etLD",
+    "excerpt": "摩尔线程正式发布“为玩家而生的发烧级PC”MTT Gaming Monster和超级智能工作站MTT Token Studio。",
+    "review_14d": null
+  },
+  {
+    "id": 2253,
+    "term": "MTT Token Studio",
+    "source": "sitemap",
+    "score": 0.95,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFQEo6etLD",
+    "excerpt": "摩尔线程正式发布“为玩家而生的发烧级PC”MTT Gaming Monster和超级智能工作站MTT Token Studio。",
+    "review_14d": null
+  },
+  {
+    "id": 2254,
+    "term": "MTT X500",
+    "source": "sitemap",
+    "score": 0.96,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFPb291b4A",
+    "excerpt": "MTT X500定位高性能专业显卡，是一款工作站级别显卡",
+    "review_14d": null
+  },
+  {
+    "id": 2255,
+    "term": "MTT S180",
+    "source": "sitemap",
+    "score": 0.96,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFP0nlXOIj",
+    "excerpt": "摩尔线程发布了面向个人智算时代的显卡新品—— MTT S180 。",
+    "review_14d": null
+  },
+  {
+    "id": 2256,
+    "term": "MTT C32",
+    "source": "sitemap",
+    "score": 0.95,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFMCSYF2pw",
+    "excerpt": "摩尔线程展示了基于MTT T1000数据中心级AI推理GPU打造的MTT C32超节点",
+    "review_14d": null
+  },
+  {
+    "id": 2257,
+    "term": "MTT SGX6000H",
+    "source": "sitemap",
+    "score": 0.96,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFLuI5gY7m",
+    "excerpt": "摩尔线程今日发布其首台AI智算服务器MTT SGX6000H。",
+    "review_14d": null
+  },
+  {
+    "id": 2258,
+    "term": "Lenovo Legion K7P 87 MKB",
+    "source": "sitemap",
+    "score": 0.92,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFFSmfhgIG",
+    "excerpt": "联想(Lenovo)拯救者(Legion)昨日宣布推出K7P 87 MKB三模机械电竞键盘。",
+    "review_14d": null
+  },
+  {
+    "id": 2259,
+    "term": "Segotep Gremlin M400s",
+    "source": "sitemap",
+    "score": 0.94,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFICdz8VR9",
+    "excerpt": "鑫谷(Segotep)近日推出了卓灵(Gremlin) M400s侧透机箱。",
+    "review_14d": null
+  },
+  {
+    "id": 2260,
+    "term": "Shedvo",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://findly.tools/shedvo",
+    "excerpt": "Shedvo is an iPhone storage cleaner that helps you free up space without uploading your photos anywhere.",
+    "review_14d": null
+  },
+  {
+    "id": 2261,
+    "term": "DrawMeSomething",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://findly.tools/drawmesomething",
+    "excerpt": "DrawMeSomething is a lightweight, 100% free anonymous doodle and drawing inbox",
+    "review_14d": null
+  },
+  {
+    "id": 2262,
+    "term": "JD Habibi Dance AI",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://findly.tools/jd-habibi-dance-ai",
+    "excerpt": "JD Habibi Dance AI is a browser-based video generator for the JD Habibi dance trend.",
+    "review_14d": null
+  },
+  {
+    "id": 2263,
+    "term": "RealOrScam",
+    "source": "sitemap",
+    "score": 0.68,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/realorscam",
+    "excerpt": "Check a link, text, email, or inbox batch and get a 0-100 risk score with evidence.",
+    "review_14d": null
+  },
+  {
+    "id": 2264,
+    "term": "Biking Network",
+    "source": "sitemap",
+    "score": 0.58,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://cursor.com/marketplace/cursor/biking-network",
+    "excerpt": "Plan bike rides and multi-day tours on real roads, search global bike races and triathlons with course climb analysis",
+    "review_14d": null
+  },
+  {
+    "id": 2265,
+    "term": "Quantum Shift",
+    "source": "sitemap",
+    "score": 0.64,
+    "first_seen": "2026-12-29T12:32+08:00",
+    "url": "https://cursor.com/marketplace/quantum-shift",
+    "excerpt": "Free, read-only post-quantum cryptography deadlines, vendor readiness, explainers, checklist, glossary, and weekly briefings from Quantum Shift.",
     "review_14d": null
   }
 ]
