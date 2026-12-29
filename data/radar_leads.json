@@ -23348,5 +23348,695 @@
     "url": "https://super-launch.app/product/rivalsight",
     "excerpt": "Monitor competitor prices, promotions, and stock with weekly reports, urgent alerts, and a live dashboard.",
     "review_14d": null
+  },
+  {
+    "id": 2336,
+    "term": "ActaViva",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/_TennousuAthena/status/2137831406894297131",
+    "excerpt": "我很高兴向大家分享我的新开源工具──记得App ActaViva",
+    "review_14d": null
+  },
+  {
+    "id": 2337,
+    "term": "Adawati",
+    "source": "x",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/adawati20270/status/2137833560132510149",
+    "excerpt": "We launched Adawati (أدواتي) on Product Hunt today: free calculators, converters, quizzes and games, Arabic-first (right-to-left)",
+    "review_14d": null
+  },
+  {
+    "id": 2338,
+    "term": "Analogous Color",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/Sudarshan_X/status/2137834037351973013",
+    "excerpt": "So I built @AnalogousColor_ from scratch, and today we launched on Product Hunt.",
+    "review_14d": null
+  },
+  {
+    "id": 2339,
+    "term": "CollegeUp AI",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/collegeupai/status/2137843761669419185",
+    "excerpt": "We just launched CollegeUp AI on Product Hunt!",
+    "review_14d": null
+  },
+  {
+    "id": 2340,
+    "term": "BuildMyShopAI",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/BuildMyShopAI/status/2137852150869025275",
+    "excerpt": "Just launched BuildMyShopAI on @launch_llama 🦙",
+    "review_14d": null
+  },
+  {
+    "id": 2341,
+    "term": "MatchFrame",
+    "source": "x",
+    "score": 0.84,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/JWM0302/status/2137863640762261908",
+    "excerpt": "I open-sourced MatchFrame, an offline football review tool for Windows",
+    "review_14d": null
+  },
+  {
+    "id": 2342,
+    "term": "Sekhmet",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/ragilisfrkkr/status/2137850798554103831",
+    "excerpt": "16GB GPU1枚やMacで動く9BカスタムLLM「Sekhmet」ベータ版を公開しました！",
+    "review_14d": null
+  },
+  {
+    "id": 2343,
+    "term": "Fintrace",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/en0rmity/status/2137875024576999621",
+    "excerpt": "Introducing Fintrace",
+    "review_14d": null
+  },
+  {
+    "id": 2344,
+    "term": "YWave Studio Kit",
+    "source": "x",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/imqqzyw/status/2137882835298181405",
+    "excerpt": "We open-sourced YWave Studio Kit (MIT): a zero-install batch storyboard web studio",
+    "review_14d": null
+  },
+  {
+    "id": 2345,
+    "term": "Syncync",
+    "source": "x",
+    "score": 0.9,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/Syncyncapp/status/2137822176770244614",
+    "excerpt": "Syncync is live on Product Hunt today",
+    "review_14d": null
+  },
+  {
+    "id": 2346,
+    "term": "県サバイバー",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/kensaba3818/status/2137888868829663428",
+    "excerpt": "iPhoneの無料アプリ「県サバイバー」です。",
+    "review_14d": null
+  },
+  {
+    "id": 2347,
+    "term": "AImate",
+    "source": "x",
+    "score": 0.64,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/ProductBlip/status/2137869394969809307",
+    "excerpt": "Congrats to AImate — launching today",
+    "review_14d": null
+  },
+  {
+    "id": 2348,
+    "term": "Super-Duper NetHack",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://x.com/matseinarsen/status/2137819929131012120",
+    "excerpt": "Super-Duper NetHack is now live on Steam for $0.99",
+    "review_14d": null
+  },
+  {
+    "id": 2349,
+    "term": "Spark-DFT",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/yza123/Spark-DFT-V1",
+    "excerpt": "Spark-DFT-V1 is a 9B agent for computational materials science.",
+    "review_14d": null
+  },
+  {
+    "id": 2350,
+    "term": "ZakatBench",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/ridloabelian/zakatbench",
+    "excerpt": "**ZakatBench v0.1** is an open, exact-arithmetic benchmark",
+    "review_14d": null
+  },
+  {
+    "id": 2351,
+    "term": "QiraatBench",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/ridloabelian/qiraatbench",
+    "excerpt": "**QiraatBench v0.1** is an open, deterministic multi-riwayah",
+    "review_14d": null
+  },
+  {
+    "id": 2352,
+    "term": "WaqfBench",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/ridloabelian/waqfbench",
+    "excerpt": "**WaqfBench v0.1** is an open, deterministic compliance benchmark",
+    "review_14d": null
+  },
+  {
+    "id": 2353,
+    "term": "OriginShape",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/OriginShape/scan-to-cad-dataset",
+    "excerpt": "**70 mechanical parts, each as a 3D scan and as the exact CAD design behind it.**",
+    "review_14d": null
+  },
+  {
+    "id": 2354,
+    "term": "FlightCode-Bench",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/InfronAI/FlightCode-Bench",
+    "excerpt": "Can a coding agent write a flight policy that still works on a new map?",
+    "review_14d": null
+  },
+  {
+    "id": 2355,
+    "term": "RWKV-Town",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/RWKV-OpenWorks/RWKV-Town",
+    "excerpt": "RWKV-Town: Multi-NPC Virtual Town & Detective Sandbox Weights",
+    "review_14d": null
+  },
+  {
+    "id": 2356,
+    "term": "PatternMate",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/Primavvvvv/PatternMate-GMIR",
+    "excerpt": "PatternMate GMIR Dataset",
+    "review_14d": null
+  },
+  {
+    "id": 2357,
+    "term": "PixlGuard",
+    "source": "hf",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/4mankumar/pixlguard",
+    "excerpt": "Upload a photo, get a copy whose pixels are shifted by at most 8/255",
+    "review_14d": null
+  },
+  {
+    "id": 2358,
+    "term": "BEHAVIOR-Humanoid",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid",
+    "excerpt": "BEHAVIOR Humanoid",
+    "review_14d": null
+  },
+  {
+    "id": 2359,
+    "term": "MiERDCIR",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/hugging-riga/MiERDCIR",
+    "excerpt": "MiERDCIR (class name in code: MerdCIR) is a large-scale rewritten modification-text collection for composed",
+    "review_14d": null
+  },
+  {
+    "id": 2360,
+    "term": "OpenANI",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/hieunguyen1053/OpenANI",
+    "excerpt": "OpenANI generates 12 frames of face and body motion at 30 fps",
+    "review_14d": null
+  },
+  {
+    "id": 2361,
+    "term": "PanoXAgent",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/Sunboy0617/PanoXAgent",
+    "excerpt": "PanoXAgent pairs synchronized RGB views from moving agents with a shared equirectangular panorama.",
+    "review_14d": null
+  },
+  {
+    "id": 2362,
+    "term": "CrispLens",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/MananKohli/CrispLensAI",
+    "excerpt": "GPU-backed image enhancement API for the independent CrispLens frontend.",
+    "review_14d": null
+  },
+  {
+    "id": 2363,
+    "term": "JadwalLes",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/evelin05/jadwal-les",
+    "excerpt": "Aplikasi web (PWA) dengan Web Push Notification untuk mengingatkan jadwal les murid langsung ke HP.",
+    "review_14d": null
+  },
+  {
+    "id": 2364,
+    "term": "SecFig Atlas",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/datasets/nysnys/secfig-atlas-assets",
+    "excerpt": "SecFig Atlas · 安全论文配图",
+    "review_14d": null
+  },
+  {
+    "id": 2365,
+    "term": "TriGravity-Seg",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/Eason16342/TriGravity-Seg",
+    "excerpt": "TriGravity-Seg — tooth instance segmentation (research demo)",
+    "review_14d": null
+  },
+  {
+    "id": 2366,
+    "term": "Barstack",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/AnunayKatare/barstack",
+    "excerpt": "A workout log that installs on your iPhone's Home Screen.",
+    "review_14d": null
+  },
+  {
+    "id": 2367,
+    "term": "ToolGrade",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/EZ212/toolGrade",
+    "excerpt": "**ToolGrade** is a two-stage passive security scanner and benchmark for remote Model Context Protocol (MCP) server manifests",
+    "review_14d": null
+  },
+  {
+    "id": 2368,
+    "term": "Oniket-Nano",
+    "source": "hf",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/innovatrlab/oniket-nano-exp",
+    "excerpt": "**Oniket-Nano-Exp** is an 85M-parameter Bengali language model",
+    "review_14d": null
+  },
+  {
+    "id": 2369,
+    "term": "Dyne Ledger",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/teddy600/dyne-ledger",
+    "excerpt": "Dyne Ledger — personal expense tracker",
+    "review_14d": null
+  },
+  {
+    "id": 2370,
+    "term": "Spreestadt",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/bad5678/bus-simulator",
+    "excerpt": "3D-Spiel im Browser: neun Linien, Busse und eine Straßenbahn in der erfundenen Stadt Spreestadt.",
+    "review_14d": null
+  },
+  {
+    "id": 2371,
+    "term": "VisEgg",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/jikosaha6/visegg-farm-checker",
+    "excerpt": "Mobile-friendly browser web app for counting, estimating size, classifying pale-cream rainbow trout eggs",
+    "review_14d": null
+  },
+  {
+    "id": 2372,
+    "term": "Drosophila Memoria",
+    "source": "hf",
+    "score": 0.82,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/TobiasLogic/drosophila-memoria-source",
+    "excerpt": "Teach a simulated fruit fly to compose English sentences",
+    "review_14d": null
+  },
+  {
+    "id": 2373,
+    "term": "SciBrief",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://huggingface.co/spaces/Nida/SciBrief-Gradio",
+    "excerpt": "SciBrief turns an English scientific abstract into a short English summary.",
+    "review_14d": null
+  },
+  {
+    "id": 2374,
+    "term": "GFlow4AI",
+    "source": "gh",
+    "score": 0.92,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "excerpt": "GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio",
+    "review_14d": null
+  },
+  {
+    "id": 2375,
+    "term": "Essplode",
+    "source": "gh",
+    "score": 0.94,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/essplodeapp/essplode",
+    "excerpt": "Run Windows 10 and 11, Linux and Haiku on Apple Silicon Macs.",
+    "review_14d": null
+  },
+  {
+    "id": 2376,
+    "term": "Shadeland",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/xikhar/shadeland",
+    "excerpt": "A hand-painted tropical island you can reshape in the browser.",
+    "review_14d": null
+  },
+  {
+    "id": 2377,
+    "term": "NatuPy",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/mino-minomushi/NatuPy",
+    "excerpt": "Natural Breast Motion Physics in Python",
+    "review_14d": null
+  },
+  {
+    "id": 2378,
+    "term": "Neuron.ttf",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/M4cs/Neuron.ttf",
+    "excerpt": "Text-conditioned pixel diffusion compiled to a TrueType font.",
+    "review_14d": null
+  },
+  {
+    "id": 2379,
+    "term": "Paper Broadside",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/stlin256/paper-broadside",
+    "excerpt": "开放的 AI 论文证据库，收录可复查的问题、复现记录、反证与作者回应。",
+    "review_14d": null
+  },
+  {
+    "id": 2380,
+    "term": "BloodLust",
+    "source": "gh",
+    "score": 0.8,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/yappologistic/BloodLust",
+    "excerpt": "BloodLust A download manager with a taste for speed.",
+    "review_14d": null
+  },
+  {
+    "id": 2381,
+    "term": "Modiv",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/ezBuilder/modiv",
+    "excerpt": "26 native macOS flagship studios in one ~47 MB Swift + Rust app.",
+    "review_14d": null
+  },
+  {
+    "id": 2382,
+    "term": "SKVOZA VOICE",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/coremraz/SKVOZA-VOICE",
+    "excerpt": "Offline voice typing for desktop.",
+    "review_14d": null
+  },
+  {
+    "id": 2383,
+    "term": "XR-RUA",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/VGDXHan/XR-RUA",
+    "excerpt": "XR-RUA: A Full-Duplex Interactive Robot Agent Framework with Real-Time Perception",
+    "review_14d": null
+  },
+  {
+    "id": 2384,
+    "term": "BloodRawr",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/Ennyw/bloodrawr",
+    "excerpt": "The archive manager you'll never pay for.",
+    "review_14d": null
+  },
+  {
+    "id": 2385,
+    "term": "JetGothic",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/Transparence1/JetGothic",
+    "excerpt": "改造漢字假名諺文標點。",
+    "review_14d": null
+  },
+  {
+    "id": 2386,
+    "term": "FindASO",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/feyzilim/FindASO",
+    "excerpt": "Self-hosted App Store keyword discovery, rank tracking and app research for macOS and Docker.",
+    "review_14d": null
+  },
+  {
+    "id": 2387,
+    "term": "pdfblood",
+    "source": "gh",
+    "score": 0.82,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/ohernandezdev/pdfblood",
+    "excerpt": "Read, edit and fill PDFs: exact tables, clean Markdown, merge, split and forms from one small, fast program.",
+    "review_14d": null
+  },
+  {
+    "id": 2388,
+    "term": "unflat-3D",
+    "source": "gh",
+    "score": 0.84,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/nandapermana/unflat-3d",
+    "excerpt": "A command-line tool that turns one 2D anime picture into a rigged 3D avatar.",
+    "review_14d": null
+  },
+  {
+    "id": 2389,
+    "term": "zrowui",
+    "source": "gh",
+    "score": 0.92,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/StringNick/zrowui",
+    "excerpt": "Native interfaces in Blood: one code for macOS, Windows, Linux, iOS, Android and the web",
+    "review_14d": null
+  },
+  {
+    "id": 2390,
+    "term": "molidx",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/symphony-dio/molidx",
+    "excerpt": "Android 上的桌面小茉莉：划词查词、截图解题、桌宠陪聊",
+    "review_14d": null
+  },
+  {
+    "id": 2391,
+    "term": "ZenzInfer",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/nuskey8/ZenzInfer",
+    "excerpt": "A fast inference engine specialized for zenz-v3.2/3.5",
+    "review_14d": null
+  },
+  {
+    "id": 2392,
+    "term": "PrismNotes",
+    "source": "gh",
+    "score": 0.8,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/rudra00434/PrismNotes",
+    "excerpt": "PrismNotes — Chrome Extension (Manifest V3)",
+    "review_14d": null
+  },
+  {
+    "id": 2393,
+    "term": "mosgrep",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/kayNdragon/mosgrep",
+    "excerpt": "sngrep-style SIP/RTP monitor with interactive RTP flow, bidirectional link loss, 5s MOS tracking, and SIP+RTP pcap saving",
+    "review_14d": null
+  },
+  {
+    "id": 2394,
+    "term": "CineCodeBench",
+    "source": "gh",
+    "score": 0.92,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/hxyyyds/CineCodeBench",
+    "excerpt": "A Fine-Grained, Checklist-Grounded Benchmark for Programmatic Video Recreation and Controlled Adaptation",
+    "review_14d": null
+  },
+  {
+    "id": 2395,
+    "term": "SirenCraft",
+    "source": "gh",
+    "score": 0.89,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/extrant/SirenCraft",
+    "excerpt": "最终幻想14 生产求解器和 Dalamud 插件：普通、收藏品、练级、高难配方实时求解",
+    "review_14d": null
+  },
+  {
+    "id": 2396,
+    "term": "Bread and Bolts",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/krasun/breadandbolts",
+    "excerpt": "After years of battle on the borders of the Roman world, you are on the road home from the East, back to your family.",
+    "review_14d": null
+  },
+  {
+    "id": 2397,
+    "term": "anon.cpp",
+    "source": "gh",
+    "score": 0.8,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/chinoll/anon.cpp",
+    "excerpt": "anon.cpp (爱音)",
+    "review_14d": null
+  },
+  {
+    "id": 2398,
+    "term": "Kirak",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://github.com/kirak-io/kirak",
+    "excerpt": "Vibe-code the frontend. Declare the backend.",
+    "review_14d": null
+  },
+  {
+    "id": 2399,
+    "term": "腾讯小元",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFxtYze0Os",
+    "excerpt": "腾讯元宝团队打造的个人AI助手“小元”已于12月25日上架苹果App Store",
+    "review_14d": null
+  },
+  {
+    "id": 2400,
+    "term": "Palit XTR Station 395",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFxli6T9Qt",
+    "excerpt": "影驰(GALAX)今日宣布两款基于AMD锐龙AI Max+ 395处理器的同德(Palit)桌面AI工作站上市。",
+    "review_14d": null
+  },
+  {
+    "id": 2401,
+    "term": "SpaceX Lunarlink",
+    "source": "sitemap",
+    "score": 0.95,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFoMt20d2q",
+    "excerpt": "SpaceX拟推出名为“Lunarlink”（月链）的卫星通信系统，计划部署605颗卫星",
+    "review_14d": null
+  },
+  {
+    "id": 2402,
+    "term": "ChatFileKit",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://findly.tools/chatfilekit",
+    "excerpt": "ChatFileKit is a Chrome extension for claude.ai that adds folders, tags, stars and a chat manager to help organize Claude chats.",
+    "review_14d": null
+  },
+  {
+    "id": 2403,
+    "term": "TheProductList",
+    "source": "sitemap",
+    "score": 0.74,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://findly.tools/theproductlist",
+    "excerpt": "TheProductList is a worldwide directory of software and apps.",
+    "review_14d": null
+  },
+  {
+    "id": 2404,
+    "term": "LunaSol",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T20:32+08:00",
+    "url": "https://solhub.work/products/lunasol-ai-my8kdnqu/",
+    "excerpt": "给设计师的AI提示词模板库，按场景分组，一键复制中英文提示词。",
+    "review_14d": null
   }
 ]
