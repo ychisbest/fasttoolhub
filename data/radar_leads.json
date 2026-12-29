@@ -22648,5 +22648,705 @@
     "url": "https://cursor.com/marketplace/quantum-shift",
     "excerpt": "Free, read-only post-quantum cryptography deadlines, vendor readiness, explainers, checklist, glossary, and weekly briefings from Quantum Shift.",
     "review_14d": null
+  },
+  {
+    "id": 2266,
+    "term": "StoreWise Life",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/WiseLifeTools/status/2137822102506078359",
+    "excerpt": "StoreWise Life is live on Product Hunt today!",
+    "review_14d": null
+  },
+  {
+    "id": 2267,
+    "term": "TrueUtil",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/MoshSpresso/status/2137826910298087446",
+    "excerpt": "TrueUtil just launched on Product Hunt! 🚀",
+    "review_14d": null
+  },
+  {
+    "id": 2268,
+    "term": "JumboKit",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/real_kiet7uke/status/2137809417735483489",
+    "excerpt": "Just launched something new.",
+    "review_14d": null
+  },
+  {
+    "id": 2269,
+    "term": "TrackQR",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/JephthahMbah/status/2137824799447748919",
+    "excerpt": "TrackQR is live on Product Hunt today. It makes QR codes you can still change after printing, and it checks guests in at events. I built it here in Abuja, and I'd love your honest opinion:",
+    "review_14d": null
+  },
+  {
+    "id": 2270,
+    "term": "Pack Rush: Midnight Live",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/layout747722/status/2137813062937952683",
+    "excerpt": "Just launched Pack Rush: Midnight Live!",
+    "review_14d": null
+  },
+  {
+    "id": 2271,
+    "term": "PipDeskBuddy",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/pipdeskbuddy/status/2137812904862978325",
+    "excerpt": "just launched PipDeskBuddy!! a tiny bunny friend named Pip who walks around your desktop and draws with you~",
+    "review_14d": null
+  },
+  {
+    "id": 2272,
+    "term": "Echro",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/Tcodemotion/status/2137823703450980602",
+    "excerpt": "Echro is live on Product Hunt today. A free, lightweight Windows music player built in Rust, with synced lyrics and playlists. No heavy browser tab, just your music.",
+    "review_14d": null
+  },
+  {
+    "id": 2273,
+    "term": "Distributor Playbook",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/distplaybook/status/2137821747236000238",
+    "excerpt": "We're live on Product Hunt today! 🚀",
+    "review_14d": null
+  },
+  {
+    "id": 2274,
+    "term": "Ref Simulator",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/TheRefSim/status/2137764119214444947",
+    "excerpt": "We just launched Ref Simulator and really appreciate all the support so far!",
+    "review_14d": null
+  },
+  {
+    "id": 2275,
+    "term": "Stunt Key",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/dropwatchers/status/2137783294473494963",
+    "excerpt": "Stunt Key is my free, open source tool that lets the agent use a key without seeing it. Beta, no outside security review yet.",
+    "review_14d": null
+  },
+  {
+    "id": 2276,
+    "term": "Ream",
+    "source": "x",
+    "score": 0.62,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/tanlei888/status/2137801960372007379",
+    "excerpt": "Just open-sourced Ream: a pure-Rust DOCX → PDF converter I wrote.",
+    "review_14d": null
+  },
+  {
+    "id": 2277,
+    "term": "ネオカンブリア水槽",
+    "source": "x",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/hironpa002/status/2137805128375967998",
+    "excerpt": "「ネオカンブリア水槽」作りました",
+    "review_14d": null
+  },
+  {
+    "id": 2278,
+    "term": "侍レース",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/hironpa002/status/2137806847130419641",
+    "excerpt": "「侍レース」作りました⚔️",
+    "review_14d": null
+  },
+  {
+    "id": 2279,
+    "term": "Niroopi",
+    "source": "x",
+    "score": 0.8,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/AlienX_Tech/status/2137822787821842833",
+    "excerpt": "Just open-sourced Niroopi: contracts for SystemVerilog, proved at compile time.",
+    "review_14d": null
+  },
+  {
+    "id": 2280,
+    "term": "TasMemo",
+    "source": "x",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://x.com/yoshidont_mind/status/2137823593182740680",
+    "excerpt": "『TasMemo』リリースしました！",
+    "review_14d": null
+  },
+  {
+    "id": 2281,
+    "term": "FaraidBench",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/datasets/ridloabelian/faraidbench",
+    "excerpt": "FaraidBench v0.1 & FaraidGuard (Exact Rational-Arithmetic Islamic Inheritance Standard)",
+    "review_14d": null
+  },
+  {
+    "id": 2282,
+    "term": "DEYES",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/vv1233/DEYES",
+    "excerpt": "DEYES denoises Monte Carlo renderings",
+    "review_14d": null
+  },
+  {
+    "id": 2283,
+    "term": "IsnadGraph",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/datasets/ridloabelian/isnadgraph",
+    "excerpt": "IsnadGraph v0.1: Deterministic Hadith Sanad Graph & Chronological Verification Engine",
+    "review_14d": null
+  },
+  {
+    "id": 2284,
+    "term": "Parity Mail-Bench",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/parityvision/parity-mail-bench",
+    "excerpt": "**Parity Mail-Bench v1** is a clean-room, 100-item locked blind benchmark",
+    "review_14d": null
+  },
+  {
+    "id": 2285,
+    "term": "Apricity Corpus",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/datasets/jhjjkkjjj/Apricity-Corpus-20B",
+    "excerpt": "A premium English plain-text corpus totaling **~20.09B estimated tokens** (86,627,154,059 Unicode characters), merged into a **single UTF-8 text file**: `ALL_TEXT.txt`.",
+    "review_14d": null
+  },
+  {
+    "id": 2286,
+    "term": "SketchFactory",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/datasets/kilizi/SketchFactory",
+    "excerpt": "SketchFactory is a **sketch-to-HTML evaluation dataset** with **414 hand-drawn sketch samples covering 348 distinct webpages**.",
+    "review_14d": null
+  },
+  {
+    "id": 2287,
+    "term": "QuranGuard Live",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/ridloabelian/quranguard-live",
+    "excerpt": "QuranGuard Live (Offline Quranic Recitation & LLM Verifier)",
+    "review_14d": null
+  },
+  {
+    "id": 2288,
+    "term": "Open-Glasswing",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/jk200201/open-glasswing",
+    "excerpt": "Open-Glasswing Interactive Demo",
+    "review_14d": null
+  },
+  {
+    "id": 2289,
+    "term": "TavernCompass-BG1",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/TavernCompass/TavernCompass-BG1-7M",
+    "excerpt": "A small transformer that plays the recruit phase of Hearthstone Battlegrounds. Given what one player can see, it scores every legal action and foretells the final placement.",
+    "review_14d": null
+  },
+  {
+    "id": 2290,
+    "term": "SAW Studio Voice Pro",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/SmHossine/saw-studio-voice-pro",
+    "excerpt": "Free Bangla voice studio by Stories Along The Way. Static version: voice comes from the visitor's browser/device (speechSynthesis), no backend.",
+    "review_14d": null
+  },
+  {
+    "id": 2291,
+    "term": "Verl Image",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/AveroLabs/Verl-Image",
+    "excerpt": "Verl Image is a photorealistic text-to-image model by AveroLabs",
+    "review_14d": null
+  },
+  {
+    "id": 2292,
+    "term": "Verl Text",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/AveroLabs/Verl-Text",
+    "excerpt": "Verl Text is a text model by AveroLabs",
+    "review_14d": null
+  },
+  {
+    "id": 2293,
+    "term": "Arc Triangulum",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/rezuca/arc-triangulum",
+    "excerpt": "**Autonomous Recursive Core** — a 99.50M-parameter tool-using language model built from scratch in pure PyTorch and Python stdlib.",
+    "review_14d": null
+  },
+  {
+    "id": 2294,
+    "term": "Henrik",
+    "source": "hf",
+    "score": 0.66,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/softmargin/henrik-1.0-201m-base",
+    "excerpt": "Henrik 1.0 is a 200,972,672-parameter English language model, pretrained from scratch on two free-tier Kaggle T4 GPUs.",
+    "review_14d": null
+  },
+  {
+    "id": 2295,
+    "term": "ProteinGap",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/louijiec/ProteinGap",
+    "excerpt": "If one tissue has the most RNA for a gene, does it also have the most measured protein?",
+    "review_14d": null
+  },
+  {
+    "id": 2296,
+    "term": "Oumoja Tontine",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/Emenyo/oumoja-tontine",
+    "excerpt": "Le carnet note qui a payé et à qui est le tour.",
+    "review_14d": null
+  },
+  {
+    "id": 2297,
+    "term": "TajwidBench",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/datasets/ridloabelian/tajwidbench",
+    "excerpt": "is an open, deterministic benchmark and zero-dependency Python rule engine",
+    "review_14d": null
+  },
+  {
+    "id": 2298,
+    "term": "LabelQuota",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/louijiec/LabelQuota",
+    "excerpt": "What happens to a three-model shortlist when labeled examples are scarce? Switch between full, ten-shot and one-shot evaluation and compare the same forty models.",
+    "review_14d": null
+  },
+  {
+    "id": 2299,
+    "term": "Polyabyss",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/FearlessCookie/polyabyss",
+    "excerpt": "Polyabyss — a council of psychology schools · консилиум школ психологии",
+    "review_14d": null
+  },
+  {
+    "id": 2300,
+    "term": "SnapToSheet",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/Kruder/snap-to-sheet",
+    "excerpt": "SnapToSheet: Multimodal Receipt & Invoice Auditor",
+    "review_14d": null
+  },
+  {
+    "id": 2301,
+    "term": "City Tides",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/shengtenghou4/city-tides",
+    "excerpt": "Build a city twice and compare eight quarters of choices.",
+    "review_14d": null
+  },
+  {
+    "id": 2302,
+    "term": "Fragment Detective",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/imraghava/fragment-detective",
+    "excerpt": "This app identifies the file type of each 512-byte block",
+    "review_14d": null
+  },
+  {
+    "id": 2303,
+    "term": "SeizureCast",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/Bhargp08/SeizureCast",
+    "excerpt": "This page is a replay, not live inference",
+    "review_14d": null
+  },
+  {
+    "id": 2304,
+    "term": "ExecScout",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/datasets/bortles/execscout-sp500-leadership",
+    "excerpt": "ExecScout Open Data",
+    "review_14d": null
+  },
+  {
+    "id": 2305,
+    "term": "SheetSweep",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://huggingface.co/spaces/heather988003/sheetsweep",
+    "excerpt": "**Clean messy CSV files in seconds. No uploads, no sign-up, no tracking.**",
+    "review_14d": null
+  },
+  {
+    "id": 2306,
+    "term": "StarDive",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/starixs/StarDive",
+    "excerpt": "Open-source alternative to OpenAI Skydive for macOS & Windows.",
+    "review_14d": null
+  },
+  {
+    "id": 2307,
+    "term": "LiteLoaderCC",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "excerpt": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。",
+    "review_14d": null
+  },
+  {
+    "id": 2308,
+    "term": "LeanRetarget",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/lean-retarget/lean-retarget",
+    "excerpt": "LeanRetarget: from a human hand–object demonstration to a dexterous robot controller.",
+    "review_14d": null
+  },
+  {
+    "id": 2309,
+    "term": "HANDPoly",
+    "source": "gh",
+    "score": 0.94,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/XiaoMi/handpoly",
+    "excerpt": "give AI coding agents and CI jobs physical hands on real hardware.",
+    "review_14d": null
+  },
+  {
+    "id": 2310,
+    "term": "SceneDex",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/gaoxiang12/SceneDex",
+    "excerpt": "SceneDex（场景图鉴）",
+    "review_14d": null
+  },
+  {
+    "id": 2311,
+    "term": "HiFiNVS",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/zhangxin-cg/HiFiNVS",
+    "excerpt": "[ICLR 2027] HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images",
+    "review_14d": null
+  },
+  {
+    "id": 2312,
+    "term": "Gamma-Zero",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/Gamma-Robot/Gamma-Zero",
+    "excerpt": "Official Implementation of \"γ0: A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation\"",
+    "review_14d": null
+  },
+  {
+    "id": 2313,
+    "term": "Pision",
+    "source": "gh",
+    "score": 0.88,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/hicane0/Pision",
+    "excerpt": "Runs visionOS natively on the PICO Space Pro.",
+    "review_14d": null
+  },
+  {
+    "id": 2314,
+    "term": "OpenFayth",
+    "source": "gh",
+    "score": 0.9,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/mugigi/OpenFayth",
+    "excerpt": "Native open-source engine for Final Fantasy X (PS2), written in Rust.",
+    "review_14d": null
+  },
+  {
+    "id": 2315,
+    "term": "Aether Flash",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/d-ufrik/aether-flash",
+    "excerpt": "Fast, zero-config local coding models on Apple Silicon — powered by Splash + DFlash2 speculative decoding.",
+    "review_14d": null
+  },
+  {
+    "id": 2316,
+    "term": "botijo",
+    "source": "gh",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/zamarrowski/botijo",
+    "excerpt": "Animated SVG avatars for React, Vue, Svelte, Solid, Preact and plain JavaScript.",
+    "review_14d": null
+  },
+  {
+    "id": 2317,
+    "term": "RoboVellum",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/Kane1440/RoboVellum",
+    "excerpt": "机器人全栈技术快速入门手册",
+    "review_14d": null
+  },
+  {
+    "id": 2318,
+    "term": "Choghok",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/ohmydevops/choghok",
+    "excerpt": "Transcribe a lecture or follow a video with live captions.",
+    "review_14d": null
+  },
+  {
+    "id": 2319,
+    "term": "Volaire",
+    "source": "gh",
+    "score": 0.85,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/atatess/Volaire",
+    "excerpt": "Say it. Watch your Mac do it. An open, native Mac assistant that hears you, sees the screen and works in any app.",
+    "review_14d": null
+  },
+  {
+    "id": 2320,
+    "term": "NeriVideo",
+    "source": "gh",
+    "score": 0.87,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/2817581871tjx-cloud/NeriVideo",
+    "excerpt": "音理视频：基于 Media3 + NextLib + NeriPlayer 原生 DSP 的 Android 本地视频播放器，支持 HDR/Dolby Vision",
+    "review_14d": null
+  },
+  {
+    "id": 2321,
+    "term": "LlmMatrixAgent",
+    "source": "gh",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/yhe05715-spec/LlmMatrixAgent",
+    "excerpt": "企业 AI 能力中台与 Agent 应用平台，支持 RAG 知识库、MCP 工具、双运行时、执行追踪与评测。",
+    "review_14d": null
+  },
+  {
+    "id": 2322,
+    "term": "ByteOffice",
+    "source": "gh",
+    "score": 0.8,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/tsenzio/ByteOffice",
+    "excerpt": "A first-person 3D office for watching local Codex sessions on Windows.",
+    "review_14d": null
+  },
+  {
+    "id": 2323,
+    "term": "CytoPipeRT",
+    "source": "gh",
+    "score": 0.93,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/zibinzhong68-lab/CytoPipeRT",
+    "excerpt": "High-throughput, seam-free C++20 / ONNXRuntime / TensorRT 11 whole-slide cell & tiny-object inference runtime",
+    "review_14d": null
+  },
+  {
+    "id": 2324,
+    "term": "Vocabmaxxing",
+    "source": "gh",
+    "score": 0.78,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/yagyesh-bobde/vocabmaxxing",
+    "excerpt": "The right word makes a better prompt. A tiny Mac menu bar app that teaches you one every 20 minutes, right from the notch.",
+    "review_14d": null
+  },
+  {
+    "id": 2325,
+    "term": "StatWisp",
+    "source": "gh",
+    "score": 0.86,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/flammu/statwisp",
+    "excerpt": "StatWisp is a lightweight system monitor written in Rust for Windows, macOS and Linux.",
+    "review_14d": null
+  },
+  {
+    "id": 2326,
+    "term": "OpenSeer",
+    "source": "gh",
+    "score": 0.75,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://github.com/hmty-CHEN/OpenSeer",
+    "excerpt": "赛尔号 6v6 离线强化学习研究",
+    "review_14d": null
+  },
+  {
+    "id": 2327,
+    "term": "MT LambdaX",
+    "source": "sitemap",
+    "score": 0.96,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFRbJ2F51L",
+    "excerpt": "摩尔线程正式推出面向物理AI打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程",
+    "review_14d": null
+  },
+  {
+    "id": 2328,
+    "term": "Samsung Spica",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFdYC5CyY1",
+    "excerpt": "三星电子近日为设备体验（DX）部门员工部署办公AI智能体“角宿一”（Spica）。",
+    "review_14d": null
+  },
+  {
+    "id": 2329,
+    "term": "ProArtist U600 BLACK",
+    "source": "sitemap",
+    "score": 0.9,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://tech.ifeng.com/c/8zFgOQTiTYf",
+    "excerpt": "雅浚现已推出U600 BLACK风冷散热器， 售价159元 。",
+    "review_14d": null
+  },
+  {
+    "id": 2330,
+    "term": "QuizShowMaker",
+    "source": "sitemap",
+    "score": 0.72,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://findly.tools/quizshowmaker",
+    "excerpt": "QuizShowMaker is a browser-based quiz board and trivia host for teachers, trainers and event organizers.",
+    "review_14d": null
+  },
+  {
+    "id": 2331,
+    "term": "DayBooth",
+    "source": "sitemap",
+    "score": 0.85,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://findly.tools/daybooth",
+    "excerpt": "DayBooth is an online photo booth for creating Korean-style four-cut strips, grids and instant-photo layouts.",
+    "review_14d": null
+  },
+  {
+    "id": 2332,
+    "term": "Run Correct",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://nicklaunches.com/products/run-correct/",
+    "excerpt": "Run jobs, crews, pay apps & books for one flat price",
+    "review_14d": null
+  },
+  {
+    "id": 2333,
+    "term": "Tissue ObjectGate",
+    "source": "sitemap",
+    "score": 0.88,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://cursor.com/marketplace/tissue-systems/tissue-objectgate",
+    "excerpt": "Share files from a connected S3 bucket and check recent downloads.",
+    "review_14d": null
+  },
+  {
+    "id": 2334,
+    "term": "Tissue Mast",
+    "source": "sitemap",
+    "score": 0.88,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://cursor.com/marketplace/tissue-systems/tissue-mast",
+    "excerpt": "Check probes and incidents, see who is on call and send test pages.",
+    "review_14d": null
+  },
+  {
+    "id": 2335,
+    "term": "RivalSight",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T16:32+08:00",
+    "url": "https://super-launch.app/product/rivalsight",
+    "excerpt": "Monitor competitor prices, promotions, and stock with weekly reports, urgent alerts, and a live dashboard.",
+    "review_14d": null
   }
 ]
