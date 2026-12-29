@@ -21798,5 +21798,375 @@
     "url": "https://claude.com/marketplace/plugins/deid",
     "excerpt": "Gives Claude the text of a document with names and other personal information replaced by placeholders, on your computer, and puts the original information back into Claude's answer there.",
     "review_14d": null
+  },
+  {
+    "id": 2181,
+    "term": "Assemblium",
+    "source": "gh",
+    "score": 0.91,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://github.com/abedelez/assemblium",
+    "excerpt": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly",
+    "review_14d": null
+  },
+  {
+    "id": 2182,
+    "term": "思考のテーブル",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/taichikunigami/status/2137694898375827735",
+    "excerpt": "Mac用アプリ「思考のテーブル」を作りました",
+    "review_14d": null
+  },
+  {
+    "id": 2183,
+    "term": "あやかし廻り",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/VR_Kon2400/status/2137640089996108000",
+    "excerpt": "ゲームワールド「あやかし廻り」を公開しました",
+    "review_14d": null
+  },
+  {
+    "id": 2184,
+    "term": "さんすうランド",
+    "source": "x",
+    "score": 0.68,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/youtari_2/status/2137693524296626602",
+    "excerpt": "今度は5歳の息子のために「さんすうランド」を作ってみました",
+    "review_14d": null
+  },
+  {
+    "id": 2185,
+    "term": "eucaly",
+    "source": "x",
+    "score": 0.76,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/Koke1024/status/2137643114773000507",
+    "excerpt": "MCP設定して「eucalyに登録して」と伝えるだけでOK",
+    "review_14d": null
+  },
+  {
+    "id": 2186,
+    "term": "NICE BUTTons Lab",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/TraviXai/status/2137703551665336530",
+    "excerpt": "it is called \"NICE BUTTons Lab\"",
+    "review_14d": null
+  },
+  {
+    "id": 2187,
+    "term": "Obsidian Ridge GovCon Resource Hub",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/jharris2176/status/2137674130468028705",
+    "excerpt": "We launched the Obsidian Ridge GovCon Resource Hub",
+    "review_14d": null
+  },
+  {
+    "id": 2188,
+    "term": "Week Drop",
+    "source": "x",
+    "score": 0.72,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/Week_Drop_/status/2137658034625397012",
+    "excerpt": "Week Drop is officially live.",
+    "review_14d": null
+  },
+  {
+    "id": 2189,
+    "term": "ClrBg",
+    "source": "x",
+    "score": 0.66,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/clairebogartc/status/2137665342092550218",
+    "excerpt": "We launched the first version of our website today",
+    "review_14d": null
+  },
+  {
+    "id": 2190,
+    "term": "LobbyOS",
+    "source": "x",
+    "score": 0.7,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://x.com/ideaboxai/status/2137641650633523633",
+    "excerpt": "That exact friction is why we built LobbyOS.",
+    "review_14d": null
+  },
+  {
+    "id": 2191,
+    "term": "ContinuoNet",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/cbassuarez/ContinuoNet",
+    "excerpt": "ContinuoNet plays the keyboard part above a figured bass.",
+    "review_14d": null
+  },
+  {
+    "id": 2192,
+    "term": "Rootstock-1B",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/ccapps42/Rootstock-1B",
+    "excerpt": "Rootstock-1B is a 1.084B-parameter English and Python language model trained from scratch",
+    "review_14d": null
+  },
+  {
+    "id": 2193,
+    "term": "decoy-1",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/haileyok/decoy-1",
+    "excerpt": "decoy-1 looks at a new Bluesky account and estimates whether it is an undisclosed bot or a fake",
+    "review_14d": null
+  },
+  {
+    "id": 2194,
+    "term": "Alza-1B-A300M",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/hsilvosa/Alza-1B-A300M",
+    "excerpt": "Spanish-first Fine-Grained Mixture-of-Experts (MoE) base language model",
+    "review_14d": null
+  },
+  {
+    "id": 2195,
+    "term": "KanonLLM-44M",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/KanlorekDUH/KanonLLM44",
+    "excerpt": "is a 43.8M-parameter Llama-style chat language model trained completely from scratch",
+    "review_14d": null
+  },
+  {
+    "id": 2196,
+    "term": "Jane-0.1",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/viamiraia/Jane-0.1-35B-A3B",
+    "excerpt": "is a multimodal sparse Mixture-of-Experts language model",
+    "review_14d": null
+  },
+  {
+    "id": 2197,
+    "term": "Koma",
+    "source": "hf",
+    "score": 0.64,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/HailLRBSama/koma",
+    "excerpt": "Koma looks at an anime clip and decides which frames show a new drawing.",
+    "review_14d": null
+  },
+  {
+    "id": 2198,
+    "term": "VineAssist",
+    "source": "hf",
+    "score": 0.74,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/spaces/GunduzogluTurhan/vineassist",
+    "excerpt": "Asma yaprağı fotoğrafı için ön değerlendirme.",
+    "review_14d": null
+  },
+  {
+    "id": 2199,
+    "term": "Onda Libre",
+    "source": "hf",
+    "score": 0.68,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/spaces/Leandrosj/onda-libre",
+    "excerpt": "Reproductor web que reúne fuentes gratuitas: Audius, Internet Archive, Radio Browser y las muestras de iTunes.",
+    "review_14d": null
+  },
+  {
+    "id": 2200,
+    "term": "Semdurai",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/spaces/xeditai/semdurai-demo",
+    "excerpt": "Load a few txt, md or pdf files and search them by words and by meaning.",
+    "review_14d": null
+  },
+  {
+    "id": 2201,
+    "term": "AURA-VOS",
+    "source": "hf",
+    "score": 0.84,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/datasets/nunu-willump/AURA-VOS",
+    "excerpt": "is a diagnostic evaluation benchmark for semi-supervised Video Object Segmentation",
+    "review_14d": null
+  },
+  {
+    "id": 2202,
+    "term": "OpenMedCatalog",
+    "source": "hf",
+    "score": 0.8,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/datasets/OpenVAM/OpenMedCatalog",
+    "excerpt": "is a 100% public, legally clean, provenance-cited, model-agnostic medical-device knowledge graph",
+    "review_14d": null
+  },
+  {
+    "id": 2203,
+    "term": "Aquarela",
+    "source": "hf",
+    "score": 0.72,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br",
+    "excerpt": "O Aquarela reúne exemplos em português brasileiro para ensinar modelos a localizar dados pessoais e sensíveis em documentos.",
+    "review_14d": null
+  },
+  {
+    "id": 2204,
+    "term": "AZB-Bench",
+    "source": "hf",
+    "score": 0.78,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/datasets/turkestun/azb-bench-v1",
+    "excerpt": "First standardized, 100% CC-BY-SA-4.0 compliant 4-way multiple-choice evaluation suite",
+    "review_14d": null
+  },
+  {
+    "id": 2205,
+    "term": "AZB-Gold",
+    "source": "hf",
+    "score": 0.76,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/datasets/turkestun/azb-gold-v1",
+    "excerpt": "AZB-Gold v1.0: South Azerbaijani Turkish (azb) Corpus",
+    "review_14d": null
+  },
+  {
+    "id": 2206,
+    "term": "Tekstometr",
+    "source": "hf",
+    "score": 0.7,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://huggingface.co/rokartur/tekstometr-lite-pl",
+    "excerpt": "Polish three-way text classifier.",
+    "review_14d": null
+  },
+  {
+    "id": 2207,
+    "term": "Cheaper.Tools",
+    "source": "sitemap",
+    "score": 0.65,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://findly.tools/cheaper-tools",
+    "excerpt": "Compare the true effective monthly costs of 118 SaaS tools and find cheaper alternatives.",
+    "review_14d": null
+  },
+  {
+    "id": 2208,
+    "term": "OpusFalcon",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://findly.tools/opusfalcon",
+    "excerpt": "OpusFalcon helps you find work through a simple chat: tell it what you can do and get matched with real job offers.",
+    "review_14d": null
+  },
+  {
+    "id": 2209,
+    "term": "StudentFalcon",
+    "source": "sitemap",
+    "score": 0.85,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://findly.tools/studentfalcon",
+    "excerpt": "StudentFalcon is a study companion in the making that helps students learn smarter",
+    "review_14d": null
+  },
+  {
+    "id": 2210,
+    "term": "Xolosend",
+    "source": "sitemap",
+    "score": 0.87,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://findly.tools/xolosend",
+    "excerpt": "Xolosend is cold email infrastructure and software",
+    "review_14d": null
+  },
+  {
+    "id": 2211,
+    "term": "Mahjong Everyday",
+    "source": "sitemap",
+    "score": 0.56,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://findly.tools/mahjong-everyday",
+    "excerpt": "Play free mahjong solitaire in your browser, with a new daily challenge and layouts that are always solvable.",
+    "review_14d": null
+  },
+  {
+    "id": 2212,
+    "term": "DevClean",
+    "source": "sitemap",
+    "score": 0.7,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://nicklaunches.com/products/devclean/",
+    "excerpt": "DevClean finds rebuildable package, build, and tool caches, along with interrupted Git pack files, on Macs running macOS 13 or later.",
+    "review_14d": null
+  },
+  {
+    "id": 2213,
+    "term": "QuickSumHub",
+    "source": "sitemap",
+    "score": 0.78,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://nicklaunches.com/products/quicksumhub/",
+    "excerpt": "QuickSumHub offers free online calculators with 121 tools for everyday calculations.",
+    "review_14d": null
+  },
+  {
+    "id": 2214,
+    "term": "YardGuides Design",
+    "source": "sitemap",
+    "score": 0.76,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://deeplaunch.io/blog/deeplaunch-2026-12-28-22-59",
+    "excerpt": "YardGuides Design lets you try the idea on your own yard before you spend a Saturday digging it up.",
+    "review_14d": null
+  },
+  {
+    "id": 2215,
+    "term": "NetVerus",
+    "source": "sitemap",
+    "score": 0.82,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://roolaunch.io/p/netverus",
+    "excerpt": "NetVerus is a macOS network monitoring app that helps you see what your network is doing and find problems sooner.",
+    "review_14d": null
+  },
+  {
+    "id": 2216,
+    "term": "Kinlumis",
+    "source": "sitemap",
+    "score": 0.86,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://roolaunch.io/p/kinlumis",
+    "excerpt": "Kinlumis gives parents live camera access at child care centers and dog daycares.",
+    "review_14d": null
+  },
+  {
+    "id": 2217,
+    "term": "uixmap",
+    "source": "sitemap",
+    "score": 0.8,
+    "first_seen": "2026-12-29T08:32+08:00",
+    "url": "https://claude.com/marketplace/plugins/uixmap-ui-ux-design-boards",
+    "excerpt": "Claude studies your product first, then designs it as boards that live in your repository as code",
+    "review_14d": null
   }
 ]
